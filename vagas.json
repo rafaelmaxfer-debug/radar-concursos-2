@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-28T11:44:30+00:00",
-  "total": 17,
+  "atualizado_em": "2026-11-29T11:46:00+00:00",
+  "total": 16,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -134,25 +134,6 @@
       "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T17:34:28+00:00"
-    },
-    {
-      "id": "912364960f8d58986b",
-      "titulo": "Operations Manager",
-      "empresa": "Syd Life AI",
-      "localidade": "Worldwide",
-      "remoto": true,
-      "area": "gestao",
-      "regiao": "remoto",
-      "compatibilidade": 74,
-      "prioridade_pontos": 51,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "About Syd Life AI We build life quality infrastructure that compounds validated research and action into better living . Syd , our companion , draws on 2.7 million+ peer-reviewed studies and 14.3 billion+ person-years of longitudinal data , and turns that evidence into action across nine dimensions of life quality . Every recommendation t",
-      "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-23T00:20:29+00:00"
     },
     {
       "id": "b0a7dbe58df880ca3b",

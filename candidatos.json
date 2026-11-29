@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T11:44:19+00:00",
+  "atualizado_em": "2026-11-29T11:45:48+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -163,19 +163,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "3826cdf47d8cc0e1",
-      "titulo": "Prefeitura de São Roque do Canaã - ES abre vaga para Engenheiro Civil - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2d6OHU0dWJrSEVRT2ZuYm53anhOZk83am9sRDFJcW9HQ0xvR2NyUUlmTzZUTm5WeG9tSTVPV2oteVBpdjdMd244WGQxbTVTaXduUW9XdG9UR0Z3aE5TVl9ZTmtEMU8zdk80N2NyT3lqLWtodUtzOUZxemNDWWtDaTB0Mkc1blRSWGlsRGJ5SjhaYlc3ZnVicHhMaTJFcmZiWURoZnVvenFDc1F5?oc=5",
-      "publicado_em": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" edital Brasil",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 45,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
       "id": "b1d594269778eeae",
       "titulo": "A Polícia Civil de Minas Gerais está autorizada a realizar um novo concurso público com até 3 mil vagas. A distribuição foi detalhada em documento do Comitê de Orçamento e Finanças (Cofin), após autorização do Governo de Minas. A maior parte das oport - Instagram",
       "url_noticia": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02M1M4NVdzUk8zS3dxbEF0ZThwbklFbTFlcGpZSlNLdlIxcE5DQjhreDVJRFV1Wnp1bS1GN0RxcnhidEp2eFRmRk5RNVNmaHVoVmc?oc=5",
@@ -186,7 +173,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "4b67018a49992990",
@@ -200,6 +187,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "67c261e360a6256a",
+      "titulo": "Clécio autoriza concurso público para Auditor de Controle Interno da Controladoria-Geral do Estado - Diário do Amapá",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM1l2cVlnOXBfbTI3Y1JmZldQMnh2Z1FtZTB0a3IxbzlSeElqQXZvSDZOV3dVLXR0M1JBU3NhMHBvTVI1QzNyQVVfSHpSeGJNUGtVeU9fdjVOTFp2YU1iM1JtZnlGTkpjMFMzcUFLQ19XcWlLTmFwUXJtVGNXaFBBNGcxUkVvYTVLRXBmSXhJai1PY0J3M0xWUThtcGctYWo0WWtqM3ZoWHRIeGgzTlVfYlpfZlVEMDNsZlBEMEp4UjFLOXVocjVsWFlUb0JWNWJzV2llQUlVNVl2TC1Bc0duRmhxaTM?oc=5",
+      "publicado_em": "Mon, 23 Nov 2026 21:26:57 GMT",
+      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "59465ca43538432d",
@@ -512,6 +512,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "10b43ddf7ac91bb9",
+      "titulo": "Concurso Previjuí (RS): edital para Contador e cargos de nível médio com até R$ 8,9 mil - Meu Preparatório",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaER3czVBT3ZDNEFHZVYycUI5cnlyNXJMbjdBTWN4Qlg0ZXFmdk1JU2gzNU9MUm1lMzE3OWJuQUpLVE9KQk56cnJqSUJYS3FqUTgzbzlHRHNTOVY5RnhHZl9GQzlSeGt1QjBZX1FZYVNrVDhkX19QR1V3QTdEUkl4T3FOTkY1X2h1U09YTDZsLUJNSEpQUUdNRm5QTkZVdmROQXJ5RkZxWG5QQkktbUtVRGlXakhRcFRQRVRldk84RzJiQQ?oc=5",
+      "publicado_em": "Sun, 25 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona edital (não verificado)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "6b3102c4b4dbb12f",
@@ -878,6 +891,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "e028181df6d7d6cc",
+      "titulo": "Câmara de Jeriquara (SP) abre concurso público para Controlador - Concursos no Brasil",
+      "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWtOeHVlaEJVaklNcS1EZXRQYTVlZWZfTXBCYjhIN0EwX0xZX2lzUWZIclJEd2JPeE1VU0dOZXNQbDJaUHc4bEZ5dHlXWm9jTV93WGc2d3Z1cHFuSUkwalJpTlUxV2U1Y19TX3JkRVNDMFdnal9JcTlzUm1LblAtVnFqVFZFMzFIMUtFT1Z0NVZBWmRzYmxrLURDT1BsQkVFdzZDVjlPZHJKZHZvX3FTYVJkWnpScGc?oc=5",
+      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"controlador interno\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "3115cff982d5c253",
       "titulo": "Concurso TCE AP: orçamento aprovado para edital! - Estratégia Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5maU55dEZtdmZyY2RUalVmWVFiQ0JUeXdqcTVyOEh1WWRIaXNrM3dxWjhWVHlkbWJiZXFFZGtkQV9KbC1QcVVjUzRJZzRsWnVYcHBMOUJVQldFTjE0WWl2d280MkQzNnPSAWxBVV95cUxQV2FzRGg5NjRFc2pzREh4ZUxobFpkVzNobWc1V3pyU0k4bVVtWEVoYVZJM2Z5RHRwOHhOOUxhdl83WEQ5YmJfRUdLR2xyVmxTdlk4dzRWek1tU0h0bFhIaTNxNnB2d2xZaGdEUnE?oc=5",
@@ -1142,19 +1168,6 @@
       "titulo": "Vereadores pedem anulação do Concurso Público de Andradina - Hojemais.com.br",
       "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZXZKX3lqOGVPcEdramtaQ1QzVmp2MWxmWnhuQ3l6bk84cFBZVXEteUlfMGZFblpxNGY3bmZJQmo0OW9FaW9ndlFncHcxN1lDUklRSWQwbnF3RHdPYTZPRWpScnNrcnVRa2xpNTczNHhwZzJ2TkNUdGFwMTh5YWoyWm9iSkpDLWJzVjRCVk5JeGZGbEdhWkdyRVdCRXhuaE1NWm1Pa3Z4QjVuRldpNVFYaFpCdDE?oc=5",
       "publicado_em": "Mon, 31 Aug 2026 18:54:35 GMT",
-      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "pontuacao_preliminar": 30,
-      "prioridade_sugerida": "P4",
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "63ff7059833c2892",
-      "titulo": "Candidatos questionam complexidade de provas de concurso da Prefeitura de Andradina e vereadores prometem levar reclamações ao Executivo - Hojemais.com.br",
-      "url_noticia": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcmg2LURSdHliRHkwYkdCa0tNcFBWMDFzc2JZd3haLW9UYVZSZFZWNV9PVmlkVk5DUWxjT2duN1Y2YkdnbmpDTnp0ZXloUWR5c01lM2RvaFA4M0ZMSEVqYWNXT1R5dmV0enFkUUs1emx4bkd1NzBrNkZhUm9BcWlDdmF1UDRMV2RoTlRmZEZpZV9OUzM0SUM3cUt2eVYxWUhaYzM4azNsMUVXT2gzVXhLUjlIS1k4Y01saktqV0ZIMDhLbTFkZzVPdFFpSGRxdVduNHJUd1kzR1dXanNpLUlaTGI0VWtBWEZ4VWh2aTVWTkdVeWtOeEdvQVRFZHR0WnBHMTRsUmVFWkFJNGNpM3lKLTRIakd1LVA4YUY0Tg?oc=5",
-      "publicado_em": "Mon, 31 Aug 2026 07:00:00 GMT",
       "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
       "situacao": "Aguardando conferência do edital oficial",
       "verificado": false,
@@ -2735,22 +2748,9 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "novo_na_coleta": false
-    },
-    {
-      "id": "793300e801920c98",
-      "titulo": "Justiça derruba lei de município do RN que autorizava mais de 300 contratações sem concurso público - BNews RN",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY2lnV2k3QnlOZG5mNzBuMHNyUHZEaVJQcGpSeGxjQ3AwR1lrTDZfSmhqQ2lpcThiclpoYTcxYW1aRXNEcnpiMGgtNk1rRVpkN3J3Z2VzTW16UlVidEZwT2ZFSU05cjk4ZnBSX00zdzJTTFV5MUZtSDJZc0JqN3d2dGRyV0xZVmt5cVRveFpsZWFYT0Nwc0R1Tm9lVVQwQ0pzVmRMeWlvNmUxcGg2UFp5cWl2WGJad1dOdi1wYWhwWC0tYmlsbzc4MTJyR3dFdkQ1SWtPaHllcV9NS1FOVno40gHkAUFVX3lxTE1PeUhkRE1tbkN4T052WjJyNnkzZHVnMXktQk5wdmZITnhUVXRPdkZ3MUwtNEFDR2hXY3VyMTVUUDN1OERic1VIUHZmZDRQV3BsMDhjSlpRRkFnclRqeUVYbVJpWDNxbk1UbGNWejZhdE5aampTVWk1VEh5QUhGa01FQlF6MDVnZGtMWkJUR09oWmg4dzUxTEhFVEFzZmlDZ2Vkc0NmNVFtbE83WnMyeF9vX0lJcENKd0F2TS03eWxEY3Y1X2lFeDN2NGZfRkZvWUNuM1lXT29vUEktM1ktM0xFR3lnNQ?oc=5",
-      "publicado_em": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 1,
+  "novas_noticias": 3,
   "fontes_com_falha": 0
 }
