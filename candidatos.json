@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-29T11:45:48+00:00",
+  "atualizado_em": "2026-11-30T11:56:26+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -111,19 +111,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "cee8927fb2697526",
-      "titulo": "Edital concurso Sefaz SC publicado: 50 vagas de Auditor; R$ 25 mil! - Direção Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbzFkUTlkcm03bk50WmNmbVBGVWJrVEVkNW1tUDBfeWszMTJrcXJzTGptdGpqNDR2NWpBZ0NSZ3QyV0FWTFBTSUc2ZDltT2hsZWM1dVBIYXhEWjRyM1poOW92a0lUak5pRXFtczd3b1FEZWgzRUJuUEtNSDlKNHlBVE1OUTF0WWRSM3lWaw?oc=5",
-      "publicado_em": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"SEFAZ\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 48,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
-    },
-    {
       "id": "9613505a6de0df27",
       "titulo": "Prefeitura de Rio das Antas - SC abre processo seletivo para Engenheiro Civil - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnJ6Y3d1VzRoWko5WUlwVk9ibVlzTkJuUWptQnkyUEluTHhVU25LOW00d3ZBM19rYjE1LU1OTDc3TmttWnExT05FNXRtWFAwaThUMFBrTTZna3l3WWN4YXFTb1Z3ZUNNSkVqOU1PSXEydGRwNnZ0a2pQRzUtcm9xU25DcDMxRE43dU95V1RxUWNjV1VSd0Q3alF5eU1VLWtWdTdGNndSSXZRd1NrVE1iX280dXkxeGs?oc=5",
@@ -199,7 +186,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "59465ca43538432d",
@@ -524,7 +511,7 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "6b3102c4b4dbb12f",
@@ -901,7 +888,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "3115cff982d5c253",
@@ -925,19 +912,6 @@
       "situacao": "Aguardando conferência do edital oficial",
       "verificado": false,
       "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "a458a8ff7dc026e7",
-      "titulo": "Câmara de Piratini - RS abre concurso público para Contador, Oficial Legislativo e Servente - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWW5xcHU0OGFmVndUcVV2bzJadWZLSmVtQlphM283OUZncXhNRnV1UGVsZnVITkFuSWNHdFZfSTlaMnQxUGtHODgtMWVVM2pOcjdhdUZQRFVpWkxFVUpFOFJUZmdvTmFWblpOUnp4eXNuTXM1Y29aZ0FPQUFzYTR5SVFTOWZ1cDVjMnVDSEdnaWtydUdrYzIxMUdzRk1Ed3BVRXc2Wkp2SWRybk9nTWY4LWkyczh2MFF3QXRpTTVOR0J4SzNoV1hGZg?oc=5",
-      "publicado_em": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"contador\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
@@ -1155,19 +1129,6 @@
       "titulo": "UNESP abre 3 editais com vagas para Professor em São José do Rio Preto-SP - Ache Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTQ5dEo5Z1F0S3Izdk1DSk9vRW43NnR1TlVkTjVtd3IyaDBQSVZ0MUVwMUpkb0VkUE9IYUFqS3lTaGtNVnhwVWZHdmJTQm9IQjdiTWFiSjBxSXRfY29SVGF6TDhGQ05zbHJscHhMOVlMaVpBUUdoNHJkYXp6Mlh3TWhVdDhGR3FZcm5TMVZvUy1sbXVKRU9Fb3FGNlFsalc2RTBnczJuMA?oc=5",
       "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "pontuacao_preliminar": 30,
-      "prioridade_sugerida": "P4",
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "fb5be4caffb0f517",
-      "titulo": "Vereadores pedem anulação do Concurso Público de Andradina - Hojemais.com.br",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZXZKX3lqOGVPcEdramtaQ1QzVmp2MWxmWnhuQ3l6bk84cFBZVXEteUlfMGZFblpxNGY3bmZJQmo0OW9FaW9ndlFncHcxN1lDUklRSWQwbnF3RHdPYTZPRWpScnNrcnVRa2xpNTczNHhwZzJ2TkNUdGFwMTh5YWoyWm9iSkpDLWJzVjRCVk5JeGZGbEdhWkdyRVdCRXhuaE1NWm1Pa3Z4QjVuRldpNVFYaFpCdDE?oc=5",
-      "publicado_em": "Mon, 31 Aug 2026 18:54:35 GMT",
       "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
       "situacao": "Aguardando conferência do edital oficial",
       "verificado": false,
@@ -2709,48 +2670,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "d428b026a2fe0e9d",
-      "titulo": "EPTC de Porto Alegre (RS) promove concurso com salários de até R$ 9,7 mil - Concursos no Brasil",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdlFScVdkeURYd2tWY3c2MUZrVS05LXEtVC1Md01STURkVXJmcHluTUJWcnZxc3BTUnNjSm1Kcmp2bzBqSmNZNU5NckpsWVpIRzZvMkx3Yy1sTVY2WUpWSDA1dlRTamduTVlBR29veUF5TjgyRmZTR2xxZFpxRkhfYXlQX3N5b1F6WUd5LUlzOGxSdEEtNTBnN3Z0NUR5ZDJxeWxEWWx0ajZIbVJqOUQzVWE4Q1JaZ096SUpocUFTY1VoZw?oc=5",
-      "publicado_em": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" edital Brasil",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "96b678b0eb76beb7",
-      "titulo": "CAER - RR publica edital retificado de concurso com vagas para diversos cargos - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM0Z6bW1QMWNrTG9zVXc5TGVyVU5Lemg2X3hRNE5GeTdFU1FJR01tNDFIcVB5NER4YkdFTk1pazR4VGhxOVRqT3pVNGpJVGFzZ29CNXZWNk54UjNTQ1p2eGhkUE5CY01scUpZclVxcTB3V0lpY3JpZWR5bzdlcUUyV3dsZ0VoaF9DOHZ4R1JsMTREOFZQa1duelJRRURiZmZzY3VtVWZqY0FDczRHN1Y5Q1lJeUdEb0tp?oc=5",
-      "publicado_em": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "419c89b0df65d741",
-      "titulo": "Prefeitura de Limeira - SP prorroga inscrições de concursos com vagas em diversas áreas - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1ItQmlZNC1vUGl1QVc5anV0U3VIQ0FmSEdGREVHUFJyUXBhUFhJd05XZWVYcEFZTlZmRXBnU3VEWEpFUTlTb0g5QmJUOUtNRGtQUzdaQVMzNjBKckZXcEhOWDFCRDhpZ3VzdVRyV25OMllVQ0VIekowYnRLek9haWE0LTFocXhvN0hXOTRhcjFuWGpJejE0TFM3VUhSYm5oSFl1M2dZSkhma1B3UHdhc0tYNUpHV0RpMFcyVGNiQ0xYVkdK?oc=5",
-      "publicado_em": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 3,
+  "novas_noticias": 0,
   "fontes_com_falha": 0
 }
