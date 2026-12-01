@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T11:56:39+00:00",
+  "atualizado_em": "2026-12-01T13:08:17+00:00",
   "total": 25,
   "oportunidades": [
     {
@@ -43,6 +43,14 @@
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
+      "id": "f8df88d08aff4587cf",
+      "titulo": "Cetesb autoriza corte de 522 árvores na Murchid e Prefeitura prepara nova licitação - Diário da Região",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZmR3SFhzWjJlZnN1QWxJc1NLODVJV1IzejhuM2hwVWI3X0FBb0dpV2JlVlFKQ3FySnBsLUVKRDJ1ZG9hLVBlUG5DQml4V3BnQ2pBSWtzeUpFUEIwWnBubHhqRWh0anZ6SF9mdDM4ekJhcHc3Tkl3SU82V1l0VkFYeFM3a2F5U2wtN1dVSjZRMVUtRmNkMm5xRnNZSTNWMWhCNnZ5dllfamkwdXh6U3Z6U3F2ZUhId1dhYnV3TzdPbnFabi11TWg0S2lqMno4Zw?oc=5",
+      "publicado_em": "2026-11-23T08:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
       "id": "551a40e3524f8b89ba",
       "titulo": "Porto Velho, Ariquemes e mais sete cidades - ncnews.com.br",
       "categoria": "VALORE e serviços técnicos",
@@ -83,14 +91,6 @@
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
-      "id": "bdf2529e0482caa33b",
-      "titulo": "Estado encerra ciclo da Jornada BIM Paraná 4.0 com mais de 1.400 profissionais inscritos - Tá No Site",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWdNUFJLcTBhMVh4aDJSaF94MndQNWFnYU1pZnlGQ01sdmVuN0ZMZ0ZmcGViUV9lQ1dsRFNVNzFxVTFqRktwcmRIYk9RLXRvNGFQd0hEbWh4QjlLalQ1S2Z4R2xXUzRhQ3B3T3VIRVZMVTF0d1FTNXlTTzZPODE0VHFKTlR6TUJ4bjlCblJZQl9vQTZacEJKVHphcFB3RjhGa0w4aVB1RE5iNDd5UFdXWXo2Yl9DaXoxaW96YThCZy1LMVlqY2Y4dlFwYV9ubnc?oc=5",
-      "publicado_em": "2026-11-17T21:29:10+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
       "id": "8f07b04750872dbf36",
       "titulo": "R$ 4 milhões em pneus: o que a Prefeitura de Cesário Lange ainda não explicou sobre a compra investigada pelo MP - ncnews.com.br",
       "categoria": "VALORE e serviços técnicos",
@@ -104,6 +104,22 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2cyMUlyWGowVWlVTlJ4NTNFRmxmWG96VTRpU21BQlJpbV9LLU8tZUR2VS04YkZnSkQtN3BLR1IxSVRwdEZ6dVhJdGNEWXhHWTJlbURTTF9wT3p6RWhkSTZKMktGNUMtUHdMUEpTUF9SVzRfM2NwWE9Mc3RDOVh5Wi1vWE02SDNMYXNRQnNsZzJHcXp3WHJIRURnaS1GSGd5OFJLMA?oc=5",
       "publicado_em": "2026-11-17T14:09:02+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "bdf2529e0482caa33b",
+      "titulo": "Estado encerra ciclo da Jornada BIM Paraná 4.0 com mais de 1.400 profissionais inscritos - Tá No Site",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWdNUFJLcTBhMVh4aDJSaF94MndQNWFnYU1pZnlGQ01sdmVuN0ZMZ0ZmcGViUV9lQ1dsRFNVNzFxVTFqRktwcmRIYk9RLXRvNGFQd0hEbWh4QjlLalQ1S2Z4R2xXUzRhQ3B3T3VIRVZMVTF0d1FTNXlTTzZPODE0VHFKTlR6TUJ4bjlCblJZQl9vQTZacEJKVHphcFB3RjhGa0w4aVB1RE5iNDd5UFdXWXo2Yl9DaXoxaW96YThCZy1LMVlqY2Y4dlFwYV9ubnc?oc=5",
+      "publicado_em": "2026-11-17T08:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "06134c28fd8e8c1247",
+      "titulo": "Inscrições da Câmara terminam hoje; salário é de R$ 32 mil - REDE BRASIL DE TELEVISÃO",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDF5RXpsWEtUSUdQX0M1Q1JiZlRVZzJONjZOZG5DLTVpMUM2WUlXajJGaXloX3RCd0NIc3p6MGF4Wk1lbUdDTmxjREFqQVZ2ZXBaOW9JeVVsWmowOFFjRnRQRG1pZHJET09OM21oemxPQUxNR2xSMHlJRXM4cDdpWFgzR210XzdubW04S04tTWJJR2Rq?oc=5",
+      "publicado_em": "2026-11-17T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -184,22 +200,6 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakpCTnY4XzlwRC1hX09wY2JEYUdVMks5andsbkppWWJRWW11cTRzWUxPbTdLT1U2Ymt2ajNhSmwyOFFueVBDWXVHVllUek1TTzZVd0pfeW1QY1NsRXVPWlBuWFNjcDVZVkNLOHV0QVU1RWZCa2V2bncxYmdBcThiNDR1Sml1blNGV09PX0VzREJ6TzEzSWtwUWhKazNRV3BLWk9IRU8xcFE5NTFZX3FMME0xSlBWLWNnUEVodmo5NjZVRHFoLVNncnY4YjBXOFRyRXNPTHNpNnV6QUp1ZUNNWGlPamtPaGJVbTB6RXFpczNYM2JvQk1j0gGGAkFVX3lxTE05Q3NFelBVdE5FRlJMeWYzN196bXBzNnBtVHdCNTQyWjRYNklXQXZyVkl1engyZjJZQk0tRW9aRzl4SDdmR0dBa25KUnE5ajRtTkJ2ZHlMbDFJbUp5eTFMVEJHZWxwTG02M0IzVndVam40QzJWc0M5Q3M2ZkhXQ2hNQlFBd0tDQThwOVU1dXc5VWxwcy02ZWtJNHpuQnZyYk50LW14TU1WaEx2UlVkcTI1VzRTQW8tX0lxMzBCRnBNWE9lMGNpN250THVNbGhxSXpTWnM5amRoNG5OdU9JRDc0VlVGTmJWRWhjOUJKSWNqa3JYM3lfdXFtMW5HQTlqUThKOFVyWVE?oc=5",
       "publicado_em": "2026-11-06T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "691f3849947010e037",
-      "titulo": "Leilão de R$ 2 bi da Sanepar tem única proposta após impugnação - Gazeta do Paraná",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOelQ0OGllUXZjQnBtRkdpZkZZampLdm5tbC1xd2VMampidUdkYy01TUdGVDZ3eE1nT2VWVHdNMS1iMzJlbjVVSm9SS24waVo4UW92V1R5ellfaHMtWGF4al9wOXJfeEk5U0ZyWmxUbUJ4aExmLWY0LWM0dThLRUtjYUpxMEJXdTgwUUU2TzJsdHp5TWw0Z1dXR1o2dXFsLXgtRFZyODdFRllCRUk1LWRiY0hOYWI1VmdXSFpCVlItaWVIc1ZydVRHS2VOUXNWYVBiQnI2Zg?oc=5",
-      "publicado_em": "2026-11-01T07:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "0b767bb8a71d417422",
-      "titulo": "Amambai suspende licitação de supervisão da obra do contorno viário - Midiamax",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUJoRXVMNXBqLTlqd01scmVJamhGRzQ3U0ppOWNjU0V4ZGlJdDRDTjBzbEJLVVU2WDlhMFV3YjFsMko0UzNycGpMZU0xTmZaVXJ1YUlTZUFfX1Z2SGs5RjRrRUVDZ1hJQ0E3VTJFV0tQNUxXbVpSNWNRNHlJUm9zbV9PdlF5aHFEYUpRVGJaTHRsSEdYWVF2UEgxbVlqTDV0UFg0TkpHWi1YdldDUnRjcg?oc=5",
-      "publicado_em": "2026-11-01T07:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     }
   ],

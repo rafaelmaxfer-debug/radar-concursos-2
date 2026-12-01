@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T11:56:26+00:00",
+  "atualizado_em": "2026-12-01T13:08:05+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -85,32 +85,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "ca2e70f92229a4e5",
-      "titulo": "Concurso SEFAZ-SC 2026: Saiu edital! 50 vagas de Auditor e R$ 25.337 - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR292Sjd5N1FQeHZzTi1qMGJrQzZxQkZmMnRCVWgxWGYtbTVZMmR4VmZoY3UwR2RqYUVGUGZMcWVnYkR2TjRnSkdjNS1nc0tKZEpqelFXS0x3ajFrTFlyZE1DVGNRRGx6cmwxRVR1OWFYaWMtc0RqQ0JydjdndlFTUXgxSkw2d3c4SjZBVnFKeUtFZE83Q2Q5RDl4Y3JiNHlnSDVVekRR?oc=5",
-      "publicado_em": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"SEFAZ\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 48,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "1f5f40ba56e2affb",
-      "titulo": "Sefaz SC anuncia concurso na área de auditoria de finanças - ND Mais",
-      "url_noticia": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2wtdGd5RmpzemRJUEE0d3p2NFJRYUJPbWtLcVQxODh5dFphTlBIQkhSb1Nvc09QMnpwYk54V2hlZ19BYUlCUTVaLVdEYkstR2VSeUZSakdQaWE3S2V5LU5jTDVNZDdsZGYtd2JiQU9kMHhGYkZMUnZ2V1RzVDBQQmsyRnNnZw?oc=5",
-      "publicado_em": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"SEFAZ\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 48,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
       "id": "9613505a6de0df27",
       "titulo": "Prefeitura de Rio das Antas - SC abre processo seletivo para Engenheiro Civil - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnJ6Y3d1VzRoWko5WUlwVk9ibVlzTkJuUWptQnkyUEluTHhVU25LOW00d3ZBM19rYjE1LU1OTDc3TmttWnExT05FNXRtWFAwaThUMFBrTTZna3l3WWN4YXFTb1Z3ZUNNSkVqOU1PSXEydGRwNnZ0a2pQRzUtcm9xU25DcDMxRE43dU95V1RxUWNjV1VSd0Q3alF5eU1VLWtWdTdGNndSSXZRd1NrVE1iX280dXkxeGs?oc=5",
@@ -148,6 +122,19 @@
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 45,
       "novo_na_coleta": false
+    },
+    {
+      "id": "73e20b5d68ec6b16",
+      "titulo": "UFMS - MS abre Concurso Público para técnicos-administrativos em educação com vagas em várias cidades - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzdCM1NiSm0wZ1NGSXM0WU1rdXc2azZvSkVsTlBoUXR5ZmNiMEs3OWFodEZfTkxxVHZRMG5wZmJBUTZEM3paVHpxYXpxWWpzMjNILTRiT0JPU0FhQlJQSHh2SmpBVDkyOXlEYTI0MXQ5MnhKUjk1VzJpbkNMRVpuUGFaMFhOeWtRbEpWUXhUUXRiOE9TTXVtZ2VtUk1IektYZW9ONHg0cHFtZGZYMVJnSDhnX1FidmFEVjl4dEphQnRsVEtBX25jWHRUWHlYeVcxMzNrR1pYWQ?oc=5",
+      "publicado_em": "Mon, 30 Nov 2026 11:56:10 GMT",
+      "consulta": "\"concurso público\" \"engenharia\" \"Sul\" OR \"Sudeste\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "b1d594269778eeae",
@@ -2657,22 +2644,11 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "f697714e48fe201f",
-      "titulo": "Concurso TCE SP 2026: provas em outubro; 52 vagas! - Blog Gran Cursos Online",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xSE5FNkdYWm5BbHJvcHZYbVlFb3RRYXJKb0xBc0pLOFdhUzRaY21acHNQd2k2WFk1NVp3MjZqaENROEJkYkNaSnNnZWxLYTlhT1NZTG1pMVZOY1dlTElWWXZhYw?oc=5",
-      "publicado_em": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [],
-  "novas_noticias": 0,
-  "fontes_com_falha": 0
+  "falhas": [
+    "\"concurso público\" \"contador\" edital: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "novas_noticias": 1,
+  "fontes_com_falha": 1
 }

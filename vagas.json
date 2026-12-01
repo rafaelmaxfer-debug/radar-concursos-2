@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-30T11:56:38+00:00",
-  "total": 16,
+  "atualizado_em": "2026-12-01T13:08:17+00:00",
+  "total": 18,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -39,6 +39,25 @@
       "url": "https://himalayas.app/companies/turner-townsend/jobs/senior-cost-manager-quantity-surveyor-data-center-construction?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:53:10+00:00"
+    },
+    {
+      "id": "4ce5503b4e4e15dd1a",
+      "titulo": "Finance and Administration Manager (Caribbean – Remote)",
+      "empresa": "TheHiveCareers",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 74,
+      "prioridade_pontos": 54,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Finance and Administration Manager (Latin America – Remote) Job Overview We are seeking an experienced and results-driven Finance and Administration Manager to lead the company's financial operations and administrative functions across Latin America. This role is responsible for overseeing accounting, financial reporting, budgeting, compl",
+      "url": "https://himalayas.app/companies/thehivecareers/jobs/finance-and-administration-manager-caribbean-remote?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-11-01T11:42:31+00:00"
     },
     {
       "id": "02f7621027215fffd7",
@@ -153,6 +172,25 @@
       "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-27T21:00:27+00:00"
+    },
+    {
+      "id": "9fb5143b071444044c",
+      "titulo": "Civil Engineering Expert",
+      "empresa": "Anyone AI",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "engenharia",
+      "regiao": "remoto",
+      "compatibilidade": 61,
+      "prioridade_pontos": 47,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Civil Engineering Expert Help shape the future of AI by designing realistic civil engineering tasks that challenge advanced AI agents. Location: Remote Type: Contract / Part-time Commitment: 20 hours/week Compensation: US$30–60/hour Project duration: 2 months, with potential extension Availability: Immediate start About the role At Anyone",
+      "url": "https://himalayas.app/companies/anyone-ai/jobs/civil-engineering-expert?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-11-30T17:19:40+00:00"
     },
     {
       "id": "591a4270a8e2842d1e",

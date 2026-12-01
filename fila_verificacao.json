@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-30T11:56:34+00:00",
-  "total": 205,
+  "atualizado_em": "2026-12-01T13:08:12+00:00",
+  "total": 203,
   "fila": [
     {
       "id": "046fd306f3871012",
@@ -17,16 +17,6 @@
       "titulo": "CGU publica edital de concurso para 60 vagas de Auditor Federal de Finanças e Controle - Governo Federal",
       "url_noticia": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNk1RRGlOaGExWU1QejhyalVCQ2VZNzlTQi1BTkFIeTc5RGc2cjhNMGZVdTdROTNZai1ReTRyWHI0YmFWYlZNajZRZElwSktqVXhzZ0ZZSGMxNC1ReEdoNE5CQU1nNzB4MmQ1ZkYwaVVJdkI2bHF5STVzRFMxQ1VIWHdDc0dyZ0xTSHUySG44ZVNoOTJMYnAxUllEeHlVUThGZU9nMFNxNDNSeHdUb29fVXRWcUh5X3d1QmZGMDdkaW1kT2NGZTIxY0trWElwbUlmMk12dVotZjVYOFFzdWRxTUU5eEU1UXo4ZnRZ?oc=5",
       "publicado_em": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 48,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "ca2e70f92229a4e5",
-      "titulo": "Concurso SEFAZ-SC 2026: Saiu edital! 50 vagas de Auditor e R$ 25.337 - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR292Sjd5N1FQeHZzTi1qMGJrQzZxQkZmMnRCVWgxWGYtbTVZMmR4VmZoY3UwR2RqYUVGUGZMcWVnYkR2TjRnSkdjNS1nc0tKZEpqelFXS0x3ajFrTFlyZE1DVGNRRGx6cmwxRVR1OWFYaWMtc0RqQ0JydjdndlFTUXgxSkw2d3c4SjZBVnFKeUtFZE83Q2Q5RDl4Y3JiNHlnSDVVekRR?oc=5",
-      "publicado_em": "Wed, 02 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 48,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -67,16 +57,6 @@
       "titulo": "SEFAZ - SP retifica concurso público para Analista em Planejamento, Orçamento e Finanças Públicas - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTUxjZDhCZzlmSWhLYlotNFYzVHJsZ2RrdzN0OVRzWEUtbzl1S0JIOFMwSjdGQVhvc0d4N0xDazlFR2t2blFjdk15SzB4Y01leUJDeUhLVFM5THJjb2JFeHhzV2RJT3JNeUZGZVloUTEyYWZDWmp3ODBCbkUyc0s3Y2NiNkNJcVFjYTAtS2JURGdQbDc2aEp5Um5vdlRiR1hZZTZ4VFlybm9kcVFCcG9SRU8xcTdKLUtkeEcyTTgwRFZzcEZ1VmI2QkJOdU1KbFgz?oc=5",
       "publicado_em": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 48,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "1f5f40ba56e2affb",
-      "titulo": "Sefaz SC anuncia concurso na área de auditoria de finanças - ND Mais",
-      "url_noticia": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2wtdGd5RmpzemRJUEE0d3p2NFJRYUJPbWtLcVQxODh5dFphTlBIQkhSb1Nvc09QMnpwYk54V2hlZ19BYUlCUTVaLVdEYkstR2VSeUZSakdQaWE3S2V5LU5jTDVNZDdsZGYtd2JiQU9kMHhGYkZMUnZ2V1RzVDBQQmsyRnNnZw?oc=5",
-      "publicado_em": "Wed, 02 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 48,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -667,6 +647,16 @@
       "titulo": "UFBA - BA publica retificações de concurso público para técnicos-administrativos em educação - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNW1GTjRXZ2J0QV9kcFhfUDZ4dkp5bkh6QTY3dnEzTW9DTG9MYzRtNVlDRlFBZE9obkNpTWFHYVdic1FWYlBFXzlkV01TdlBEcm1MSDVkckFqdmphTWllSHVjT21uRGRBdExPajVlYnVOTHRXWmtuNHprT2pDWHAtbHR0b1RJdGV4VHY5eXJuLXRWTk5UcWN0VlYtTXVjdnJiN0MxWWJQNzM1ZnVxUXBhdE1QNUdyYnpGSkg0QlRRRFJGblVzMzcwaFhyYw?oc=5",
       "publicado_em": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "73e20b5d68ec6b16",
+      "titulo": "UFMS - MS abre Concurso Público para técnicos-administrativos em educação com vagas em várias cidades - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzdCM1NiSm0wZ1NGSXM0WU1rdXc2azZvSkVsTlBoUXR5ZmNiMEs3OWFodEZfTkxxVHZRMG5wZmJBUTZEM3paVHpxYXpxWWpzMjNILTRiT0JPU0FhQlJQSHh2SmpBVDkyOXlEYTI0MXQ5MnhKUjk1VzJpbkNMRVpuUGFaMFhOeWtRbEpWUXhUUXRiOE9TTXVtZ2VtUk1IektYZW9ONHg0cHFtZGZYMVJnSDhnX1FidmFEVjl4dEphQnRsVEtBX25jWHRUWHlYeVcxMzNrR1pYWQ?oc=5",
+      "publicado_em": "Mon, 30 Nov 2026 11:56:10 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -1387,16 +1377,6 @@
       "titulo": "Concurso TCE SE avança! Edital terá 20 vagas! - Estratégia Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HOXBYRkZhMmpXU042bTBmMkFfQ0JkUG1oRmgycEFkd3JINHJUUVBjcmVUY0VMUjEtdm9OTjk3ZU82dkVJbEhhUVZWZWhyQ19hWVdzLW84RzRkcW1mVFpxRnBEMkl4UEHSAWxBVV95cUxOUFNDYW9kWW5lS3RVcy1tMDJURHU1LUlNclh3YnZVdkp4Z3VHUjFSSmlYZFpJWkI1aUVneG1nTDVpVUFLeFc3MElxeTB5Y0RZR1RXOHlldUhtMldWeTZkNmplR0pZY3UtODZWQmk?oc=5",
       "publicado_em": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "f697714e48fe201f",
-      "titulo": "Concurso TCE SP 2026: provas em outubro; 52 vagas! - Blog Gran Cursos Online",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xSE5FNkdYWm5BbHJvcHZYbVlFb3RRYXJKb0xBc0pLOFdhUzRaY21acHNQd2k2WFk1NVp3MjZqaENROEJkYkNaSnNnZWxLYTlhT1NZTG1pMVZOY1dlTElWWXZhYw?oc=5",
-      "publicado_em": "Wed, 02 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "situacao": "Aguardando conferência de edital em fonte oficial",
