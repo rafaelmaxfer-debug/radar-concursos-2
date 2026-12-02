@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T13:08:05+00:00",
+  "atualizado_em": "2026-12-02T13:00:23+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -72,19 +72,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "3ffa5bde93151956",
-      "titulo": "Publicado o edital Sefaz SC com 50 vagas para Auditor! - Blog Gran Cursos Online — Notícias de Concursos Públicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbXpTcUFYQ25wdm04T3lyb3NzdXJ2ZGxsbmxKd2FHMm9YVFhzaHlwdnB6VVpLVmtLUmhsclRpOUNDRUdlM2FlTmdvYkdfemNsTk04amU3d3NTckRIV0FzZy1VSzloZXhyeF9CMUs2RjdQZzctQ1B0elNHQW1uZHNUemIyYXBuRmhMZ2xFZWVxSjFMdUVBY0RWV0VmVE9vQdIBngFBVV95cUxNbXpTcUFYQ25wdm04T3lyb3NzdXJ2ZGxsbmxKd2FHMm9YVFhzaHlwdnB6VVpLVmtLUmhsclRpOUNDRUdlM2FlTmdvYkdfemNsTk04amU3d3NTckRIV0FzZy1VSzloZXhyeF9CMUs2RjdQZzctQ1B0elNHQW1uZHNUemIyYXBuRmhMZ2xFZWVxSjFMdUVBY0RWV0VmVE9vQQ?oc=5",
-      "publicado_em": "Thu, 03 Sep 2026 12:42:51 GMT",
-      "consulta": "\"concurso público\" \"SEFAZ\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 48,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
-    },
-    {
       "id": "9613505a6de0df27",
       "titulo": "Prefeitura de Rio das Antas - SC abre processo seletivo para Engenheiro Civil - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnJ6Y3d1VzRoWko5WUlwVk9ibVlzTkJuUWptQnkyUEluTHhVU25LOW00d3ZBM19rYjE1LU1OTDc3TmttWnExT05FNXRtWFAwaThUMFBrTTZna3l3WWN4YXFTb1Z3ZUNNSkVqOU1PSXEydGRwNnZ0a2pQRzUtcm9xU25DcDMxRE43dU95V1RxUWNjV1VSd0Q3alF5eU1VLWtWdTdGNndSSXZRd1NrVE1iX280dXkxeGs?oc=5",
@@ -134,7 +121,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "b1d594269778eeae",
@@ -1330,19 +1317,6 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 20,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "89c07f45924add0f",
-      "titulo": "Concurso SEFAZ-SC e outros 7 editais abrem inscrições nesta sexta (04/09); veja lista - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMTZtSVl4Mi1KbnZXdzNocGFMeG9CM043d3EyeXhrdWwzdVdveVhyUE1jYnZEdkE4cERHUklKamx0THNHVjRreTYtNVJUUF95Snp2Q3UyVlFENlpXT2ZjZFE5SkdpZms0eEQzcFJLbGpodFZFQlNVSWJ5WkI3OFJlMm4tSXZ4dlRmdmZESTQ0Rno2dWg1bXZxYVl6V1pnN25TaHZRa2UyYW50ejI4cUw3M3VjT05qcnNheWNjVmJqSlloTzk4dFRYRFp3?oc=5",
-      "publicado_em": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"SEFAZ\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
-      "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
     },
     {
@@ -2646,9 +2620,7 @@
       "novo_na_coleta": false
     }
   ],
-  "falhas": [
-    "\"concurso público\" \"contador\" edital: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
-  "novas_noticias": 1,
-  "fontes_com_falha": 1
+  "falhas": [],
+  "novas_noticias": 0,
+  "fontes_com_falha": 0
 }

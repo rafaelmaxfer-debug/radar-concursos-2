@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-01T13:08:17+00:00",
-  "total": 18,
+  "atualizado_em": "2026-12-02T13:01:10+00:00",
+  "total": 17,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -98,9 +98,9 @@
       "publicado_em": "2026-11-19T16:51:16+00:00"
     },
     {
-      "id": "723f5596c47c9f941c",
-      "titulo": "Operations Manager | Property Management Lead",
-      "empresa": "Pavago",
+      "id": "1f5c4dd158472a668e",
+      "titulo": "Amazon Operations Manager (Fully Remote)",
+      "empresa": "Adaptive Teams",
       "localidade": "Remoto - elegivel Brasil",
       "remoto": true,
       "area": "gestao",
@@ -111,29 +111,10 @@
       "cidade_identificada": null,
       "proximidade_ordem": null,
       "salario_mensal_brl": null,
-      "resumo": "Operations Manager – Property Management Full-Time | Remote | EST Hours Location: LATAM | Supporting Miami & Orlando, Florida About the Role At Pavago , one of our clients is hiring an experienced Operations Manager to lead day-to-day operations for a growing U.S.-based residential property management company. This is a senior, hands-on l",
-      "url": "https://himalayas.app/companies/pavago/jobs/operations-manager-property-management-lead?utm_source=api",
+      "resumo": "Job Overview: We're a fast-growing Amazon first home and kitchen e-commerce brand, with plans to expand to other channels, seeking a rock-star Amazon Operations Manager to keep our operations running smoothly across supply chain, brand management and advertising. This is an exciting opportunity to join a high-impact team with tremendous r",
+      "url": "https://himalayas.app/companies/adaptive-teams/jobs/amazon-operations-manager-fully-remote-8770080418?utm_source=api",
       "fonte": "Himalayas",
-      "publicado_em": "2026-11-28T11:09:40+00:00"
-    },
-    {
-      "id": "23b78182262d2e0d38",
-      "titulo": "Project Manager — Technology, Automation & Cross-Department Operations",
-      "empresa": "Fountain Forward",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "gestao",
-      "regiao": "remoto",
-      "compatibilidade": 71,
-      "prioridade_pontos": 53,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "This is a remote position. REMOTE / WORK FROM HOME POSITION Before applying, please note: The entire application process must be completed in English. Fluent written and spoken English is required and will be evaluated. Applicants must be independent freelancers, not represented by another agency, and currently based in South America or A",
-      "url": "https://himalayas.app/companies/fountain-forward/jobs/project-manager-technology-automation-cross-department-operations?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-28T06:55:46+00:00"
+      "publicado_em": "2026-12-02T05:47:52+00:00"
     },
     {
       "id": "cf36806445049e0d18",
@@ -153,25 +134,6 @@
       "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T17:34:28+00:00"
-    },
-    {
-      "id": "b0a7dbe58df880ca3b",
-      "titulo": "Revenue Operations Manager",
-      "empresa": "Canonical",
-      "localidade": "Worldwide",
-      "remoto": true,
-      "area": "gestao",
-      "regiao": "remoto",
-      "compatibilidade": 74,
-      "prioridade_pontos": 51,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Canonical has opened management positions for exceptional Revenue Operations leaders to grow our global direct, alliance, channel, partner and online sales. Our Revenue Operations teams analyse and drive interventions to maximise net customer retention, and lead robust, repeatable processes to plan, manage and deliver revenue. As a Revenu",
-      "url": "https://himalayas.app/companies/canonical/jobs/revenue-operations-manager?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-27T21:00:27+00:00"
     },
     {
       "id": "9fb5143b071444044c",
@@ -286,6 +248,25 @@
       "url": "https://himalayas.app/companies/hireboost/jobs/civil-engineer-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:52:52+00:00"
+    },
+    {
+      "id": "8e8682fd2d5375bf99",
+      "titulo": "Construction Engineer - Fully Remote | Upto $140/hr",
+      "empresa": "Mercor",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "engenharia",
+      "regiao": "remoto",
+      "compatibilidade": 58,
+      "prioridade_pontos": 45,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Architecture, Engineering & Construction (AEC) Expert — Data Centers Type: Contract ",
+      "url": "https://himalayas.app/companies/mercor/jobs/construction-engineer-fully-remote-upto-140-hr?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-01T17:02:54+00:00"
     },
     {
       "id": "0ffcdf70675bb5f979",
