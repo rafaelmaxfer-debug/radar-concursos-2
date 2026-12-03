@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T13:00:23+00:00",
+  "atualizado_em": "2026-12-03T13:16:00+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -1109,19 +1109,6 @@
       "pontuacao_preliminar": 30,
       "prioridade_sugerida": "P4",
       "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "1506e49d36d6653f",
-      "titulo": "Concurso SEFAZ SC: inscrições abertas para 50 vagas e salário de R$ 25,3 mil - Magistrar",
-      "url_noticia": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qWkV6MzBKQzV6b3JMREdhSndEdHhMemdIQm9iNV9yNDZZcEhleE5DV0dtM1ZNMnlxYnZmRWNYdHU4NmhkaF9aVkE4WERucXM0REhyMm1ZN0RnNENYUlZUYmRnUWh4eElpTzN2OHNFdmt0dG1CS0p0U0VmY0x2dw?oc=5",
-      "publicado_em": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"SEFAZ\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 25,
-      "tipo_indicio": "Notícia menciona inscrições (não verificadas)",
       "novo_na_coleta": false
     },
     {
