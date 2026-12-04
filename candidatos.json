@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T13:16:00+00:00",
+  "atualizado_em": "2026-12-04T11:58:35+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -161,6 +161,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "fda3038fc319f373",
+      "titulo": "Concurso TCE BA: edital para Auditor pode sair em 2027! - Blog Gran Cursos Online",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLcU5SN0F2akMyXzJuVVk3WHpycUN0OVEwS0M2NHRmUHgxT05YZnhhQTRtZ0dmc0RKdWlCQzRud25WdWpoNE5vTWQyTFpHVE9pLV9TNU15NGtsVmhDeWRiM1FrQQ?oc=5",
+      "publicado_em": "Mon, 23 Nov 2026 16:43:13 GMT",
+      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona edital (não verificado)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "59465ca43538432d",
@@ -902,6 +915,19 @@
       "prioridade_sugerida": "P4",
       "tipo_indicio": "Notícia menciona inscrições (não verificadas)",
       "novo_na_coleta": false
+    },
+    {
+      "id": "b5f1949e21b89f41",
+      "titulo": "Murutinga do Sul abre inscrições para concurso público em outubro - Hojemais de Andradina SP - Hojemais.com.br",
+      "url_noticia": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQnJTVWEwZk1GWmhOV2JNSV8wMTNUTlc2UURaY3V2VVh5a25PUkhxdDNwS0pRUkszdGNpVElFUHVoZWFZc29qd2tCOF9WMjNZX0hSdGpJZldsTlRNRU5PT3U5M0hJNEptemhvMWhVQjBDU2l1ZUt3VVFOdjRKR1JSTllnYk56eTI2Sm1YN1N0dzZVeGNPZmVPamZTakdEOGx5b05tVHBSSGQ1ZmJJbVRucERlcm1ScUpkYUNOT1FR?oc=5",
+      "publicado_em": "Fri, 16 Oct 2026 16:32:49 GMT",
+      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona inscrições (não verificadas)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 35,
+      "novo_na_coleta": true
     },
     {
       "id": "af740cefdb805491",
@@ -2608,6 +2634,6 @@
     }
   ],
   "falhas": [],
-  "novas_noticias": 0,
+  "novas_noticias": 2,
   "fontes_com_falha": 0
 }
