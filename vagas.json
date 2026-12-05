@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-04T11:58:47+00:00",
-  "total": 22,
+  "atualizado_em": "2026-12-05T11:48:30+00:00",
+  "total": 23,
   "vagas": [
     {
       "id": "5faa04b6d5c64a5e80",
@@ -191,6 +191,25 @@
       "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T17:34:28+00:00"
+    },
+    {
+      "id": "0f41f6707416db9a24",
+      "titulo": "People Operations Manager",
+      "empresa": "Tremendous",
+      "localidade": "LATAM, Canada, USA",
+      "remoto": true,
+      "area": "gestao",
+      "regiao": "remoto",
+      "compatibilidade": 74,
+      "prioridade_pontos": 51,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researchers, marketers, HR teams, nonprofits, and platform business",
+      "url": "https://jobicy.com/jobs/158863-people-operations-manager-4",
+      "fonte": "Jobicy",
+      "publicado_em": "2026-12-05T03:06:44+00:00"
     },
     {
       "id": "9fb5143b071444044c",

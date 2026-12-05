@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T11:58:35+00:00",
+  "atualizado_em": "2026-12-05T11:48:19+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -173,7 +173,7 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "59465ca43538432d",
@@ -644,6 +644,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "bd93b1049da568b3",
+      "titulo": "Câmara de Caratinga - MG abre concurso público para o cargo de Contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa19fT1JBVi1KcEthUFR3eHc5NDlfUGIyazRSVTZLSDdVWGVRdlR2YmpjSWdXZGtBZE9zanlHU29OZ09KYjJlN19SblBuQk0yUUdlY3doWjJMZERaZkRIeTFweVNwRzllSkdIT3ZwRVdYeDBrOHA1Ym5pWDRtbmtDd3Zadl94UmtPUnpjcU5GMG9aMmYyUEJoU2Nrd2Qwdk1uMUU0Yl9samNrQVJGZjRV?oc=5",
+      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "e830fecf7ea5c4e0",
       "titulo": "Edital Gestão Governamental AP publicado; até R$ 8,3 mil - Estratégia Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2I3eUd5UFlSWnlFNjRadjU2VkdXZWprVVNJX2lXQkNsMkIyRHJFRHQ0RWVEZWVoSWJCdEpUMGFyMnRidXNkbXF5RHVGSTR1ZVNkckphcm1iWWx2b2oxalpzMldEZ1RqZ09Fa1BjUkxmU0JPZ2VVMVFianhLM3pWeUp0SFFfeWFWN04xZEJ3aVFpT2x10gGaAUFVX3lxTE9wZDUxMWJwckE4cTJFRTk0b1U3UE51VmNDcnZMQnJUcUJNS0ZJZmZ6RlhndkhjRWhzRVYwYlM2NWMtaEdxNXdyR1RTRGVETDdDWW5qRWlzZ2loUHlqQWctTnR6UHAyWWQxYTdBb3JwY0QzLWRsRlZhamUwR0xvdHdmUGh4TDNxT000dWRldGtDMjhkU1JBQzZYU1E?oc=5",
@@ -826,6 +839,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "d96e690c47b4b1a3",
+      "titulo": "IFPA abre concurso público para cargos técnico-administrativos em educação - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3UwalUtdXYwLVZIOExaSVFNMHI3Nzh6VUtrTlFTZDBWMzV3dXNsbHRlZTJyTlU2ckgtSl9HUDZVQ2o0cWZiUGxwU0NsZDN2TWxJUWgxWmY3ZHVnNzNKSjNKMERUSHZ6WExSUEVHLWFiSHZNbWhyanF1QnI4amVFWG5zOGRocGVxZl9sWF9TTGZVTk5td0hRV1gzXy1udVNKRVpFRlJGRzRQaFpPdy12YkkwTHNOQQ?oc=5",
+      "publicado_em": "Mon, 21 Sep 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"engenheiro civil\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "813c4871604f0365",
       "titulo": "Prefeitura de Engenheiro Paulo de Frontin - RJ prorroga inscrições para concurso público - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEtJaUxqeGNmd3d4bVdOYTBjT0IxQ0NxOHVaYzdNSlBGNnZMRGpBQ0p1cldmMXJqMGI0YnIxc3AwMlJGWEhVbEE2NnpMMnVSWkJ1UnBXQmlySWxhS3RLNHUxc3NjM0I4ekx4NVlad3BySU9RckNfVFlLcmE1WDAzMW9lN1RQc21rY2o3MnUzWWFpTVcwZDBmRjBSTTFVUGVoc0IxR2RMWUszODhyT0tYaktvSEo2bU9IdVhOQS1DaWVPRklYNGc?oc=5",
@@ -927,7 +953,7 @@
       "tipo_indicio": "Notícia menciona inscrições (não verificadas)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 35,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "af740cefdb805491",
