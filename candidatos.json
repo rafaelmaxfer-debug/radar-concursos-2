@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-05T11:48:19+00:00",
+  "atualizado_em": "2026-12-06T11:44:17+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -488,6 +488,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "a2f51ef0f2d22aa2",
+      "titulo": "Câmara de Coronel Xavier Chaves - MG abre concurso público para Analista Administrativo e Contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSlRtRU5NLS0tVGIwLUtGQUp6U0hGOFlXQmYwQ0hJTGlfMkJfUk5sRWxiY3BXWDV6Ym14eTg4aDhZVjJTRVl5OXZEOXBwU0lyRFdWYWZMRWZkMWZHSTluMUdxQUNWVDdpdXRlR0R6OEpKcy1Oc0l4cloxVXEwb2dweVVZaEduZDVyRXd5Qy1vejJzMGZsSHA0V0ZNTmdpZlRydkxhSTBsaHdKRmVseERfV2NHeG9TdFQ5Z1NyaXcxX0VSWElxdjFqdFNXTkVOR25CTU00?oc=5",
+      "publicado_em": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"analista administrativo\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "10b43ddf7ac91bb9",
       "titulo": "Concurso Previjuí (RS): edital para Contador e cargos de nível médio com até R$ 8,9 mil - Meu Preparatório",
       "url_noticia": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaER3czVBT3ZDNEFHZVYycUI5cnlyNXJMbjdBTWN4Qlg0ZXFmdk1JU2gzNU9MUm1lMzE3OWJuQUpLVE9KQk56cnJqSUJYS3FqUTgzbzlHRHNTOVY5RnhHZl9GQzlSeGt1QjBZX1FZYVNrVDhkX19QR1V3QTdEUkl4T3FOTkY1X2h1U09YTDZsLUJNSEpQUUdNRm5QTkZVdmROQXJ5RkZxWG5QQkktbUtVRGlXakhRcFRQRVRldk84RzJiQQ?oc=5",
@@ -654,7 +667,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "e830fecf7ea5c4e0",
@@ -849,7 +862,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "813c4871604f0365",
@@ -2644,22 +2657,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "f5f3176a608017dc",
-      "titulo": "Candidatos do concurso da Seap/RN já podem consultar locais de prova - Portal Na Boca da Noite",
-      "url_noticia": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wN0JvUGpGNUtQSVhETGQybklSNUcxbnc4dFlhbWU1WVpma0NpVWZzRHZlWkR2NVMtdWVkMzZzSndwdXdWUjlCTTVmVW5vUXUyQmNETWtoamhsY0xuUXRoTE5TZzZCbi14MEZIeE9n?oc=5",
-      "publicado_em": "Mon, 07 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 2,
+  "novas_noticias": 1,
   "fontes_com_falha": 0
 }

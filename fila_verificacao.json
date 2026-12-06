@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-05T11:48:26+00:00",
+  "atualizado_em": "2026-12-06T11:44:26+00:00",
   "total": 204,
   "fila": [
     {
@@ -437,6 +437,16 @@
       "titulo": "Câmara de Clementina - SP abre concurso para o cargo de Controlador Interno - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeU5FbG9qdXF4aGE4dTc1a21UcVZKbnAtM0l2b29IMVhIbnU4cUgxcFduN2t1RlV1b1JZNkNZazJHb0JkVTBUZlZlT2VLdnJLVWVZWG1hd0hlUlFDV1FzWDNucEdnaThoV0plb3FqQk1ZNUxFbGxwRWlhMi1vRUF0Rm1lNnNvbE9yNWk2Mk8zeExuQ3JGWXU2TFF6bkpJNjlnS20yNnVCb0hIWXVGc2l4UVYxNUE?oc=5",
       "publicado_em": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "a2f51ef0f2d22aa2",
+      "titulo": "Câmara de Coronel Xavier Chaves - MG abre concurso público para Analista Administrativo e Contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSlRtRU5NLS0tVGIwLUtGQUp6U0hGOFlXQmYwQ0hJTGlfMkJfUk5sRWxiY3BXWDV6Ym14eTg4aDhZVjJTRVl5OXZEOXBwU0lyRFdWYWZMRWZkMWZHSTluMUdxQUNWVDdpdXRlR0R6OEpKcy1Oc0l4cloxVXEwb2dweVVZaEduZDVyRXd5Qy1vejJzMGZsSHA0V0ZNTmdpZlRydkxhSTBsaHdKRmVseERfV2NHeG9TdFQ5Z1NyaXcxX0VSWElxdjFqdFNXTkVOR25CTU00?oc=5",
+      "publicado_em": "Wed, 28 Oct 2026 07:00:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -1107,16 +1117,6 @@
       "titulo": "CETESB - SP abre concursos públicos para diversos cargos - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWwwX0M5VnhZaXJCX1VKNWJmbUFoakNSeS04SzFFNG5rRDFodlZCR2E0czRraE1NMHNtN1ZpeXY5Sl9SQy1RUTh3SjZ1aVZrOVhWa3hxd0tvaWpxNHgxb3h0TmFpQlMyaUhhdmR6aU9MNk1PUktqZi1oWUU5WjY3SDh2bFdlYThBaVM0cFdCYnhoUjlVR2hpMGtJYw?oc=5",
       "publicado_em": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "f5f3176a608017dc",
-      "titulo": "Candidatos do concurso da Seap/RN já podem consultar locais de prova - Portal Na Boca da Noite",
-      "url_noticia": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wN0JvUGpGNUtQSVhETGQybklSNUcxbnc4dFlhbWU1WVpma0NpVWZzRHZlWkR2NVMtdWVkMzZzSndwdXdWUjlCTTVmVW5vUXUyQmNETWtoamhsY0xuUXRoTE5TZzZCbi14MEZIeE9n?oc=5",
-      "publicado_em": "Mon, 07 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "situacao": "Aguardando conferência de edital em fonte oficial",

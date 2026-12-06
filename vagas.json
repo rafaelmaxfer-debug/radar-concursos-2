@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-05T11:48:30+00:00",
-  "total": 23,
+  "atualizado_em": "2026-12-06T11:44:30+00:00",
+  "total": 26,
   "vagas": [
     {
       "id": "5faa04b6d5c64a5e80",
@@ -58,6 +58,25 @@
       "url": "https://himalayas.app/companies/turner-townsend/jobs/senior-cost-manager-quantity-surveyor-data-center-construction?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:53:10+00:00"
+    },
+    {
+      "id": "480b2fe8a5c9aef539",
+      "titulo": "Project Manager",
+      "empresa": "Alimentiv",
+      "localidade": "Argentina, Brazil, Mexico",
+      "remoto": true,
+      "area": "gestao",
+      "regiao": "sp",
+      "compatibilidade": 76,
+      "prioridade_pontos": 56,
+      "grau_importancia": "Média",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD compounds in development. We operate as ",
+      "url": "https://jobicy.com/jobs/167757-project-manager-9",
+      "fonte": "Jobicy",
+      "publicado_em": "2026-12-06T08:43:41+00:00"
     },
     {
       "id": "6b370f999c62d4f9e0",
@@ -136,6 +155,25 @@
       "publicado_em": "2026-12-03T13:40:56.251Z"
     },
     {
+      "id": "c42082dfaccc8f4f14",
+      "titulo": "Finance and Administration Manager (Caribbean – Remote)",
+      "empresa": "TheHiveCareers",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 74,
+      "prioridade_pontos": 54,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Finance and Administration Manager (Caribbean – Remote) Job Overview We are seeking an experienced and results-driven Finance and Administration Manager to lead the company's financial operations and administrative functions across Latin America. This role is responsible for overseeing accounting, financial reporting, budgeting, complianc",
+      "url": "https://himalayas.app/companies/thehivecareers/jobs/finance-and-administration-manager-caribbean-remote-6368339827?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-05T12:05:16+00:00"
+    },
+    {
       "id": "02f7621027215fffd7",
       "titulo": "Product Operations Manager (LatAm Only)",
       "empresa": "R2",
@@ -174,6 +212,25 @@
       "publicado_em": "2026-11-19T16:51:16+00:00"
     },
     {
+      "id": "6a553a1599b1b40067",
+      "titulo": "HR Operations Manager",
+      "empresa": "BeiGene",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "gestao",
+      "regiao": "remoto",
+      "compatibilidade": 71,
+      "prioridade_pontos": 53,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer. The HR Operations Manager manages",
+      "url": "https://himalayas.app/companies/beigene/jobs/hr-operations-manager?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-05T15:19:05+00:00"
+    },
+    {
       "id": "cf36806445049e0d18",
       "titulo": "Accounting Project Manager",
       "empresa": "Ryz Labs",
@@ -191,25 +248,6 @@
       "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T17:34:28+00:00"
-    },
-    {
-      "id": "0f41f6707416db9a24",
-      "titulo": "People Operations Manager",
-      "empresa": "Tremendous",
-      "localidade": "LATAM, Canada, USA",
-      "remoto": true,
-      "area": "gestao",
-      "regiao": "remoto",
-      "compatibilidade": 74,
-      "prioridade_pontos": 51,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Tremendous is the global platform built for businesses to send thousands of payouts to anyone, anywhere, for free. We're trusted by 20,000 organizations like Atlassian, MIT, and United Way to deliver gift cards and money to millions of recipients worldwide. Our customers (researchers, marketers, HR teams, nonprofits, and platform business",
-      "url": "https://jobicy.com/jobs/158863-people-operations-manager-4",
-      "fonte": "Jobicy",
-      "publicado_em": "2026-12-05T03:06:44+00:00"
     },
     {
       "id": "9fb5143b071444044c",
@@ -419,6 +457,25 @@
       "url": "https://himalayas.app/companies/micro1/jobs/senior-construction-trades-foreman-and-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-02T12:37:33+00:00"
+    },
+    {
+      "id": "6c944050d9d416473f",
+      "titulo": "Especialista em Operações Educacionais (Foco em Trading/Mercado Financeiro)",
+      "empresa": "VATA DOJO TREINAMENTO PROFISSIONAL E EDUCACAO FINANCEIRA LTD",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 53,
+      "prioridade_pontos": 42,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Você gosta de organizar processos, acompanhar pessoas, resolver problemas e transformar uma operação em algo cada vez mais eficiente? Estamos buscando uma pessoa para atuar à frente da nossa operação educacional , conectando gestão, mentores, moderadores e alunos e garantindo uma experiência organizada, próxima e de alto nível durante tod",
+      "url": "https://himalayas.app/companies/vata-dojo-treinamento-profissional-e-educacao-financeira-ltd/jobs/especialista-em-operacoes-educacionais-foco-em-trading-mercado-financeiro?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-05T13:33:25+00:00"
     },
     {
       "id": "3a0e2315dd95743886",
