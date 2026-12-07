@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-06T11:44:30+00:00",
-  "total": 26,
+  "atualizado_em": "2026-12-07T11:53:52+00:00",
+  "total": 25,
   "vagas": [
     {
       "id": "5faa04b6d5c64a5e80",
@@ -58,25 +58,6 @@
       "url": "https://himalayas.app/companies/turner-townsend/jobs/senior-cost-manager-quantity-surveyor-data-center-construction?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:53:10+00:00"
-    },
-    {
-      "id": "480b2fe8a5c9aef539",
-      "titulo": "Project Manager",
-      "empresa": "Alimentiv",
-      "localidade": "Argentina, Brazil, Mexico",
-      "remoto": true,
-      "area": "gestao",
-      "regiao": "sp",
-      "compatibilidade": 76,
-      "prioridade_pontos": 56,
-      "grau_importancia": "Média",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD compounds in development. We operate as ",
-      "url": "https://jobicy.com/jobs/167757-project-manager-9",
-      "fonte": "Jobicy",
-      "publicado_em": "2026-12-06T08:43:41+00:00"
     },
     {
       "id": "6b370f999c62d4f9e0",
@@ -174,9 +155,9 @@
       "publicado_em": "2026-12-05T12:05:16+00:00"
     },
     {
-      "id": "02f7621027215fffd7",
-      "titulo": "Product Operations Manager (LatAm Only)",
-      "empresa": "R2",
+      "id": "0136263ff97c3d8d94",
+      "titulo": "Project Manager",
+      "empresa": "Alimentiv",
       "localidade": "Remoto - elegivel Brasil",
       "remoto": true,
       "area": "gestao",
@@ -187,10 +168,10 @@
       "cidade_identificada": null,
       "proximidade_ordem": null,
       "salario_mensal_brl": null,
-      "resumo": "At R2 , we believe that small and medium businesses are the productive engine of society. Small and medium businesses (SMBs) make up over 90% of companies in Latin America, yet they face a trillion-dollar credit gap. Our mission is to unlock SMBs’ potential by providing financial solutions tailored to their needs. We are reimagining the f",
-      "url": "https://himalayas.app/companies/r2/jobs/product-operations-manager-latam-only?utm_source=api",
+      "resumo": "Alimentiv is a global CRO with a singular focus: advancing therapies for patients with gastrointestinal diseases. GI is our WHY and for more than 30 years that purpose has driven our scientific rigour, operational excellence, and deep therapeutic expertise, including supporting more than 70% of IBD compounds in development. We operate as ",
+      "url": "https://himalayas.app/companies/alimentiv/jobs/project-manager-5183994673?utm_source=api",
       "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:01:31+00:00"
+      "publicado_em": "2026-12-07T04:01:29+00:00"
     },
     {
       "id": "c12e4e310915af79cc",
@@ -269,9 +250,9 @@
       "publicado_em": "2026-11-30T17:19:40+00:00"
     },
     {
-      "id": "591a4270a8e2842d1e",
-      "titulo": "Construction Estimating & Project Management Specialist (Fully-Remote)",
-      "empresa": "Moonlight Staffing LLC",
+      "id": "89e6c7ae763efef485",
+      "titulo": "Senior Construction Consultant",
+      "empresa": "Altus Group",
       "localidade": "Remoto - elegivel Brasil",
       "remoto": true,
       "area": "engenharia",
@@ -282,10 +263,10 @@
       "cidade_identificada": null,
       "proximidade_ordem": null,
       "salario_mensal_brl": null,
-      "resumo": "Parity Homes is hiring a Virtual Project Manager (Construction) to support active development projects remotely. You'll work directly with the Director of Construction to drive documentation, scheduling, vendor coordination, and financial tracking across 30+ rowhome rehabilitation projects in West Baltimore. This is a high-ownership role ",
-      "url": "https://himalayas.app/companies/moonlight-staffing-llc/jobs/construction-estimating-project-management-specialist-fully-remote?utm_source=api",
+      "resumo": "Compensation Range: $97,000 - $105,000 USD Compensation Disclaimer: The salary range listed reflects the base pay for this role at Altus Group and is provided where required by local regulations. Actual offers may differ based on experience, market conditions, and other relevant factors. The range does not include additional compensation ",
+      "url": "https://himalayas.app/companies/altus-group/jobs/senior-construction-consultant?utm_source=api",
       "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:43:47+00:00"
+      "publicado_em": "2026-11-19T18:11:10+00:00"
     },
     {
       "id": "374a17e0f0ef7a61da",

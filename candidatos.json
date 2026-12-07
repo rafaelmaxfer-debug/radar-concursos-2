@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T11:44:17+00:00",
+  "atualizado_em": "2026-12-07T11:53:40+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -498,7 +498,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "10b43ddf7ac91bb9",
@@ -2660,6 +2660,6 @@
     }
   ],
   "falhas": [],
-  "novas_noticias": 1,
+  "novas_noticias": 0,
   "fontes_com_falha": 0
 }
