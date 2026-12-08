@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-07T11:53:52+00:00",
-  "total": 25,
+  "atualizado_em": "2026-12-08T11:57:52+00:00",
+  "total": 26,
   "vagas": [
     {
       "id": "5faa04b6d5c64a5e80",
@@ -250,9 +250,9 @@
       "publicado_em": "2026-11-30T17:19:40+00:00"
     },
     {
-      "id": "89e6c7ae763efef485",
-      "titulo": "Senior Construction Consultant",
-      "empresa": "Altus Group",
+      "id": "591a4270a8e2842d1e",
+      "titulo": "Construction Estimating & Project Management Specialist (Fully-Remote)",
+      "empresa": "Moonlight Staffing LLC",
       "localidade": "Remoto - elegivel Brasil",
       "remoto": true,
       "area": "engenharia",
@@ -263,10 +263,29 @@
       "cidade_identificada": null,
       "proximidade_ordem": null,
       "salario_mensal_brl": null,
-      "resumo": "Compensation Range: $97,000 - $105,000 USD Compensation Disclaimer: The salary range listed reflects the base pay for this role at Altus Group and is provided where required by local regulations. Actual offers may differ based on experience, market conditions, and other relevant factors. The range does not include additional compensation ",
-      "url": "https://himalayas.app/companies/altus-group/jobs/senior-construction-consultant?utm_source=api",
+      "resumo": "Parity Homes is hiring a Virtual Project Manager (Construction) to support active development projects remotely. You'll work directly with the Director of Construction to drive documentation, scheduling, vendor coordination, and financial tracking across 30+ rowhome rehabilitation projects in West Baltimore. This is a high-ownership role ",
+      "url": "https://himalayas.app/companies/moonlight-staffing-llc/jobs/construction-estimating-project-management-specialist-fully-remote?utm_source=api",
       "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T18:11:10+00:00"
+      "publicado_em": "2026-12-07T16:50:02+00:00"
+    },
+    {
+      "id": "7a352f1007353c0293",
+      "titulo": "Engenheiro de Estruturas (Home-Office)",
+      "empresa": "Flux EstruturasInteligentes LTDA",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "engenharia",
+      "regiao": "remoto",
+      "compatibilidade": 61,
+      "prioridade_pontos": 47,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Somos uma empresa jovem, com espírito de inovação e, acima de tudo, entendemos nosso papel social tanto como engenheiros, quanto como pessoas. Valorizamos a diversidade, a inclusão e o respeito. Procuramos profissionais de Engenharia Civil com experiência em cálculo estrutural de alvenaria estrutural e concreto armado, e que gostam de um ",
+      "url": "https://himalayas.app/companies/flux-estruturasinteligentes-ltda/jobs/engenheiro-de-estruturas-home-office?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-08T06:33:43+00:00"
     },
     {
       "id": "374a17e0f0ef7a61da",

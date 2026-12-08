@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T11:53:40+00:00",
+  "atualizado_em": "2026-12-08T11:57:42+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -1123,6 +1123,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
       "novo_na_coleta": false
+    },
+    {
+      "id": "61b30a6f51ce0659",
+      "titulo": "Concurso da UFMS tem vagas em Nova Andradina e salários de até R$ 13,7 mil - Jornal da Nova",
+      "url_noticia": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVVlHMFNOdE5rbXNCNmJOWkZqeW1ueGpIVXVxQUtEcnBQVS1odXE2UXZ1a0Z0aGE5bXBrQlhDQ1pXLVpBXzVsWkJqUXF5dTJNLUFUd2Y4U2RuTnNULVJ5dm1IV1FZblg5N3g2R1E4VlpuaFdrUVVicjlLZGd6bm5QQmQwcWNOR1ZzVFF3eF8zR1BUdDlRdjRpSEt5ZTdBMHlZUFd3TTFON1o0ZGkzd2J0YVM2dy1BQQ?oc=5",
+      "publicado_em": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 30,
+      "novo_na_coleta": true
     },
     {
       "id": "9cbb33981bf77b79",
@@ -2644,22 +2657,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "novo_na_coleta": false
-    },
-    {
-      "id": "9bb909ce6225ac64",
-      "titulo": "Câmara de Pau dos Ferros-RN abre concurso público com vagas de até R$ 4.714 - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2ljUm1QRkMzd2UwQlJhZzJRMDAtNkFiaEt5d0w1cDRvQ0p3VzlLV0s5YnVhNWtjakxGZFNXUGpYZ3JGTFRjYS1XZVMtRVhEanJ3OGZBOV9pQmxyMjBVTS00YWhWN2g0TjluMkJSNDNqU2hGUHR6cWkxM0RJb3VaT3FhZjIzOGJxZ0tEc1B5Z0VzOFpMTzRkc202ZHptdXFzRmVyOUxfcC1jWTRRMTN4Z2pTZ3N3aHVNMzlxQVVGRkNINU1S?oc=5",
-      "publicado_em": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"controlador interno\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 0,
+  "novas_noticias": 1,
   "fontes_com_falha": 0
 }

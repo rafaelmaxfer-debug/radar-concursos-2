@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T11:53:47+00:00",
+  "atualizado_em": "2026-12-08T11:57:49+00:00",
   "total": 204,
   "fila": [
     {
@@ -777,6 +777,16 @@
       "titulo": "Cidade da região abre concurso público com salários de até R$ 8,1 mil - Jornal A Cidade de Votuporanga",
       "url_noticia": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRzVCNUZVcGNpamNVOXg3SUJEeXpRZFdrNFhWYU50dGN4VldKMEY2Qm5fZ1o2TkFQOFUzSnhFMFFpem1WT2dRcnAyci1GVU5BX0EtVzVNNko4ZHlZaHhWSlNiTmR5TWNVdWdackl4Z2xETmEwbzdqbjJIaGljNUZvRlgzWVFVQnVJV3VtUnB4aFIzaFk5VDNNUG54X2dLRXZFZVhndVhVck96X1YyY0hVeGpoYmNYYkhEUHkwZDBzLU02eUpoZFVJ?oc=5",
       "publicado_em": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 30,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "61b30a6f51ce0659",
+      "titulo": "Concurso da UFMS tem vagas em Nova Andradina e salários de até R$ 13,7 mil - Jornal da Nova",
+      "url_noticia": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVVlHMFNOdE5rbXNCNmJOWkZqeW1ueGpIVXVxQUtEcnBQVS1odXE2UXZ1a0Z0aGE5bXBrQlhDQ1pXLVpBXzVsWkJqUXF5dTJNLUFUd2Y4U2RuTnNULVJ5dm1IV1FZblg5N3g2R1E4VlpuaFdrUVVicjlLZGd6bm5QQmQwcWNOR1ZzVFF3eF8zR1BUdDlRdjRpSEt5ZTdBMHlZUFd3TTFON1o0ZGkzd2J0YVM2dy1BQQ?oc=5",
+      "publicado_em": "Thu, 08 Oct 2026 07:00:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -1707,16 +1717,6 @@
       "titulo": "Câmara de Fraiburgo - SC abre concurso público com remunerações de até R$ 6.747,11 - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYmdTRTZnN0NvbHlveGVjMG5QVVJBb2J3dUJxc2xmTUJITkZvRV9odjA2V3ZXN2d3cTVyUXZBM2lseFBtNVhrV09IaUd1ZERRa2ZQZ3kzWmhNTWJyZjJJT0pyQmdhTk5KcVdmc2l6c0pPeHlmY3lhVkp3NzJiU3VleUluZGlqMkpCN0g0RUtfNVppaEltUEl4NnpGRWF0bUNzMEQ3aXpWQ18yWGw1Qkw5Qkc1Zlo?oc=5",
       "publicado_em": "Wed, 07 Oct 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "9bb909ce6225ac64",
-      "titulo": "Câmara de Pau dos Ferros-RN abre concurso público com vagas de até R$ 4.714 - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2ljUm1QRkMzd2UwQlJhZzJRMDAtNkFiaEt5d0w1cDRvQ0p3VzlLV0s5YnVhNWtjakxGZFNXUGpYZ3JGTFRjYS1XZVMtRVhEanJ3OGZBOV9pQmxyMjBVTS00YWhWN2g0TjluMkJSNDNqU2hGUHR6cWkxM0RJb3VaT3FhZjIzOGJxZ0tEc1B5Z0VzOFpMTzRkc202ZHptdXFzRmVyOUxfcC1jWTRRMTN4Z2pTZ3N3aHVNMzlxQVVGRkNINU1S?oc=5",
-      "publicado_em": "Wed, 09 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "situacao": "Aguardando conferência de edital em fonte oficial",
