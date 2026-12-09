@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-08T11:57:52+00:00",
-  "total": 26,
+  "atualizado_em": "2026-12-09T12:31:35+00:00",
+  "total": 25,
   "vagas": [
     {
       "id": "5faa04b6d5c64a5e80",
@@ -58,6 +58,25 @@
       "url": "https://himalayas.app/companies/turner-townsend/jobs/senior-cost-manager-quantity-surveyor-data-center-construction?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:53:10+00:00"
+    },
+    {
+      "id": "189a709fcadd7ab06f",
+      "titulo": "Senior Operations Manager",
+      "empresa": "Veta Virtual",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "gestao",
+      "regiao": "remoto",
+      "compatibilidade": 77,
+      "prioridade_pontos": 56,
+      "grau_importancia": "Média",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Launch Your Next Successful Chapter with Veta Virtual ! 🚀 🌍 Remote | ⏰ Full-Time | 🧩 Operations | 🤖 AI-Native Team Veta Virtual is hiring a Senior Operations Manager for one of our high-growth clients, an AI-native digital agency. This role makes the business run smoothly. You will work across three business units: People and Finance, Sal",
+      "url": "https://himalayas.app/companies/veta-virtual/jobs/senior-operations-manager?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-09T03:39:29+00:00"
     },
     {
       "id": "6b370f999c62d4f9e0",
@@ -174,6 +193,25 @@
       "publicado_em": "2026-12-07T04:01:29+00:00"
     },
     {
+      "id": "29ee1ebdee87ea84b4",
+      "titulo": "3611: Project Manager - Device Lifecycle Management",
+      "empresa": "mazzatech",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "gestao",
+      "regiao": "remoto",
+      "compatibilidade": 71,
+      "prioridade_pontos": 53,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Gerente de Projetos – Gestão do Ciclo de Vida de Dispositivos (Project Manager – Device Lifecycle Management) Vaga - 100% Home Office Inglês -- Avançado - Conversação com times do USA Objetivo da posição Esta posição é responsável pela gestão operacional diária do serviço de gestão do ciclo de vida de dispositivos (Device Lifecycle Manage",
+      "url": "https://himalayas.app/companies/mazzatech/jobs/3611-project-manager-device-lifecycle-management?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-08T20:31:25+00:00"
+    },
+    {
       "id": "c12e4e310915af79cc",
       "titulo": "Administrative Manager",
       "empresa": "Latino Legends",
@@ -210,25 +248,6 @@
       "url": "https://himalayas.app/companies/beigene/jobs/hr-operations-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-05T15:19:05+00:00"
-    },
-    {
-      "id": "cf36806445049e0d18",
-      "titulo": "Accounting Project Manager",
-      "empresa": "Ryz Labs",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 68,
-      "prioridade_pontos": 51,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "This is a full-time, remote position from LatAm only. About the role Our client's Large Loss Division is seeking a highly organized and detail-oriented National Large Loss Project Accountant to support financial administration, project documentation, billing coordination, and partner franchise management for large commercial restoration p",
-      "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:34:28+00:00"
     },
     {
       "id": "9fb5143b071444044c",
@@ -402,25 +421,6 @@
       "publicado_em": "2026-12-01T17:02:54+00:00"
     },
     {
-      "id": "0ffcdf70675bb5f979",
-      "titulo": "02_Dedicated Senior Controller (AI-Enabled)",
-      "empresa": "Cobalto Talent",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 56,
-      "prioridade_pontos": 44,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
-      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_dedicated-senior-controller-ai-enabled?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:00:39+00:00"
-    },
-    {
       "id": "2d606cddf0a9232861",
       "titulo": "02_Senior Financial Controller (AI-Enabled)",
       "empresa": "Cobalto Talent",
@@ -457,25 +457,6 @@
       "url": "https://himalayas.app/companies/micro1/jobs/senior-construction-trades-foreman-and-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-02T12:37:33+00:00"
-    },
-    {
-      "id": "6c944050d9d416473f",
-      "titulo": "Especialista em Operações Educacionais (Foco em Trading/Mercado Financeiro)",
-      "empresa": "VATA DOJO TREINAMENTO PROFISSIONAL E EDUCACAO FINANCEIRA LTD",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 53,
-      "prioridade_pontos": 42,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Você gosta de organizar processos, acompanhar pessoas, resolver problemas e transformar uma operação em algo cada vez mais eficiente? Estamos buscando uma pessoa para atuar à frente da nossa operação educacional , conectando gestão, mentores, moderadores e alunos e garantindo uma experiência organizada, próxima e de alto nível durante tod",
-      "url": "https://himalayas.app/companies/vata-dojo-treinamento-profissional-e-educacao-financeira-ltd/jobs/especialista-em-operacoes-educacionais-foco-em-trading-mercado-financeiro?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-05T13:33:25+00:00"
     },
     {
       "id": "3a0e2315dd95743886",

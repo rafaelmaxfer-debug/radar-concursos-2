@@ -1,7 +1,31 @@
 {
-  "atualizado_em": "2026-12-08T11:57:53+00:00",
+  "atualizado_em": "2026-12-09T12:31:35+00:00",
   "total": 32,
   "oportunidades": [
+    {
+      "id": "b72ac36a850211b513",
+      "titulo": "Metrô de SP assina contrato de R$ 1,5 milhão para levantamentos da Linha 22-Marrom - Metrô CPTM",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbnduVUxOYWliU2x4WUgxVGlPVHROSlhyczJUdmZFUnFoQWVFYmNwanZOUm1HLWlnTlNzSkZHcUpQSDFwVHFmRWxaTkF0Z2theUgtbUJsT2N1MXAxR1EzdEREOGF3VS1VcHU3ekJidUxTNVhwblh1RjBSVF9kODhSaW9VQVBDNTYzSHB3OHRvQUVGQ3NBelVENHQ5SnlVc2I3ckRINUZnZVFWUkJwckxF?oc=5",
+      "publicado_em": "2026-12-09T08:55:12+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "7b308da15199ef5936",
+      "titulo": "Infravia-PR e Atricon firmam acordo sobre obras rodoviárias - www.correiodamanha.com.br",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSENMdDI4M2NZb3dwN3lJa2ZrNk5uV1ByeWtXSXZva0RxLVR5dTZ6bUE2N1BuOFZmNW5EVmhSLWJrcmRWd29KRG9vYmtsUXZxNURvNHg4eUJlUXRUQk1sN3ZBZG1wUGZkc3dHVUpHc3hOeDB0OEZYcjNkQ0EwUkphZ2xjdDhHZ2czNzZEMnBtcGMwMW45QTV6MTlaamFlS1BOTG9IbS1WVTBzelJ6aDJIRXlyZTRvMC1QNmJGcmVzd1M4bkp4?oc=5",
+      "publicado_em": "2026-12-09T06:01:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "96fcce42e4d8eb34b4",
+      "titulo": "Santa Casa de Fernandópolis abre processo seletivo com vagas para diferentes áreas e níveis de escolaridade - Região Noroeste",
+      "categoria": "Empregos regionais",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNk1ZdVhQUU0tbWFNTFc0ZkM3RDRPaDM2ZFJVVDZyLVlQeXpYM2RoSnloWmhFeE9NMG92S0pzZnBpSXpNeWNlRkhwajJDR1ZmSVRha1RLci1jTi1zZmZoSFRoUHFhMDhnY3hKSVB4MDBST0oxc2NkNzhvUUFGdUxScEdpMmphRUF6M3lwRG54azhiM01YdU84LXgxdUgtbVpJVlFvM0QzS2JJdk1oZWotV2NtVUFYbjRlMTZsTjBWLWtFOW5Mb2ZIUWUxclNMN3Za?oc=5",
+      "publicado_em": "2026-12-08T14:30:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
     {
       "id": "2e8004f0b2c0404c38",
       "titulo": "Concurso Cetesb SP: últimos dias de inscrição para 107 vagas - Central de Concursos",
@@ -232,30 +256,6 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSmVGay1qUDl1N2N2bzRoZ2lJSTVZazdVNmZKZWlrRE9YeV9WWFFaVHFMNkZQRkVQcHQyYjhWVm1mQWJ0UUJmRkJHRUI3akxESENFanQxRVl3U005YVg0V2NiRlYtdUlYd2l5TUNWSzJhUXlROC1Td3dlVEdvdy1MRDQzUVlZbFRhUVVJUnFaOFpiSzdad1p2M0RPeUdFSlF6N2ZTUjk2dUlpVjc0c2ZidkNhZEF5TmlfRURPdWdDczdxYmZGVV9hNnVTRGtvdw?oc=5",
       "publicado_em": "2026-11-10T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "e619b9ca3a17871617",
-      "titulo": "Estado avança em licitação para pavimentação de trecho da MS-386 na região de fronteira - Fátima News",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMFQ0U3lzMnBvX3U5TWxCeDRNSXlMa3FPNzdCUEg1QTNoNlRHQ2dRcVQwYVFZd3pkQkM5aVZlY0MybjdseFI4YnNXRG5jclN1TU00LWdJNGEtSmZkdkdYWFoxNHA0WXhQXy16RTJ3ZmZFUHFrcEJXWnotODkxTmdMVGZFMTVnMmlGUUpGR3VUeUFjS0lZSU9KUVZnSWJ3aldUbHc1QVZ4SWgzTWN0YURoV01FYXotSlVfbUJSV0NCcnc1VnhHNUFJVkhjMW1RUUdHXzZ0NzZjOV9qNXNjbGc?oc=5",
-      "publicado_em": "2026-11-09T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "bdf931138a1d9fb71d",
-      "titulo": "Estado avança em licitação para pavimentação de trecho da MS-386 na região de fronteira - Bonito Informa",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNWpFdk00emFqTjJJZjlySEZIeGhSUTZMUUdBRElPVV8yd2ozOWxsQWxFSEZRT2FnMURjRHdhMmRwQ00zanRKdW9sMnphM0lIZ1Z4S2FaOGdpSzBRV1d4ZVhKaWhMOG5ad3hDOEV1RjNCM2hzVTE0cGxoN2gyaU5HNHcwU19peHo3RXdiUXJvbGhDQ0V0NHROZ2UwYTc5VV9zUDVzRWZxOHQzaURsNUFSUm5aekF2SlZsUWRheWMwbWpPNXo0ZFliRFpFNzFnbmcxM3Nn?oc=5",
-      "publicado_em": "2026-11-09T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "aed369f1a03f6eaa6c",
-      "titulo": "Prefeitura de Cuiabá autoriza concurso público com 198 vagas para fiscais de nível superior - Repórter MT",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR2k3amQ5UlJERU0tbXFfYUc1cnI5ZHk3c1RMbDcyVkM0UEFJaXFVdnhjVFVidXdhcGtWN25ncm1rdkhkdlR0VUN5WkFTSnFtMmNqbnVmUWZPMjVXbnBvdTdPR0tDT3d4ckdEQmM3QWYtaHhvRGlLcFk0RUF5MDNMVVZYdHZtR2ZpS0RNWUZJN1dDeVJFNEFzUldQQ0k2eTZwTGdubUR3RklhblNFRUkyZ3BZTkptdjR6Q2gtZl9ibGdsbzY1X2UwWXF3?oc=5",
-      "publicado_em": "2026-11-09T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     }
   ],

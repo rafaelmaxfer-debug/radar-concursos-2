@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T11:57:42+00:00",
+  "atualizado_em": "2026-12-09T12:31:22+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -109,6 +109,19 @@
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 45,
       "novo_na_coleta": false
+    },
+    {
+      "id": "67064e3490eee1ca",
+      "titulo": "Concurso IF-Sudeste MG 2026/2027 é aberto para Técnicos Administrativos - Ache Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTBuWEVnb1dmd004SldVQ3EwS0ZEbnRGcl9OWHVXd25TeGJWVE5CMVhXMGJ3OHItVl9OYVJEUlpzVEM4cUMzUjAzbWd1dTdGSzg3Mm9ob0xMa0ZxNC02ZE1sRnFTUnFILWk3aEJpa0l1UWppVFJMRTZXeTE0QU55b0RDRXk1b0p5OVJoc2VGN2lXM2xkU3dxeGMybzY2ZmFZc0NpaS0tMEY4MVFkdmFSYXI3Uk4?oc=5",
+      "publicado_em": "Wed, 09 Dec 2026 10:18:42 GMT",
+      "consulta": "\"concurso público\" \"engenharia\" \"Sul\" OR \"Sudeste\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "73e20b5d68ec6b16",
@@ -499,6 +512,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "70ad1d2815afd9b9",
+      "titulo": "Prefeitura de Realeza - PR abre concurso público para Controlador Interno e Procurador Jurídico - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWm54NTJZLWx1UndZM2REQmZ3SGZTVnBMUnEtSFdzYzM5OVpwT0tyaWhsWm1TLTd5NW5FZVRVREZYSVVtN0xBTE1YeklsdjlIdGhyeWl3VThlZ2NGVzBRSV9PS2Fia0VmT3ZRd08yUWgzQ2lxQm5ISHRIUkpsOXhWUE1iOGtWT281TEgybDZWNTRBalVXR0M0M1hDTk84UU9Eam9iR2JUWEpPRllGTWNDZFJxUTg5QzVYNmtpUjJfWVhkNFlXZ3B1WVpFQ3JES0U?oc=5",
+      "publicado_em": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"controlador interno\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "10b43ddf7ac91bb9",
@@ -930,19 +956,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "d414922b0165f7af",
-      "titulo": "Concurso para Auditor Estadual de Finanças Públicas de SC tem edital publicado com 50 vagas e remuneração de R$ 25.337,61 - jornaltribuna.com.br",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT3NuYWNrb1p4RHZGSUx2U1JBcEhpZlhaOU1ra0ozbjFEVkJsd0xLLWNSQ3l4SW5hME5JWGduUjBTVTltVTFnWXAwc291dHd6bEVfVWdhcXhtaW9WOW1pZUZqRlR1MFJkVHBXZmJveVowNVc0WVVpQ09seklpVkI5YlBFMkY1ZjdDNFFfQzVVOWl6YXBZLUxVSnJYNmMtajZ2SmszZW1mb0hJREttc0F3Q2gtaXE3MHAwUTRzY2tCQl82T1pCN0YxOGpJRXA4cFQ1Z2RlVTNYN3ViNUUtMUtsVjc1X0xFYmJ0RkRkclBYa3hGMEF3?oc=5",
-      "publicado_em": "Thu, 10 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
       "id": "c47fb7dc75382157",
       "titulo": "CORECA abre inscrições para Concurso Público com vagas na Casa Abrigo de Jales - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTdUek9LSmpKd1g2VG8zbEdwUF9JSnllakd2cW16VzZzSGR1UG5SUkdrd2RzWnNUUWtrZXU0bVB6UUFXRUFYQThwZE12aFZGbjkxMXhHRE5CeEU4UWxDRm85SldzV2pJM1lidVl3bEp5QTJCS2czSk00WUFWZ0tvSHE0dHd3eFBTZVBCZXNSQWo0NC1jUjdfLXpFczFpSkVnb21LN1Zn?oc=5",
@@ -1135,7 +1148,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "9cbb33981bf77b79",
@@ -2659,7 +2672,12 @@
       "novo_na_coleta": false
     }
   ],
-  "falhas": [],
-  "novas_noticias": 1,
-  "fontes_com_falha": 0
+  "falhas": [
+    "\"concurso público\" \"gestor público\" edital: HTTPError: HTTP Error 429: Too Many Requests",
+    "\"concurso público\" \"auditor\" \"controle\" edital: HTTPError: HTTP Error 429: Too Many Requests",
+    "\"concurso público\" \"Fernandópolis\" OR \"Jales\" OR \"Votuporanga\": HTTPError: HTTP Error 429: Too Many Requests",
+    "\"concurso público\" \"engenheiro civil\" \"Paraná\" OR \"Mato Grosso do Sul\": HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "novas_noticias": 2,
+  "fontes_com_falha": 4
 }
