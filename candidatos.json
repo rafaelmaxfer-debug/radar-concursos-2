@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T12:31:22+00:00",
+  "atualizado_em": "2026-12-10T12:30:42+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -111,6 +111,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "5995ca85481bdae8",
+      "titulo": "Câmara de Caratinga - MG abre concurso para cargo de contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOE9XV19fT01KVFBaQ2tWUGk1dEtabTVCbUJLQ1Y3M2hlYlM1ZHcxaDhTdXY5d2pYcnBpekFraDZvSWlQNWNzaU5lRmwxWmo5eXF6ZnRuekFFejg1RVUtYkMxOTFHYnNZeWtkeWFDUDd3QkVPUlNKTFR0Y2lGUmxIemNkdU1OWVpJQ3RSdFBrMUVQSnN6RGRVWVBDQjdmdHlKS3c?oc=5",
+      "publicado_em": "Wed, 09 Dec 2026 12:38:23 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "67064e3490eee1ca",
       "titulo": "Concurso IF-Sudeste MG 2026/2027 é aberto para Técnicos Administrativos - Ache Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTBuWEVnb1dmd004SldVQ3EwS0ZEbnRGcl9OWHVXd25TeGJWVE5CMVhXMGJ3OHItVl9OYVJEUlpzVEM4cUMzUjAzbWd1dTdGSzg3Mm9ob0xMa0ZxNC02ZE1sRnFTUnFILWk3aEJpa0l1UWppVFJMRTZXeTE0QU55b0RDRXk1b0p5OVJoc2VGN2lXM2xkU3dxeGMybzY2ZmFZc0NpaS0tMEY4MVFkdmFSYXI3Uk4?oc=5",
@@ -121,7 +134,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "73e20b5d68ec6b16",
@@ -524,7 +537,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "10b43ddf7ac91bb9",
@@ -2657,27 +2670,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "b051d17fbe1b33ba",
-      "titulo": "Concurso Prefeitura de Nova Tebas (PR) abre 37 vagas em edital - Concursos no Brasil",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmNkWlJKYmQ0RFVLa005Rmp6bUVSNWxuV3dLbjBKY1EtTFlMOFh1Wk00c2pCNFhJbzVkWjBUcEZ0ZWxBa3RHLVMyVDdncjl5X1RIeUlIMjZBbE1FdHVreFF5WWpvbGVHR0IzbW1SSUdJZE1YMHhzWTlTNjMxMTdqTkdDTW44eG9qT0tMenNVTDVvemp6YUhtZENHQkdWemJfNnJheWNpNzV2dHhiMUxhNWVmWVJwdw?oc=5",
-      "publicado_em": "Fri, 11 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" edital Brasil",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [
-    "\"concurso público\" \"gestor público\" edital: HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"auditor\" \"controle\" edital: HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"Fernandópolis\" OR \"Jales\" OR \"Votuporanga\": HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"engenheiro civil\" \"Paraná\" OR \"Mato Grosso do Sul\": HTTPError: HTTP Error 429: Too Many Requests"
-  ],
-  "novas_noticias": 2,
-  "fontes_com_falha": 4
+  "falhas": [],
+  "novas_noticias": 1,
+  "fontes_com_falha": 0
 }

@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T12:31:35+00:00",
+  "atualizado_em": "2026-12-10T12:30:56+00:00",
   "total": 25,
   "vagas": [
     {
@@ -250,6 +250,25 @@
       "publicado_em": "2026-12-05T15:19:05+00:00"
     },
     {
+      "id": "cf36806445049e0d18",
+      "titulo": "Accounting Project Manager",
+      "empresa": "Ryz Labs",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 68,
+      "prioridade_pontos": 51,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "This is a full-time, remote position from LatAm only. About the role Our client's Large Loss Division is seeking a highly organized and detail-oriented National Large Loss Project Accountant to support financial administration, project documentation, billing coordination, and partner franchise management for large commercial restoration p",
+      "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-09T16:54:12+00:00"
+    },
+    {
       "id": "9fb5143b071444044c",
       "titulo": "Civil Engineering Expert",
       "empresa": "Anyone AI",
@@ -305,6 +324,25 @@
       "url": "https://himalayas.app/companies/flux-estruturasinteligentes-ltda/jobs/engenheiro-de-estruturas-home-office?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-08T06:33:43+00:00"
+    },
+    {
+      "id": "89e6c7ae763efef485",
+      "titulo": "Senior Construction Consultant",
+      "empresa": "Altus Group",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "engenharia",
+      "regiao": "remoto",
+      "compatibilidade": 61,
+      "prioridade_pontos": 47,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Compensation Range: $97,000 - $105,000 USD Compensation Disclaimer: The salary range listed reflects the base pay for this role at Altus Group and is provided where required by local regulations. Actual offers may differ based on experience, market conditions, and other relevant factors. The range does not include additional compensation ",
+      "url": "https://himalayas.app/companies/altus-group/jobs/senior-construction-consultant?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-11-19T18:11:10+00:00"
     },
     {
       "id": "374a17e0f0ef7a61da",
@@ -400,44 +438,6 @@
       "url": "https://himalayas.app/companies/hireboost/jobs/civil-engineer-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:52:52+00:00"
-    },
-    {
-      "id": "8e8682fd2d5375bf99",
-      "titulo": "Construction Engineer - Fully Remote | Upto $140/hr",
-      "empresa": "Mercor",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "engenharia",
-      "regiao": "remoto",
-      "compatibilidade": 58,
-      "prioridade_pontos": 45,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Architecture, Engineering & Construction (AEC) Expert — Data Centers Type: Contract ",
-      "url": "https://himalayas.app/companies/mercor/jobs/construction-engineer-fully-remote-upto-140-hr?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-01T17:02:54+00:00"
-    },
-    {
-      "id": "2d606cddf0a9232861",
-      "titulo": "02_Senior Financial Controller (AI-Enabled)",
-      "empresa": "Cobalto Talent",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 56,
-      "prioridade_pontos": 44,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
-      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_senior-financial-controller-ai-enabled?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-06T22:19:07+00:00"
     },
     {
       "id": "713c88d855aa175f7a",

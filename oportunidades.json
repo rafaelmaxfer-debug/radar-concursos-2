@@ -1,7 +1,31 @@
 {
-  "atualizado_em": "2026-12-09T12:31:35+00:00",
-  "total": 32,
+  "atualizado_em": "2026-12-10T12:30:56+00:00",
+  "total": 35,
   "oportunidades": [
+    {
+      "id": "17ab286d11af9c542a",
+      "titulo": "Pacote viário de R$ 63,4 milhões: veja no mapa onde Marília terá sete novas ligações - Marília Notícia",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWlVby1uRWRMeEZ2ZTA1WHdPZ0FDU3UxSjJvbzMtOE15cjYzQ0hiX3VCYzlLQk43WlRXUTlGTzB0WUdUNkR0X2p6MWd5ZW1wOUFESWRhNF85X19UVWRHYkZxUmRJTlFpbEVmT094dEF6RjVSRVJjQjRfeTlYQm1GZ20yS2FTVUZlbEVPVEFJSTE0bl9oZXdjLVdUQ1ZxLW1ZeTNsUjVZUW5pNUhHUHhBVlRkVGwyNTY2dFVUODJRZEthRFZnclE?oc=5",
+      "publicado_em": "2026-12-10T12:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "10ee7e15dd1f176395",
+      "titulo": "Tribunal de Contas multa presidente de consórcio por licitação de R$ 31 milhões em MS - MT HOJE",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNldmaC1DSVU5R3loekNyUmQzZmk3ejVzMGxINjNNMTViZG5ZeHgwY3hocW1iNTJySDFDam9SOWJaT1lDZFBSS2tXNjdlSU9aUV9lRGdfUVE5c2l6RWlEc1p3UnJQekwtb2k2TXZkeEpUSUJuMnBwSUdGRVhWVlo4a0FsRkxsZ1lRbHVOOUJfSmxtcDdNc0ZTR1F2ZUNFVG5NeUVlaDVyU0lITTlXSmxaeDdSRE5VSGNBM0ZIZkxvYkg1dmZZaFE?oc=5",
+      "publicado_em": "2026-12-10T09:40:51+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "6f732be13a5a00c1aa",
+      "titulo": "TCE-PR confirma suspensão de licitação para manutenção de semáforos em Paranaguá - Associação das Emissoras de Radiodifusão do Paraná",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlFfZ1RseE5SUlBrNmJBU1VQOVNPTFRRZDc4ZmpJOVBqQkt1VWhId05XX3E1N0JJWk8zU2h5UzRaZGo2NVh5NTNYbkJEU003VUh3SzNqVEZYX0FhLW9XcGsxd29qT1NYVklULWlvVFlxSXMySEEzRmd5Vzg1MTl2SXZhOHBaZEpHNWUzdFJQNmZvTU1VcGFMOHpKbU5tUVI3ZEdnaWlEVjRkLXZSMTVj?oc=5",
+      "publicado_em": "2026-12-09T17:24:50+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
     {
       "id": "b72ac36a850211b513",
       "titulo": "Metrô de SP assina contrato de R$ 1,5 milhão para levantamentos da Linha 22-Marrom - Metrô CPTM",
@@ -163,6 +187,14 @@
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
+      "id": "9e432cd54fb61aff4d",
+      "titulo": "Projeto da ponte entre Rio Grande e São José do Norte segue parado e sem prazo para avançar - GZH",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdTVHOFBOYUJoNkF4V0ZLdlpNWlZURXcyRmg3bEl1WVNTdGFfTjYwTFY1TVdrN3MyLV91V18xZTRWV0FkajBlRVRFc19teU1oMXpacTBlS3BJZXdoNG5fMXprSzFjQzZ3V0J5TUdIQVVaWnl0d1Vtd1RiamUzbnl4WF9yS3VHVDNkcnpZS1FRNFlON2MtWURhZlF2dHVaWFgwN2hyV0l5alBQQWhzZlNoaU5YLU03c200N25JQ1QtUUZDWW9mcXoxYjlYRlhGRUVObGFZU0tyczBSNUhLbXhsRW50MWdkaGNfa0tyb1RMY0ZnTzVfWkdYT1BkVnJMaDM5TFZ5N1o2SGlyWDVvU1EwRGtiNA?oc=5",
+      "publicado_em": "2026-11-18T08:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
       "id": "8f07b04750872dbf36",
       "titulo": "R$ 4 milhões em pneus: o que a Prefeitura de Cesário Lange ainda não explicou sobre a compra investigada pelo MP - ncnews.com.br",
       "categoria": "VALORE e serviços técnicos",
@@ -248,14 +280,6 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmVWZ3RLUk1XWHVqeVNtQk5ld2M5X3pUaVdWUFBHaXBMTVZxQnJpaktzMnBBM3RxMWg4bTl6ZmFGQ1Z1ZEZOUTFrSVVkWWNTTS1fTnpmT2dFeFo5QlJVc0Q1bVctU2llQXZvZmpWSDlRNVBfSExZdDNTQmRWXzJEY3pXNkJkcnFrVkRjbHNhTlR6cGp0em9oV05RTW5yNmRWRUpaVS1RTFE4NUpSeFRzd0R4c29mY3NGSW1WYW1B?oc=5",
       "publicado_em": "2026-11-10T20:27:24+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "aa9de9759214b613b2",
-      "titulo": "Terminam nesta quinta-feira as inscrições para a última etapa da Jornada BIM Paraná 4.0 - Tá No Site",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSmVGay1qUDl1N2N2bzRoZ2lJSTVZazdVNmZKZWlrRE9YeV9WWFFaVHFMNkZQRkVQcHQyYjhWVm1mQWJ0UUJmRkJHRUI3akxESENFanQxRVl3U005YVg0V2NiRlYtdUlYd2l5TUNWSzJhUXlROC1Td3dlVEdvdy1MRDQzUVlZbFRhUVVJUnFaOFpiSzdad1p2M0RPeUdFSlF6N2ZTUjk2dUlpVjc0c2ZidkNhZEF5TmlfRURPdWdDczdxYmZGVV9hNnVTRGtvdw?oc=5",
-      "publicado_em": "2026-11-10T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     }
   ],
