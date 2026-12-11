@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T12:30:42+00:00",
+  "atualizado_em": "2026-12-11T12:20:51+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -121,7 +121,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "67064e3490eee1ca",
@@ -1071,6 +1071,19 @@
       "prioridade_sugerida": "P4",
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
+    },
+    {
+      "id": "33091aec712e4a09",
+      "titulo": "UFMS abre 154 vagas em concurso com oportunidades em Nova Andradina - Jornal da Nova",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlpaQzFDeXNsNkZqWEpIdlJVQWlvczZlN29NTmZRMS1SLXZpd3dybF9Bb0JNWTNnUHNTVk9tV3hOa0pub2cxNGpKMklmSlM3RXowLVVERElrdl9qaWVTZjR2NXRpdzA1bGtaLUc4NXFlenJvekRjbkpELWV5V1RBN1JRcGpBWmtFZUlYdkNmbTNhaUtqU3ZEVThIRnFhMk5Id1lWWVBuSVZ4cGp1dWgw?oc=5",
+      "publicado_em": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 30,
+      "novo_na_coleta": true
     },
     {
       "id": "ec3b9d36445df3cd",

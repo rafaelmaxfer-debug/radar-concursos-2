@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-10T12:30:50+00:00",
-  "total": 205,
+  "atualizado_em": "2026-12-11T12:20:59+00:00",
+  "total": 206,
   "fila": [
     {
       "id": "046fd306f3871012",
@@ -827,6 +827,16 @@
       "titulo": "Fernandópolis abre processo seletivo para contratação temporária de professores - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeC11bkNjeVFGSHRPTU1nV2JXdzJ2cDhIbThwRHpVdDdheTlxU3N6ZVE2cDRNOUNDc3htNnZCUjZrMllpYTI1Tm9fT3JSY3Q5SmVwbGpYaEJtOVd1RzNrd2hJdzN0QThEZmg2WHB5dldkUWNHN2pMeU9sSlRUaDhYMlVLNjlhTHNlbkZqcGlvQzh3QWRaN2V5VGhCcjFJRmhwOHlnZW5HUQ?oc=5",
       "publicado_em": "Thu, 19 Nov 2026 10:06:17 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 30,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "33091aec712e4a09",
+      "titulo": "UFMS abre 154 vagas em concurso com oportunidades em Nova Andradina - Jornal da Nova",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlpaQzFDeXNsNkZqWEpIdlJVQWlvczZlN29NTmZRMS1SLXZpd3dybF9Bb0JNWTNnUHNTVk9tV3hOa0pub2cxNGpKMklmSlM3RXowLVVERElrdl9qaWVTZjR2NXRpdzA1bGtaLUc4NXFlenJvekRjbkpELWV5V1RBN1JRcGpBWmtFZUlYdkNmbTNhaUtqU3ZEVThIRnFhMk5Id1lWWVBuSVZ4cGp1dWgw?oc=5",
+      "publicado_em": "Mon, 26 Oct 2026 07:00:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
       "situacao": "Aguardando conferência de edital em fonte oficial",

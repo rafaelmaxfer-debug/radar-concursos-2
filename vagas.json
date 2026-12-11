@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T12:30:56+00:00",
+  "atualizado_em": "2026-12-11T12:21:03+00:00",
   "total": 25,
   "vagas": [
     {
@@ -231,25 +231,6 @@
       "publicado_em": "2026-11-19T16:51:16+00:00"
     },
     {
-      "id": "6a553a1599b1b40067",
-      "titulo": "HR Operations Manager",
-      "empresa": "BeiGene",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "gestao",
-      "regiao": "remoto",
-      "compatibilidade": 71,
-      "prioridade_pontos": 53,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "BeOne continues to grow at a rapid pace with challenging and exciting opportunities for experienced professionals. When considering candidates, we look for scientific and business professionals who are highly motivated, collaborative, and most importantly, share our passionate interest in fighting cancer. The HR Operations Manager manages",
-      "url": "https://himalayas.app/companies/beigene/jobs/hr-operations-manager?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-05T15:19:05+00:00"
-    },
-    {
       "id": "cf36806445049e0d18",
       "titulo": "Accounting Project Manager",
       "empresa": "Ryz Labs",
@@ -438,6 +419,25 @@
       "url": "https://himalayas.app/companies/hireboost/jobs/civil-engineer-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:52:52+00:00"
+    },
+    {
+      "id": "2d606cddf0a9232861",
+      "titulo": "02_Senior Financial Controller (AI-Enabled)",
+      "empresa": "Cobalto Talent",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 56,
+      "prioridade_pontos": 44,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
+      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_senior-financial-controller-ai-enabled?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-11-06T22:19:07+00:00"
     },
     {
       "id": "713c88d855aa175f7a",
