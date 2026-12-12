@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T12:20:51+00:00",
+  "atualizado_em": "2026-12-12T12:00:28+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -1083,7 +1083,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "ec3b9d36445df3cd",
@@ -2657,35 +2657,9 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "novo_na_coleta": false
-    },
-    {
-      "id": "47425250a15f09f6",
-      "titulo": "Doze pessoas são presas em flagrante por fraude em concurso da Polícia Penal do RN - Tribuna do Norte",
-      "url_noticia": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFBOaU9qWlJYbjlZUVI0UEVoU1pFNUNncHYwcWRoNC1KTDBBUHNfN2p4MnFPSmplU1luTG9ES3daaF9kVUJnTjhDdk9ZX19wejNvOWhERXNDNW4xX1lzcTlpUU1wTnY5Y2lhN19leVpuX3g1QmRBSHg0ZTJyRm9tYU1ydndUUFpQVDhlTWZXRVVZYU5HWk40ejJCSUxXQlF4bHJQR0RNa2s4REl0R184TDR4QkZZNDhsTUlhbzZR?oc=5",
-      "publicado_em": "Sun, 13 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "524c4de425c7ed4f",
-      "titulo": "12 pessoas são presas suspeitas de fraude em concurso da Polícia Penal do RN - BNews RN",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjZPOTg0S1h0NzhIemthT2hGRVRGdlhzeVBNN2kwOEN3aGdWc2tWc29yYnRkYVpLTndraXZUeVQyblQ3c29fak9zMldlaWk1aHZLSjZicFVTZTF6TWRybWc0Y1VpTGF1b19URGhUYlVNaTVRbE1NLWsxblBoMDJzVTBNajRkWFVwUEdsdzJUQlV4and0QndXYUNHUFZUNUtnU0FrdFJsbTg2THJSWDQ4SThPcFJ2Z3JNeWg3QTRRRGpaVmPSAcgBQVVfeXFMTnZBVkFkX3NFREpVY0JRVUkzc1pBVVdNTGJXeTNlWlAyanpKUkRyWUZ3SDh2WGlQaGpwdDFUaEwweEFGTnk2MUc4Z1VpVlhKa3ptZ05rTjlRa2V1ZDRJZ1dHVWF2TU1QYjNETHlvUnByOS1JM3Vfa0hGUzI2TWFKYVk1OWFlYkM3bGVkU0tkcW5IU3gwMTUyY3ZNTjFHMzFLWXl4NGx2ZjI1Y29iZGp6d3ZLVlFsWFU0ckdRam1HUjVIcXNqN24yeHU?oc=5",
-      "publicado_em": "Sun, 13 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 1,
+  "novas_noticias": 0,
   "fontes_com_falha": 0
 }

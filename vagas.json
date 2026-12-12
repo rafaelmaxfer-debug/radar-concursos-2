@@ -1,26 +1,7 @@
 {
-  "atualizado_em": "2026-12-11T12:21:03+00:00",
-  "total": 25,
+  "atualizado_em": "2026-12-12T12:01:07+00:00",
+  "total": 24,
   "vagas": [
-    {
-      "id": "5faa04b6d5c64a5e80",
-      "titulo": "Mestre de obras | São José do Rio Preto",
-      "empresa": "BRN Construtora",
-      "localidade": "São José do Rio Preto, SP",
-      "remoto": false,
-      "area": "engenharia",
-      "regiao": "regional",
-      "compatibilidade": 79,
-      "prioridade_pontos": 57,
-      "grau_importancia": "Média",
-      "cidade_identificada": "Sao Jose Do Rio Preto",
-      "proximidade_ordem": 12,
-      "salario_mensal_brl": null,
-      "resumo": "A BRN Construtora é a empresa que mais cresce no setor da construção civil no Brasil. Com sede em Araras (SP) e atuação em mais de 47 cidades do interior paulista, temos mais de 15 anos de trajetória, mais de 8 mil lares entregues e um propósito claro: construir sonhos e transformar vidas.Somos certificados como um Great Place to Work (GP",
-      "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTI5ODAwODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicado_em": "2026-12-03T13:48:57.086Z"
-    },
     {
       "id": "0ddc165d12b28b9d84",
       "titulo": "Project Manager (Construction)",
@@ -39,25 +20,6 @@
       "url": "https://himalayas.app/companies/hyre/jobs/project-manager-construction?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T17:02:23+00:00"
-    },
-    {
-      "id": "5c6a91346a9aa69ffb",
-      "titulo": "Senior Cost Manager / Quantity Surveyor - Data Center Construction",
-      "empresa": "Turner & Townsend",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "engenharia",
-      "regiao": "remoto",
-      "compatibilidade": 79,
-      "prioridade_pontos": 57,
-      "grau_importancia": "Média",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Turner & Townsend is seeking an experienced Senior Cost Manager / Quantity Surveyor to support a large-scale, mission-critical data center program as the primary client-facing cost management lead. This role is responsible for ensuring projects are delivered on time and within budget while maintaining strong commercial controls and stakeh",
-      "url": "https://himalayas.app/companies/turner-townsend/jobs/senior-cost-manager-quantity-surveyor-data-center-construction?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T16:53:10+00:00"
     },
     {
       "id": "189a709fcadd7ab06f",
@@ -229,6 +191,25 @@
       "url": "https://himalayas.app/companies/latino-legends/jobs/administrative-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:51:16+00:00"
+    },
+    {
+      "id": "3d0079c6fdf004cfa2",
+      "titulo": "Gerente Financeiro",
+      "empresa": "Tarken",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 71,
+      "prioridade_pontos": 53,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "🌱 Sobre a Tarken A Tarken é a infraestrutura de inteligência artificial para o crédito do agronegócio brasileiro. Unimos tecnologia e capital para acelerar decisões, dar mais governança às operações e transformar recebíveis do agro em liquidez programável. Trabalhamos para que o setor mais estratégico do país cresça com mais dados, mais v",
+      "url": "https://himalayas.app/companies/tarken-ag/jobs/gerente-financeiro?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-11T18:29:07+00:00"
     },
     {
       "id": "cf36806445049e0d18",
@@ -421,25 +402,6 @@
       "publicado_em": "2026-11-19T16:52:52+00:00"
     },
     {
-      "id": "2d606cddf0a9232861",
-      "titulo": "02_Senior Financial Controller (AI-Enabled)",
-      "empresa": "Cobalto Talent",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 56,
-      "prioridade_pontos": 44,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
-      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_senior-financial-controller-ai-enabled?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-06T22:19:07+00:00"
-    },
-    {
       "id": "713c88d855aa175f7a",
       "titulo": "Senior Construction Trades Foreman and Estimator",
       "empresa": "micro1",
@@ -476,6 +438,25 @@
       "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-28T00:40:51+00:00"
+    },
+    {
+      "id": "0665d1e90e1fa1e9ea",
+      "titulo": "Project Finance Controller",
+      "empresa": "GE Vernova",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 50,
+      "prioridade_pontos": 40,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Job Description Summary Manage the financial performance of Hydro projects across North and Latin America, ensuring accurate financial reporting, project profitability, risk management, and compliance with accounting and control standards; Job Description Essential Responsibilities: As a Project Finance Manager, you will drive financial m",
+      "url": "https://himalayas.app/companies/ge-vernova/jobs/project-finance-controller?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-12T06:54:10+00:00"
     }
   ],
   "aviso": "Vagas públicas não verificadas individualmente. Localidade e elegibilidade devem ser confirmadas no anúncio. Pontuação apenas heurística. Aprovar não envia candidatura.",
