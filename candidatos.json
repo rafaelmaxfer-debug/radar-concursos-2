@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12T12:00:28+00:00",
+  "atualizado_em": "2026-12-13T12:00:25+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -953,19 +953,6 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "3115cff982d5c253",
-      "titulo": "Concurso TCE AP: orçamento aprovado para edital! - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5maU55dEZtdmZyY2RUalVmWVFiQ0JUeXdqcTVyOEh1WWRIaXNrM3dxWjhWVHlkbWJiZXFFZGtkQV9KbC1QcVVjUzRJZzRsWnVYcHBMOUJVQldFTjE0WWl2d280MkQzNnPSAWxBVV95cUxQV2FzRGg5NjRFc2pzREh4ZUxobFpkVzNobWc1V3pyU0k4bVVtWEVoYVZJM2Z5RHRwOHhOOUxhdl83WEQ5YmJfRUdLR2xyVmxTdlk4dzRWek1tU0h0bFhIaTNxNnB2d2xZaGdEUnE?oc=5",
-      "publicado_em": "Mon, 14 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
       "novo_na_coleta": false
     },
     {
