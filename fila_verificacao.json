@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-13T12:00:32+00:00",
-  "total": 203,
+  "atualizado_em": "2026-12-14T12:36:35+00:00",
+  "total": 195,
   "fila": [
     {
       "id": "046fd306f3871012",
@@ -49,16 +49,6 @@
       "publicado_em": "Wed, 04 Nov 2026 08:00:00 GMT",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 48,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "b7fc656e379226c9",
-      "titulo": "Prefeitura de Canguçu - RS abre seleção para Engenheiro Civil e Geólogo - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblRQMGxENTNHQXBfMElEczN3Y3RqTzVYczlQSHU1cDZ3X1V4U1BJcWRrMFg2alhUT0ZCM0daV1dPVDEzT2lmVjVoaWRIOTh4Q3BqOXpiV3dVZE9sRG4xTGs2OXJxRGR4MUMxdUJXSW1XUVBlcXZQVXlPc1Q0WXhxUnpnSnM0dlFYQkx1VG5LUkdMZThGdENuWTYwX0NnTE5PcnpmYVNKV0FjMVlLdVY4?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 45,
       "situacao": "Aguardando conferência de edital em fonte oficial",
       "edital_verificado": false
     },
@@ -453,40 +443,10 @@
       "edital_verificado": false
     },
     {
-      "id": "c7f4f74fdcf01527",
-      "titulo": "Câmara de Figueirópolis D'Oeste - MT abre concurso para Analista Administrativo - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazdnTEVYY2xybnhxQmp3b01fQUVMRTJ4UF9lLTlEVWFSNGJDeFU2aUJmQjg3ZGptczl2cmV2Y200NHBPNnJUY0tLV2UzdFlvaHhvcDBXRTk4NGRxX3hxc0syLVFXN3E0eU9VaE84TGdaal93dkNORkpRSVdFSTNSa1FSdGhOLVF1SmJuQV91VFlJZDJYbjNEYWsyOWYzLVh4TnV6LTNURVlEb0IyNlpWSlpPbkJLTDZw?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "8eafe412172dcbd0",
-      "titulo": "Câmara de Figueirópolis D’Oeste-MT abre concurso para cargo de Analista Administrativo - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObnMycjJIeDN5dHpWRldBcjUzMUk0VE9nOENqTjR4NThaSm5RZFJzVzh3ckV1WFNOVUI1Rnk5ci1YVWl2ZEZzRkFRQnhmYko1U1p0TUdkemxfU19URzVfRlUzUmV5VDAzM3R5ZjBPTW9TenlDWDd0Zkxhc1htZ1NwTHZLcUUwLW1NbTZQUHduelNFTFlZVEZSSlhybHNjSDgxTFoxc1c1Znk5WEp1NE1nTUNMTGVQMXRpUmhVZTBPUUM1c28?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
       "id": "5bf89734c82cd894",
       "titulo": "Câmara de Ibiúna - SP prorroga inscrições de concurso público para Assistente Administrativo e Controlador Interno - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcXdLRFFaWmpOYXVYaDZwY1JpOXNhTHM5ZkJQam5xVkJRZnJDV2FyVldXb190aWM0SjhjVUhhVzdQQ1hfek95ek1paXN0ZGxKVlpJc2FsMzZwaTZDWVAxTlZfZnVRNktUWlp2SUJHZGtMX3AzcVo0ZHlwYzctMmpHR0lGYl9HamhoMlNVZE1ueW5aZnZEWW1NMnlKcnVkcTJjQ3JsNmh0N0RRR1FiN1JpS3pSaUR5UWwxWktnOUNZVGJDb0RlMmlQZ05KN2pfVWhCd09IQ0ZfR0pPTk1yazZ2SlZEYXhHc3d3?oc=5",
       "publicado_em": "Mon, 16 Nov 2026 19:15:46 GMT",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "e028181df6d7d6cc",
-      "titulo": "Câmara de Jeriquara (SP) abre concurso público para Controlador - Concursos no Brasil",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWtOeHVlaEJVaklNcS1EZXRQYTVlZWZfTXBCYjhIN0EwX0xZX2lzUWZIclJEd2JPeE1VU0dOZXNQbDJaUHc4bEZ5dHlXWm9jTV93WGc2d3Z1cHFuSUkwalJpTlUxV2U1Y19TX3JkRVNDMFdnal9JcTlzUm1LblAtVnFqVFZFMzFIMUtFT1Z0NVZBWmRzYmxrLURDT1BsQkVFdzZDVjlPZHJKZHZvX3FTYVJkWnpScGc?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -837,16 +797,6 @@
       "titulo": "UFMS lança concurso público de técnicos em educação com vagas para Nova Andradina e outras cidades - Nova News",
       "url_noticia": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcUNTbTEtLUl1WlNjc1NKQXUyMFN0TXBiTzROQ0d4MHRIazdkeUFpZ3hoUTVrWXlBUnRyU2ZFTEtORUhoRlg1RW9wcm1iNWFmdVd4Qmtzajc3NTBKZGFLRGZ4NzRpN0pmU045SjV5SFVvMkl3ejhBNW9kRTFLTDFtNDhCbUl3NEhFUlp3Z3hSQzBHbzBudlRJeXBCSFc2T1d5YXNZNlN5VURnRkpqM1BXbUJlZTk3SVY2RTNCMUU0NFM3ZG9jMjdXeE9kQQ?oc=5",
       "publicado_em": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 30,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "5d40048c38e4d178",
-      "titulo": "UNESP abre 3 editais com vagas para Professor em São José do Rio Preto-SP - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTQ5dEo5Z1F0S3Izdk1DSk9vRW43NnR1TlVkTjVtd3IyaDBQSVZ0MUVwMUpkb0VkUE9IYUFqS3lTaGtNVnhwVWZHdmJTQm9IQjdiTWFiSjBxSXRfY29SVGF6TDhGQ05zbHJscHhMOVlMaVpBUUdoNHJkYXp6Mlh3TWhVdDhGR3FZcm5TMVZvUy1sbXVKRU9Fb3FGNlFsalc2RTBnczJuMA?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -1753,16 +1703,6 @@
       "edital_verificado": false
     },
     {
-      "id": "b237130d64f4bdf0",
-      "titulo": "EMATER - MG anuncia retificação de concurso público com salários de até R$ 7.321,75 - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTdFOUpnUl9NbnJzbnVQQmJBREdGeUVJRmpnRXFGYUZYMmJJTlR3ckc4Q3hKWUd3aHpTdzVpdnRjMm5GeUQ3UmsyY0ZOd1BFREsyVnJ0bV9sb0xfT3ZVZkhyUElPTXRGREEyc0RFQ2FHUU9Ha1JsTEJSdE9RZHNna3hfcDE0Q3dlVkdaS1ZNczZDMmNSaGNQQWl6dGZ2S05SdGQ3RmtJcEZpV2pxSEF0T0pVWlFQZw?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
       "id": "8ee5aa23db6e2314",
       "titulo": "Edital Concurso Unificado MA publicado: 2.317 vagas + CR; até R$ 14,9 mil - Direção Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbVhVMnBYbFNWdXlabjltZmV5NTNmb1hfdW5kczQ0bXh2N1c4azVZZ3NWamJldFJIbG03Yldkb3JkM3c1UDVmZ25MdmxxRGM0emNaLWg0Z1JlWlZPQVU0c18zRnpWTDltbGRtM3JuVkhlWjZkR2lXbUd6Tk81NWw0dENDM2VkanVsTGRN?oc=5",
@@ -1873,16 +1813,6 @@
       "edital_verificado": false
     },
     {
-      "id": "dce01707f712e52d",
-      "titulo": "Justiça manda Estado convocar candidata em concurso da Sesap após erro na distribuição de vagas - Tribuna do Norte",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckF3dG5ZSktEWHJOeXVjcG44ZV9BRTFGdjVydEpZNXdhUG1hRzJ3Q0dHdHZFUEJaV1ZvNkRZOTNHMHdUdmRqUm9ESDladzJQU2c2VjNmS3AxQ2VMMEozZml4SVM3TXU1WXhMcEVCODNJS091UkxBbEhXM1RzQVNzYWN1dDNnMDhyczFTcHBpQVp3a1ZxdTF5a3k3b3J5MTVBUlBjd0NfSjBFOGJDSXpRd0VIOF9RczY2cmVfekg5bkZFU3Z4ZEQ5cU53YlVEclFwZ0NNRzJ1bkpDRW5vSi13?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
       "id": "00084b432e9a6f6b",
       "titulo": "Mais de 20 anos depois, Detran Paraná anuncia concurso público - Bem Paraná",
       "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXgxb1ZXakhVSmNXM05laEYtLVQ4ampuNEk4ZjJCbGd3SUlVdEU4YU5QRzBZVVJRLTVrcHZRUGNtZUFFSllST1FhM2p4d24yQzE1YlFtQ1plTTFjUmhxemRPVC15RkdNTm55dE1jWU5iUHlkci1xcWwzX0JtNVhIMWdSWUlNeC1iYUNIZHFBcWUxaElicDBYSVFPbzhFUVNqU2fSAacBQVVfeXFMT1BoNDQ1am5NaFlfeG16TkJNNU0zbDE2MTU1OE9IV2pxM2FsNGFFeEluc0lyYTZVbER0aFlUY0h6RTRMRi1XZ05pVUlIZ05QcThBVzJjc0txTG0yRWE4dzZqUjhGRnFJRmNfQzVjZHZ6bC1vUHVvX2FPbWVHTk9qb1JTVlpuTWFiNnJVVVRIR0xHanVTM1lQV1NHdUNES0d0UUJwY3NMM28?oc=5",
@@ -1957,16 +1887,6 @@
       "titulo": "Prefeitura de Macedônia abre concurso com salários de até R$ 8,1 mil - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLVBFMlFHS0tFWXpNaUpHWElsZDhWdXVBRTNjSkw0Zm5rVVlObkdHcnVpNmtGY0s5OWc0WW83eG84YXMyM2dGRDNqcElnSTd5QkhmNkJjZWh5ZExkTTB3UlliNXRTWGlaTXViblJDLUVuTG40NHdaNllWaEhHR090SHkxLWtXWHhjWS1McDNBUjVKUldFYmc?oc=5",
       "publicado_em": "Sun, 08 Nov 2026 08:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "eca928f7fdffc618",
-      "titulo": "Procedimento apura se provas de concurso da Seap devem ser anuladas após suspeitas de fraude - Tribuna do Norte",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHVxdFVES3U1dmhucVV5R3BKR0FyZTh0SHphbGdnSXBxczloZExsUl9qNHBJMlN2VHJfTFpUaTJaM1lDMGRRbC1OS3FYdURNcUJDX0ozOFF4N3NaeHpLa0lQTnhFc3hSZkk3RUFmVFQ3VWs3OGlMTWpsNG92eHF2bGoxTDJSRHpHRU1NVU05TnpCOWVUMHg3eWxaU3JBbDR3MFBoYUJ6OTdhSVB3R19BOFNKTVMta3Q3a1ZwQk1ONEx2MzV3TE1uTnJURGZXcTNnYkxJSnhqbWJLbms?oc=5",
-      "publicado_em": "Tue, 15 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "situacao": "Aguardando conferência de edital em fonte oficial",
