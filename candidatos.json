@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T12:36:28+00:00",
+  "atualizado_em": "2026-12-15T12:24:38+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -98,6 +98,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "902ebb4351928be7",
+      "titulo": "Câmara de Natividade da Serra abre concurso para controlador interno com salário de R$ 2.889 - Imprensa 24h",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWm1xcERzNFppMGVWZlpzOUlTMjN2YmtiMmhLRUNLdGUzQWlLNVQtVnViWFdBQmNqek9hNU0tcUlYclIwWHVzbTd5RnhEUk0zTmUzZ2Rwc1JEalVaM3pHRjNHUTBxcUVfMGdaYmJ5NHZud01MbVpxbjliNkkzMDJPazV6d0xsRkNVdTY4ZExNVDQ5NkZtdkZNTmI1QVBWQ3p5YjVYM2RWLWR4WVJOOEZ4LXNoVHVvUW1GUFVz?oc=5",
+      "publicado_em": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "consulta": "\"concurso público\" \"controlador interno\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "5995ca85481bdae8",
       "titulo": "Câmara de Caratinga - MG abre concurso para cargo de contador - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOE9XV19fT01KVFBaQ2tWUGk1dEtabTVCbUJLQ1Y3M2hlYlM1ZHcxaDhTdXY5d2pYcnBpekFraDZvSWlQNWNzaU5lRmwxWmo5eXF6ZnRuekFFejg1RVUtYkMxOTFHYnNZeWtkeWFDUDd3QkVPUlNKTFR0Y2lGUmxIemNkdU1OWVpJQ3RSdFBrMUVQSnN6RGRVWVBDQjdmdHlKS3c?oc=5",
@@ -161,6 +174,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "9651e564c2e014a9",
+      "titulo": "Prefeitura de Adolfo-SP abre concurso para Contador - Ache Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU0NPb3hGNkVHQ0NfR3lNUWNvODlyZWt6TDJEWHRPN3NxcVRHUmRQc2JQZ0hVTlhubS1wZXdyei1GdVVzLS12emo3eFdnWlBLY2RsR3ZCc2diaGpuNjNQZ0dBQnQtTENFR0llTE1EU2c1TTFIR2VmbWhHd1RyYWNYVkVzRnlBLWxyNEVaejM5VUVmaWRXblRkR3U5bmlCMzVnMEoxWDRnaTZoTGhyZTBB?oc=5",
+      "publicado_em": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "67c261e360a6256a",
@@ -408,6 +434,19 @@
       "pontuacao_preliminar": 38,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
+    },
+    {
+      "id": "9b66a0ea746c520b",
+      "titulo": "TJ PR: concurso para Engenheiros terá salário de R$ 22,2 mil - Estratégia Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JTVVMSHhZUWhRa2FmUVBhMWEtUHBoNFZWSDZyQmFhWl80bWVvTDJUSjJlNU9hWkFoN3hOUmNaa29TaUhqeUs4MDQ3OGJqRVBxaG5PUlg4eVpBUWgtbmtrQTlsMEp6SWxpMm9oYlB2RjEwYnlJQzZWUDJVTmzSAYIBQVVfeXFMT0dqTVpIR1dvSUZFUHlZbjNzN3psaVZtdUpkRUNYRGYwX2J2YWFuVkJRZ3pDazdvdEpyamV5SmkzM1dqNnZwaGNrRTBvUmRaYXU2TTNEWTB2WEc5Q1dvS3d2U1hIdDZKXzFPZTZTMFdvN3RhRkxfelhJRXU3Z1lGNmpGQQ?oc=5",
+      "publicado_em": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "consulta": "\"concurso público\" \"engenharia\" \"Sul\" OR \"Sudeste\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "473552f2ae48f70e",
@@ -1328,19 +1367,6 @@
       "situacao": "Aguardando conferência do edital oficial",
       "verificado": false,
       "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "80a20f7230b6841a",
-      "titulo": "Concurso SEFAZ-SP 2026 vai sair pela FCC e terá 60 vagas - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanRNV2VxYjBSMTRBRmFBNkI1ZHlTZG12Vy1xR052MXUwemNTZW9rMjlpZVlSNkpFdW5iV09sS1F4Q2lCOWFxdzZBTFVDRk5HejJ2UVQ0QW1wcjBheEJfbVU5S0dGTS1NZlVfcF9jUVBIZzctcWlOaE9YN1hFbHJVV1hkWXBCUU9mV04zNFFZUzg3OU8yYlpfbDdmdFp5a1lTTWduWVN4VQ?oc=5",
-      "publicado_em": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 20,
       "novo_na_coleta": false
@@ -2527,22 +2553,9 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "novo_na_coleta": false
-    },
-    {
-      "id": "d42db5ad77d5d574",
-      "titulo": "UFRN abre concurso para professores do magistério superior - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFBLQ0FlOUdxQ2U5cEdKRDJnS2hUZnlLRS1URjI0d05QMXRoRnJ6SGJLS0hjUzBuN3VIeWVVWWtVZFdTUlZJQWJNbHU2dXVHbjlZd0x2NEJkSXdKd1lNY3FuUmgtZ0tQc0ExRklYcXZ0WW1qZEtSOUJfbDhHOVM5cjhZMGRTWnFMMHdGcjh1dm5hc29aOElGTDdfY0VaOWg0?oc=5",
-      "publicado_em": "Wed, 16 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 0,
+  "novas_noticias": 3,
   "fontes_com_falha": 0
 }

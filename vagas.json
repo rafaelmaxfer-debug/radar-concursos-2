@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-14T12:36:40+00:00",
-  "total": 24,
+  "atualizado_em": "2026-12-15T12:24:52+00:00",
+  "total": 25,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -381,6 +381,25 @@
       "url": "https://himalayas.app/companies/hireboost/jobs/civil-engineer-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:52:52+00:00"
+    },
+    {
+      "id": "3f9389766895aff6ba",
+      "titulo": "Especialista em Gestão Financeira e Controladoria",
+      "empresa": "Aurengrowth",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 59,
+      "prioridade_pontos": 45,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Sobre a Empresa Somos a Auren Growth , consultoria executiva boutique de estratégia, marketing e crescimento de negócios, que atua como business partner de organizações que buscam ampliar sua competitividade, potencializar investimentos e construir resultados sustentáveis. Conectamos estratégia de negócios, marketing, gestão de investimen",
+      "url": "https://himalayas.app/companies/aurengrowth/jobs/especialista-em-gestao-financeira-e-controladoria?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-15T07:28:57+00:00"
     },
     {
       "id": "0ffcdf70675bb5f979",
