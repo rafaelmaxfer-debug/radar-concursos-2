@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-15T12:24:46+00:00",
-  "total": 196,
+  "atualizado_em": "2026-12-16T11:39:56+00:00",
+  "total": 194,
   "fila": [
     {
       "id": "046fd306f3871012",
@@ -47,6 +47,16 @@
       "titulo": "SEFAZ - SP retifica concurso público para Analista em Planejamento, Orçamento e Finanças Públicas - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTUxjZDhCZzlmSWhLYlotNFYzVHJsZ2RrdzN0OVRzWEUtbzl1S0JIOFMwSjdGQVhvc0d4N0xDazlFR2t2blFjdk15SzB4Y01leUJDeUhLVFM5THJjb2JFeHhzV2RJT3JNeUZGZVloUTEyYWZDWmp3ODBCbkUyc0s3Y2NiNkNJcVFjYTAtS2JURGdQbDc2aEp5Um5vdlRiR1hZZTZ4VFlybm9kcVFCcG9SRU8xcTdKLUtkeEcyTTgwRFZzcEZ1VmI2QkJOdU1KbFgz?oc=5",
       "publicado_em": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "prioridade_sugerida": "P3",
+      "pontuacao_preliminar": 48,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "9f723b9407f569ae",
+      "titulo": "Universidade Federal da Bahia publica retificação do concurso para técnico-administrativos em educação - Qconcursos Folha Dirigida",
+      "url_noticia": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNHlDbEJFNVFENno4RTQ5MkNvdTc3clBRbDZGMHBuT1RXTFZsY3VpSVg5TjBmaXFQRjE1MVk0cGpiemNhX25VWUhHVm9JYWlmdkcwTU9jSGxTS0RfY1VrX0lHUExXR24yOXk3SEVNQUZXcFV5M25fajZOR3VfUU9FdG5WU3B3Mm5DaDE2Y3JOX3hkR0hDMlJINm1qR0lObUhVWWpXd0JSdFM2ZWJhdjNWalVkdVBnRXdXazFPc25MVVBWWUN6Qk54bHZrMUhUUQ?oc=5",
+      "publicado_em": "Tue, 20 Oct 2026 07:00:00 GMT",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 48,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -487,6 +497,16 @@
       "titulo": "Câmara de Natividade da Serra abre concurso para controlador interno com salário de R$ 2.889 - Imprensa 24h",
       "url_noticia": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWm1xcERzNFppMGVWZlpzOUlTMjN2YmtiMmhLRUNLdGUzQWlLNVQtVnViWFdBQmNqek9hNU0tcUlYclIwWHVzbTd5RnhEUk0zTmUzZ2Rwc1JEalVaM3pHRjNHUTBxcUVfMGdaYmJ5NHZud01MbVpxbjliNkkzMDJPazV6d0xsRkNVdTY4ZExNVDQ5NkZtdkZNTmI1QVBWQ3p5YjVYM2RWLWR4WVJOOEZ4LXNoVHVvUW1GUFVz?oc=5",
       "publicado_em": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "27f36fbaff7e3293",
+      "titulo": "Câmara de Natividade da Serra-SP abre concurso para Controlador Interno - Ache Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY3YzV2JHU3VYUDRCZnowSDVQX25Ib1VsNXJpU1hoM3AxLTgwQ2Qwb0U5UklXT0VlTkFhdGlPUVU1cTFVRzZpWVZISUExRmVZTElwb1lPUlhuVFlwbHhKd0JtMXNfcHp5UkxRZWRmVkpPVUUzTGNvMUh0YktIcDJMVGtRejBPd0ZXYi1PR3RqU0xSUjVXMURSd00xck9rOU03ZjFHemoySURSYU4wZWhldndQSTFnYlRVSGlCSg?oc=5",
+      "publicado_em": "Tue, 15 Dec 2026 13:34:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -1233,16 +1253,6 @@
       "edital_verificado": false
     },
     {
-      "id": "8676b1ab6b8a65a2",
-      "titulo": "Concurso Ibama: veja como funciona, cargos, salários, provas e último edital - Quero Bolsa",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nbmpXZUwtcnkwRWswc3UtQmdTNzZ6RzR6dTFnYUxzanU2VE55bHRPdTRESjUzd0ZxajhXWlZ2QXpRWll5UDJGZ3Zka0dZQnRBQnNmRWJKR2F6Ty0y?oc=5",
-      "publicado_em": "Thu, 17 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
       "id": "a857f97a941f89e0",
       "titulo": "Concurso Juazeiro BA: Instituto AOCP é a banca! - Estratégia Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KZXJwcDFDZUl2Z1Z6NWFoaU8zYnFsVXYtRHdhVzR2b04xQi1zWVJMN0RlVXNHRWlRNzZzaG5BRUZIRF8tbGEyZkhreEtHRHhlQlduUHN6Ymo1Vlk0M0MyYmtKS3FRVGVrUkxLYnd4TU1uNkJkbmgyTtIBfkFVX3lxTE92VnAxakptZVJNdnhhdk5KSTBzWXpabUl3RkMtMW5XcmZiYlNRR2lsb09NbllYODVDbjFwZVNvVjZaWHVmWFlQZm9WTUFSaHduRnBDT3BkeGlZX0drR0t2cmUwUmZ5dFNuaTRyUnBhS2x4U0ZZYUNpNmZ1bzF5QQ?oc=5",
@@ -1603,26 +1613,6 @@
       "edital_verificado": false
     },
     {
-      "id": "e2de625b685e2e4b",
-      "titulo": "Concursos Rio Grande do Norte 2026: editais previstos! - Blog Gran Cursos Online",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QYlVQdlg5SDA2ZkpOVzhXSGJVbUhGeXl4UUhUeEc2QXZHUDMtQm44S2NMVVhoRUVaejlIc1ktUF9TM3hWX2NlcEZOZHhSZGFJUlRMdHR4X1RHNWdHN1cyQTdjNTBxc01kdmxOaXp6Y1lFeXBmRlhMbDB3?oc=5",
-      "publicado_em": "Thu, 17 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "70563ea333c8ef65",
-      "titulo": "Concursos Rio Grande do Norte RN: PLOA 2027 prevê editais! - Blog Gran Cursos Online",
-      "url_noticia": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHNIZWpQTE1tT19pem9yR1VZalJ3bWhyaDhHam4wTTU1eW1KTVpabzh5Yzd5VVY1NFZiX2ZZZHhJd291VWtfcHlmNWZ2aWlvMWpNOWNpaGc2VG53RDZUcXFHOTc2S0k0MjdTd1RjeTB1Ql9RX0JLVzNvdVRmcDJ0cDdhZlVNbDA?oc=5",
-      "publicado_em": "Thu, 17 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
       "id": "9cd4ca4f66ec22fc",
       "titulo": "Concursos Santa Catarina 2026: editais previstos e abertos - Blog Gran Cursos Online",
       "url_noticia": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91cGFNRnptUzVNa0ZQRC1aQTR6alhqSGI1ZFZ2THJkNndoWDdlMFRubWE3U1k5SEwtMWlZR2haanRlNmdkeE1VSEsyU3FfRFFvLUtoUWgzaEpnWWtZLU1udGNxNFVVOGJXSkhtTmlGYlJxOGM?oc=5",
@@ -1747,16 +1737,6 @@
       "titulo": "Edital Prefeitura de Curitiba publicado: 348 vagas + CR; até R$ 38 mil - Direção Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNmhIekQzR2t4OGowT2VmNVBuQ3RDOHEwR0lVWnRadGd0ck5GTVlEcnZkME1lNEZvVko2d1BSMmVHb2tVNWFISmh1aVVucnQ5aDZTSEJfRWlsQlhHT3R0WVJrTnBpSjJRSWtCUzZoM1k5c1JsU3FUNF9fb3hkVGNNMkRJRk40NzQtT0E0RQ?oc=5",
       "publicado_em": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "12c36139a375e89f",
-      "titulo": "Edital TCDF 2026: iniciais de R$ 14 mil para Analista! - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUYtMFQwMzNtOGNmandXOElVcXAtMVZrVDJicmlPMWgxd0lDNFdqU1RmWGJtWGVndFBpTDVWX1U4djg4dE52M3BILURGbHdBV0RRUzlrNExQRVlSXzZsNEhLSnVBalJ5Y3pzXy11YnJCcXpVV0ZudUYzdmM3bVRVQmlaUjBLWHBvNEHSAY8BQVVfeXFMT21JSlJFZFktMlpqOW5zYXF2c3ZBYndYNGpkQnJaSkNsTlRfai1URU05Ykd2YVRnTkVvZlhzNkFOZTJjbzlLelB4YzNnSjF3ek1lTWtJREtPaUp1RUEyQUFaN3JIT2JGQkppdDlKZ3YzMkdIbmJ4Z2M2QVpJVDRRZHRkdzhSNFUwRHdkVVNpYTQ?oc=5",
-      "publicado_em": "Thu, 17 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "situacao": "Aguardando conferência de edital em fonte oficial",

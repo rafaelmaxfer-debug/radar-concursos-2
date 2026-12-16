@@ -1,7 +1,15 @@
 {
-  "atualizado_em": "2026-12-15T12:24:52+00:00",
-  "total": 35,
+  "atualizado_em": "2026-12-16T11:39:59+00:00",
+  "total": 36,
   "oportunidades": [
+    {
+      "id": "cff0c977cf35b1562b",
+      "titulo": "TAV Brasil vai investir R$ 150 milhões no EIA/RIMA do Trem-Bala - Diário do Vale",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXFfTElLRS1PM2UxQVI3TFM4R25vcmJsWDdoV3hIZzNWeS1Udjdka1BJOWMxTEI1VjBYLUllWTROcmxqYnFIdlFmbWZQd29uTFV0Q21zNXNsMXZyWk40azFoQVN1Yjl1Qzlhc2JuaXZGR1MyYWxkUXlHRFUyQzVIaHFSR25CSV9DMTN4NnV2dkwwdllGajhDS0pjOGRreVBnRUE?oc=5",
+      "publicado_em": "2026-12-15T19:55:29+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
     {
       "id": "badbf903fcbb504e35",
       "titulo": "Diretora da Artesp afirma que revisão que quadruplicou aporte da gestão Tarcísio no Rodoanel Norte já estava prevista em contrato - G1",
@@ -284,6 +292,9 @@
     }
   ],
   "aviso": "Notícias e indícios, NÃO vagas nem contratos confirmados. Verifique fonte original, prazo e requisitos. Sem candidatura automática.",
-  "consultas_respondidas": 10,
-  "falhas": []
+  "consultas_respondidas": 8,
+  "falhas": [
+    "Empregos regionais: HTTPError: HTTP Error 429: Too Many Requests",
+    "VALORE e serviços técnicos: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
