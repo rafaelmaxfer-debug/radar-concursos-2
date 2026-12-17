@@ -1,13 +1,29 @@
 {
-  "atualizado_em": "2026-12-16T11:39:59+00:00",
-  "total": 36,
+  "atualizado_em": "2026-12-17T11:31:58+00:00",
+  "total": 34,
   "oportunidades": [
+    {
+      "id": "870eab5db836e1630b",
+      "titulo": "Meio Ambiente destaca trabalho de fiscalização e reforça diálogo com Sabesp em audiência pública - Portal News",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNejVRZm1mQnlRQzgyRUdOZHRwVTIxMDFCQjRSdjc0UHY3bHlOY1FycHBBRi02cHRxSjh5aUd6Uk1GTEdZbkREa054cVFYdXItNU5uLTlNdXd2OElxSWFlVTlwYVZaU3c1QTdqS3BIc05DdEFnOFRKaDYzdG05Tm9wMW9XRlZ4WlBnVEpKelpUTGlqS3VpdW8zWkRpM3I4NFlxbjk0YmpwUmdfelRIcUxlUlFVZlk5T2c0N0VuVThPa0lydjBpa2NRTGlYeTNXMzRoMzQ5SQ?oc=5",
+      "publicado_em": "2026-12-16T17:21:41+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
     {
       "id": "cff0c977cf35b1562b",
       "titulo": "TAV Brasil vai investir R$ 150 milhões no EIA/RIMA do Trem-Bala - Diário do Vale",
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXFfTElLRS1PM2UxQVI3TFM4R25vcmJsWDdoV3hIZzNWeS1Udjdka1BJOWMxTEI1VjBYLUllWTROcmxqYnFIdlFmbWZQd29uTFV0Q21zNXNsMXZyWk40azFoQVN1Yjl1Qzlhc2JuaXZGR1MyYWxkUXlHRFUyQzVIaHFSR25CSV9DMTN4NnV2dkwwdllGajhDS0pjOGRreVBnRUE?oc=5",
       "publicado_em": "2026-12-15T19:55:29+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "d4280db805127e492a",
+      "titulo": "TCE aponta irregularidades gravíssimas na gestão de Eduardo Português, mas livra ex-prefeito de multa - Marreta Urgente",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTXp2SWpCWC1hbk5aYzVIUEFsckhaaEZQR2tIVDlLdGNZV3VYWEFTQnhUSEZWaXpLUW1US3gxRmVhUlpMN2drVWhldmEwWC1VQzJMRXBfQUNPT3lWM3ZpNHptMmxnYTlEUE5yYWZ6ZzVvT1FDZnIta3RsTUlwVm45bGxkeXdwUHQzd1J2MGJublhDMjQyUEdnTGl6akRnSjdkTkxFR2JGVlE5Vk5sdDNQTjc1YXB3eGF4OUVrWmVkTml4ZF95aVhUbkc2Yw?oc=5",
+      "publicado_em": "2026-12-12T14:05:38+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -215,7 +231,7 @@
       "titulo": "Prefeitura de Lages apresentou sistema inovador de gestão e fiscalização de obras públicas no Connected Smart Cities 2026 em São Paulo - Prefeitura de Lages",
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNM0tXUUY5ZGpoeExqWm1aN012NS1GRWhwak1hSHlvMmFKV1FzeDVzanMtZU1odkluMk01bHhwdkxOQ3FXVjBiN1JIVjBLVHk1WFFBT000cVk4UjJCbXc5TW1VeEhNb0FaU2ZIaWh4X3ZnSUUxZHRMR01CbjVMMUR5OXJRMi01SnpOdjBUTmFQUkJlcDJvWHB2RXp0WUthdXR2M2taenkxcXVrQ3RYdFJWUl9tVkpfUGpLZEFlMzhkTnc5SDhqamMtaFZXdlNLRkdoU3YxZVRiakJVZWo4Sm82eE5sa3RKYXkxWlQwclNkdVVxb1ZsYjh3N2c5WHRic1JWYUQ3Wm9EVGx5Q2lZV0dEaDNBa2E?oc=5",
-      "publicado_em": "2026-11-19T08:00:00+00:00",
+      "publicado_em": "2026-11-19T13:47:53+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -257,44 +273,9 @@
       "url_noticia": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2cyMUlyWGowVWlVTlJ4NTNFRmxmWG96VTRpU21BQlJpbV9LLU8tZUR2VS04YkZnSkQtN3BLR1IxSVRwdEZ6dVhJdGNEWXhHWTJlbURTTF9wT3p6RWhkSTZKMktGNUMtUHdMUEpTUF9SVzRfM2NwWE9Mc3RDOVh5Wi1vWE02SDNMYXNRQnNsZzJHcXp3WHJIRURnaS1GSGd5OFJLMA?oc=5",
       "publicado_em": "2026-11-17T14:09:02+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "bdf2529e0482caa33b",
-      "titulo": "Estado encerra ciclo da Jornada BIM Paraná 4.0 com mais de 1.400 profissionais inscritos - Tá No Site",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWdNUFJLcTBhMVh4aDJSaF94MndQNWFnYU1pZnlGQ01sdmVuN0ZMZ0ZmcGViUV9lQ1dsRFNVNzFxVTFqRktwcmRIYk9RLXRvNGFQd0hEbWh4QjlLalQ1S2Z4R2xXUzRhQ3B3T3VIRVZMVTF0d1FTNXlTTzZPODE0VHFKTlR6TUJ4bjlCblJZQl9vQTZacEJKVHphcFB3RjhGa0w4aVB1RE5iNDd5UFdXWXo2Yl9DaXoxaW96YThCZy1LMVlqY2Y4dlFwYV9ubnc?oc=5",
-      "publicado_em": "2026-11-17T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "06134c28fd8e8c1247",
-      "titulo": "Inscrições da Câmara terminam hoje; salário é de R$ 32 mil - REDE BRASIL DE TELEVISÃO",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDF5RXpsWEtUSUdQX0M1Q1JiZlRVZzJONjZOZG5DLTVpMUM2WUlXajJGaXloX3RCd0NIc3p6MGF4Wk1lbUdDTmxjREFqQVZ2ZXBaOW9JeVVsWmowOFFjRnRQRG1pZHJET09OM21oemxPQUxNR2xSMHlJRXM4cDdpWFgzR210XzdubW04S04tTWJJR2Rq?oc=5",
-      "publicado_em": "2026-11-17T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "d9b8301cb65971cc84",
-      "titulo": "MPMS investiga contratação sem licitação da LBM Engenharia pela Prefeitura de Sidrolândia - A Crítica de Campo Grande",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0ZDZzM4N2dOdTZuZFUxNHVEUFc1QUNaT2VfdE10aUtyXzB6Y1p1RUEwaVlhelFzQUZtaXZ5NmVBM252Z19BSkdRZkduaDRsVEdfbUxuLVdKdl9OT2pNZVBBQUVFckVIWXZmTGh2QUtONk5GdWdSQmxpVmppck9HdUJDdURzMU9RWDRzeGY5TmlZOUJuZ25SM3IzbWZHMkhpOFVYVGx1MDNSdlJCSnJUVmdlMA?oc=5",
-      "publicado_em": "2026-11-17T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "e321fd4bf6b87f70bb",
-      "titulo": "Estado encerra ciclo da Jornada BIM Paraná 4.0 com mais de 1.400 profissionais inscritos - Jornal Ponta Grossa",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORFNzbzFQZzFpOEdjNXlPUjFIaWI0c0wxYmdpLVVWRnN4ZUUwaTRxdUw1emdkWW5GeW8wTkJsNTV2dEZwRDJOUzJfVk03ZWxxb2xpUmlBYkpfWDdoMlFBQzlORUZMZmdjUnVkU3Y4T1pFQm9Ld09BNjlibHkzNzNPdTFwd0dwN0FieHgzVVB5aTh0ckQ4b2ZGR1k1SDZ4QkFHMzRma0pxa0ZBRndZdTQ2NWtRdVM5YWdQNE5iOVNsSkdKSTk3MTFubDh1MkZOM0FHMjZOSzlxYw?oc=5",
-      "publicado_em": "2026-11-17T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
     }
   ],
   "aviso": "Notícias e indícios, NÃO vagas nem contratos confirmados. Verifique fonte original, prazo e requisitos. Sem candidatura automática.",
-  "consultas_respondidas": 8,
-  "falhas": [
-    "Empregos regionais: HTTPError: HTTP Error 429: Too Many Requests",
-    "VALORE e serviços técnicos: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "consultas_respondidas": 10,
+  "falhas": []
 }

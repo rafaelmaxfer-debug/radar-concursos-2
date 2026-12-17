@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T11:39:49+00:00",
+  "atualizado_em": "2026-12-17T11:31:49+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -43,7 +43,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 48,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "2ace50ab26afe799",
@@ -111,6 +111,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "f702c316b8394cc7",
+      "titulo": "Câmara Municipal abre concurso público para Controlador Interno em Natividade da Serra - AgoraVale",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHpGNFlJR3dVQzJIaEExT0YwamVIMExvV01nUm5RYS1tcThWRHhFc1QtNDZTT2N3VjJ2MkxJeVVncFJaZEE2dTdWSVFFbElFZHJqQXp3TGFCOGtNYTZQMjhaNnIxbE9TMXVtV3h0d0FEbDRSUDV5enVlZUZEUHd6Yk9UTVFLWEJXRHhuamRGMWxsUEpnYzFGRi1Yd2pGMGZiTUtEa3NzMVlPN19tdDFFNTFLS3BnNjR1VTk5Zk9IRERSeFlONHZQTW5HRUQ4LXY2M3RoUg?oc=5",
+      "publicado_em": "Wed, 16 Dec 2026 13:28:53 GMT",
+      "consulta": "\"concurso público\" \"controlador interno\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "27f36fbaff7e3293",
       "titulo": "Câmara de Natividade da Serra-SP abre concurso para Controlador Interno - Ache Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY3YzV2JHU3VYUDRCZnowSDVQX25Ib1VsNXJpU1hoM3AxLTgwQ2Qwb0U5UklXT0VlTkFhdGlPUVU1cTFVRzZpWVZISUExRmVZTElwb1lPUlhuVFlwbHhKd0JtMXNfcHp5UkxRZWRmVkpPVUUzTGNvMUh0YktIcDJMVGtRejBPd0ZXYi1PR3RqU0xSUjVXMURSd00xck9rOU03ZjFHemoySURSYU4wZWhldndQSTFnYlRVSGlCSg?oc=5",
@@ -121,7 +134,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "902ebb4351928be7",
@@ -395,6 +408,19 @@
       "pontuacao_preliminar": 38,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
+    },
+    {
+      "id": "b5b0768eda46f4d0",
+      "titulo": "Concurso IFFar-RS 2026: Sai edital para Técnicos Administrativos - Ache Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZXVpNFVaRE9TUXd5dUNqVEQ2cjJLbm04NFpKeGFPZ0hVSWZyc3EycE82dHctcjQ4VVVRcWFJMTNiV0NrRExlOU1mODNEYkhRNzRSS1R2ZXoweE55aVhqbFpBcVAwVmJob2d5cUVJU19heTM1Qk1iYmF2ZDJ1SWRibWE2M2tqUzlfSXhfU2VkZmxVR2h5Y1VKYWxpX19xZ0hXdjJkMklOYnJ3NDdibXZsUUladDhfMU9rSHF2Vks3b1RoZ0VsTndXSnBn?oc=5",
+      "publicado_em": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "consulta": "\"concurso público\" \"engenharia\" \"Sul\" OR \"Sudeste\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona edital (não verificado)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "851e8914aa62c176",
@@ -953,19 +979,6 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "813c4871604f0365",
-      "titulo": "Prefeitura de Engenheiro Paulo de Frontin - RJ prorroga inscrições para concurso público - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEtJaUxqeGNmd3d4bVdOYTBjT0IxQ0NxOHVaYzdNSlBGNnZMRGpBQ0p1cldmMXJqMGI0YnIxc3AwMlJGWEhVbEE2NnpMMnVSWkJ1UnBXQmlySWxhS3RLNHUxc3NjM0I4ekx4NVlad3BySU9RckNfVFlLcmE1WDAzMW9lN1RQc21rY2o3MnUzWWFpTVcwZDBmRjBSTTFVUGVoc0IxR2RMWUszODhyT0tYaktvSEo2bU9IdVhOQS1DaWVPRklYNGc?oc=5",
-      "publicado_em": "Fri, 18 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" São Paulo edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "pontuacao_preliminar": 38,
-      "prioridade_sugerida": "P4",
-      "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
     },
     {
@@ -2513,19 +2526,6 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "8c0e03383cf59e16",
-      "titulo": "Concurso TCDF: provas em novembro; iniciais de R$ 14 mil! - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDYjA1R0oyNURTLUkzdXZNdE1EdWt0VDdBOVN1bVNLT2QzZXdpYThFSTlobWJobzMtTnY2RnlDT09uQzV6dkdjRFNiUW4xc0t2Yy0tcUtERzJkU1Y5Z3ktUjhNc0PSAWpBVV95cUxNVVJLeUZlV1JCV0I3ZmVRQzdSSENzblBNRUVrekRmUGcyOG9Gb01pMVplTS1ocWlCbGhkSHE5SnUyc28wZ1M3S0R1NEFDaG5Jam9pcUgyMDZkNDgyRUtDVjZFV0NHRDNtQlZB?oc=5",
-      "publicado_em": "Fri, 18 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
     }
   ],
