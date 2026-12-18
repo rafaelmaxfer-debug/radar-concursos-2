@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-17T11:31:58+00:00",
-  "total": 22,
+  "atualizado_em": "2026-12-18T11:32:55+00:00",
+  "total": 21,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -400,25 +400,6 @@
       "url": "https://himalayas.app/companies/micro1/jobs/senior-construction-trades-foreman-and-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-02T12:37:33+00:00"
-    },
-    {
-      "id": "3a0e2315dd95743886",
-      "titulo": "Road Inspector / Civil Engineer – Freelance AI Trainer Project",
-      "empresa": "Invisible Technologies",
-      "localidade": "Worldwide",
-      "remoto": true,
-      "area": "engenharia",
-      "regiao": "remoto",
-      "compatibilidade": 58,
-      "prioridade_pontos": 42,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Are you a pavement professional or roadway inspector with hands-on experience conducting or interpreting Pavement Condition Index (PCI) surveys? Advanced AI systems are being developed to understand roadway conditions, interpret inspection imagery, and support infrastructure maintenance planning. High-quality training data based on real P",
-      "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-28T00:40:51+00:00"
     }
   ],
   "aviso": "Vagas públicas não verificadas individualmente. Localidade e elegibilidade devem ser confirmadas no anúncio. Pontuação apenas heurística. Aprovar não envia candidatura.",

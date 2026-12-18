@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T11:31:49+00:00",
+  "atualizado_em": "2026-12-18T11:32:44+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -111,6 +111,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "7b4897f553a68273",
+      "titulo": "Câmara de Celso Ramos - SC abre concurso para controlador interno - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTThqR19yOXJZbHJqV2pjMFhnaHUzWUwzZDhRVFdTWDN4Z0tMUmliMjA4SkhVNXBEbXlBbkdlbktEcThSQ3hXb1I1X2ItZkNXWTI5THJzLU90NzR2dnY3amdSTE1jNVJlRC1qZGFRRm1XNzZjSGtNWHctMWVzbk9PY3ZGOWNERGlvbGIwRDdwUTZsMTYzd0ZSLUhpZDBFaGZsb2NEMUROSQ?oc=5",
+      "publicado_em": "Thu, 17 Dec 2026 20:42:32 GMT",
+      "consulta": "\"concurso público\" \"controlador interno\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "f702c316b8394cc7",
       "titulo": "Câmara Municipal abre concurso público para Controlador Interno em Natividade da Serra - AgoraVale",
       "url_noticia": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHpGNFlJR3dVQzJIaEExT0YwamVIMExvV01nUm5RYS1tcThWRHhFc1QtNDZTT2N3VjJ2MkxJeVVncFJaZEE2dTdWSVFFbElFZHJqQXp3TGFCOGtNYTZQMjhaNnIxbE9TMXVtV3h0d0FEbDRSUDV5enVlZUZEUHd6Yk9UTVFLWEJXRHhuamRGMWxsUEpnYzFGRi1Yd2pGMGZiTUtEa3NzMVlPN19tdDFFNTFLS3BnNjR1VTk5Zk9IRERSeFlONHZQTW5HRUQ4LXY2M3RoUg?oc=5",
@@ -121,7 +134,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "27f36fbaff7e3293",
@@ -226,6 +239,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "3529a7a1049cf14a",
+      "titulo": "Concurso CGE AP: comissão formada para Auditor de Controle Interno - Direção Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenRPbG9QWWdmaGRsN2lHOElXR1JVQlAxcm9hNE1maUFwSTVZT2phcUFONkNxVE1vNFVVdS1iNlRxWXIyd3BJem9YaGNPQU5mcEtvVUprYTZQOW8zREJpaWJMT3Z5d29tSVF6NExKdHpkR3BTNW1uQWdkaEZGbVliaVFpMA?oc=5",
+      "publicado_em": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "67c261e360a6256a",
@@ -420,7 +446,7 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "851e8914aa62c176",
@@ -759,6 +785,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "25ca7b7f40107618",
+      "titulo": "Câmara de Caratinga-MG abre concurso para Contador - Ache Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3ZUQmxYQ2Y3MlNnOGZMTEJYZElYZVM1QlNwT3NGbzM1elZXdjdiS3lXLWJsYWNCbV9WMk95bTVyc2ZSMTdLRzd3WWs4cUVDMjltRmNVT0FyX0d4TEJEWFRvWDFveFZLOE04SXdiNWowclZMN0VxWWpwLXZRQTR5S3BwRGx0SGZXYkdnUDVKc2k2Z2NZUTk3ZE1tQzR3THlLMkxvVExHam43ZmV6bUtUN2pR?oc=5",
+      "publicado_em": "Sat, 03 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "2b7b7f57f338e235",
@@ -2514,22 +2553,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "4b597da25d4e4ae7",
-      "titulo": "Conselho Regional de Odontologia de Sergipe publica edital para concurso com salários de até R$ 4,5 mil - G1",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY3hIdF91TWxVakJzd2FxZlhITzF1SzJjaHVHaGt3bmJhd0gxb2hzbWxWMzdHZUxhdll0cEVJeTNCUjBpU1h5TXV0aFhtMGFHelBUQko1aHB4SVo3SThWZWtOTzVrWDJwdFZ0S1NEYmdPNzVVMWZwV2htcVpjN3Ewa25XOHJEdkxqMXkzbm05MVU2UTlmNnV6WHEzX2NFS29iSDlKVEpQQTFUSGlreGpXbXZoMXFKS19lZEVGOFMwRmxIdkpweGxtd25oZTBEZ1RhOVFyeWRzWHdST0lBV0RLREltcFdydjJHZmdPQ1F3TW5jZmlUWnlnM05R0gGIAkFVX3lxTE9SRHNRc1Z4bVhzU2ExdWhpc0ZFZ2UxZDdXV0t6OVRJWVlWaHlFRDY0Rlh2WnBxUnBabFUxR09LbU9UNl9vLVEySDZGQnlZelgxXzFUVTkwN3ZiTlNZZ3Fidno0RXcwY0RjbWR4RHgwZ09HRjZVSWlfUkc0d3BHSzc1REJXQlFWMnJxVlYtOXdrVV9WODRJamlpdjFyN3dnRUtleUw5aUlKVE9iYUNUaFlhRnlLbWowa2t6UklqVWZHRDF0UXZ3alFPSC00bk5rR3Flc0VTNVRRWHFJNXBYdkRuY0FlQkZ3TjhUMmY5QWhWQ21lcXUtTVUtRlpNblRfRzYyVGltSjlaTw?oc=5",
-      "publicado_em": "Sat, 19 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 2,
+  "novas_noticias": 3,
   "fontes_com_falha": 0
 }
