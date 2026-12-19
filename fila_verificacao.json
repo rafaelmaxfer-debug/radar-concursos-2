@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-18T11:32:52+00:00",
-  "total": 196,
+  "atualizado_em": "2026-12-19T11:26:43+00:00",
+  "total": 199,
   "fila": [
     {
       "id": "046fd306f3871012",
@@ -59,6 +59,16 @@
       "publicado_em": "Tue, 20 Oct 2026 07:00:00 GMT",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 48,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "55133a0702dc4195",
+      "titulo": "Concurso para engenheiro civil: onde trabalhar e como se preparar - Quero Bolsa",
+      "url_noticia": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tTXpUSW5NTE5QZTAzMkx2a1Q1a2FmS1FMSl9QakVvNExpbmRvRTBDalhCT3Z0dWNHWTV3TlY0b1BpYmEwMy1uSXJyYmJnVHZud2Y1YWFialhPdUNWRG5CclhMSjNHY2R5akxkbzlBZkVUZw?oc=5",
+      "publicado_em": "Wed, 30 Sep 2026 23:09:26 GMT",
+      "prioridade_sugerida": "P3",
+      "pontuacao_preliminar": 45,
       "situacao": "Aguardando conferência de edital em fonte oficial",
       "edital_verificado": false
     },
@@ -263,6 +273,16 @@
       "edital_verificado": false
     },
     {
+      "id": "edd7a737397c4a98",
+      "titulo": "Concurso TCU: Orçamento de 2027 prevê 43 provimentos! - Estratégia Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IZkpUNzROX1BtQzFweGpGT1ZDQzk3Y2NhVklNcGdhWVVmdWhnQ19US1BYenFUN01OcFNaQzJJSmY4ell1bV8wZy1NY1JPVm12NDAwSmp3MmFzSklDLVIxamdySdIBaEFVX3lxTE9tZ0lMcU5VTVhjcTZ0YjRnQVItN1FtZWJTS29mLWR3andCSEw2Yk1ON0tNblVTMVQ2eVc0Y01IT2g2Vm1GaXhtcW02TmVES0MxejJUakdsMXlQR0pSdEQtZE1uQThzVmVV?oc=5",
+      "publicado_em": "Fri, 18 Dec 2026 09:30:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
       "id": "edf1f530cea4800c",
       "titulo": "Concurso TCU: novo edital para auditor é previsto no PLOA 2027 - Qconcursos Folha Dirigida",
       "url_noticia": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T2xKWHdsejVTTEtNekY2ZVZ2ME8ta1dyankyTzZJVFQyLUZYTFFQNTRPUlB0S25mOGJkRF8zQlRpbnByRXdKVlJwWjd4U1Y1NmZfVEh1VF9qMWg2ekpBUVNKMFlHa3gxS1gwTzNwZlJZck43SEcweV9SeDlLQQ?oc=5",
@@ -407,6 +427,16 @@
       "titulo": "Câmara de Acari - RN abre concurso público para Assessor Jurídico e Auditor de Controle Interno - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSHVtT24zMkk5RlROem1Da1JfUTlCV1k1OTFvWld5cE5NOXN1TEUtcUFTTktDNVJoVnJVOGdUM2p1c1J6ZjBDeS02MXBRX0RLdDg1R2ZFNWJNekhpZF9ZMTNMWW5GMVJ1MmxXa0NlTU56b3lVZXBTQm5fc1FIc3lWOVMtM1JPb1Zoa2Z2MVJMQWJYWllKVFFpVmVOWlQ0OXU5WUpCeHBOcUJkVVhxalFqOGtBaTFleWtReUx5N3RPVTVmUnNnZGtpcDU0eEFPQmc?oc=5",
       "publicado_em": "Mon, 28 Sep 2026 07:00:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "6c62f29b03905774",
+      "titulo": "Câmara de Alumínio - SP abre concurso público para o cargo de Contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1V5RjZralpTQmQ0cGN5Nzl4Nmg5VXA3Q0Y1cEdMUFk0RC1CUTJXREpJNFpWc3NXMktObTFJNExWWC1ORjJRUW9DVW9qNERZMnA0UmZpeHFqSVhuX2hMQmNZZ19LZDUzRk4tbXhhaU5ndkRacG9QRnVVWF9lR1hLZ2UwdUpUaHRaTGZiYUpjSW83T1dRUGVLM2pxbHdsZk53eEhDOUs3c1ZzOGlfZ2c?oc=5",
+      "publicado_em": "Fri, 18 Dec 2026 18:36:23 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",

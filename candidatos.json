@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T11:32:44+00:00",
+  "atualizado_em": "2026-12-19T11:26:34+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -111,6 +111,45 @@
       "novo_na_coleta": false
     },
     {
+      "id": "55133a0702dc4195",
+      "titulo": "Concurso para engenheiro civil: onde trabalhar e como se preparar - Quero Bolsa",
+      "url_noticia": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tTXpUSW5NTE5QZTAzMkx2a1Q1a2FmS1FMSl9QakVvNExpbmRvRTBDalhCT3Z0dWNHWTV3TlY0b1BpYmEwMy1uSXJyYmJnVHZud2Y1YWFialhPdUNWRG5CclhMSjNHY2R5akxkbzlBZkVUZw?oc=5",
+      "publicado_em": "Wed, 30 Sep 2026 23:09:26 GMT",
+      "consulta": "\"concurso público\" \"engenheiro civil\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P3",
+      "pontuacao_preliminar": 45,
+      "novo_na_coleta": true
+    },
+    {
+      "id": "6c62f29b03905774",
+      "titulo": "Câmara de Alumínio - SP abre concurso público para o cargo de Contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1V5RjZralpTQmQ0cGN5Nzl4Nmg5VXA3Q0Y1cEdMUFk0RC1CUTJXREpJNFpWc3NXMktObTFJNExWWC1ORjJRUW9DVW9qNERZMnA0UmZpeHFqSVhuX2hMQmNZZ19LZDUzRk4tbXhhaU5ndkRacG9QRnVVWF9lR1hLZ2UwdUpUaHRaTGZiYUpjSW83T1dRUGVLM2pxbHdsZk53eEhDOUs3c1ZzOGlfZ2c?oc=5",
+      "publicado_em": "Fri, 18 Dec 2026 18:36:23 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
+      "id": "edd7a737397c4a98",
+      "titulo": "Concurso TCU: Orçamento de 2027 prevê 43 provimentos! - Estratégia Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IZkpUNzROX1BtQzFweGpGT1ZDQzk3Y2NhVklNcGdhWVVmdWhnQ19US1BYenFUN01OcFNaQzJJSmY4ell1bV8wZy1NY1JPVm12NDAwSmp3MmFzSklDLVIxamdySdIBaEFVX3lxTE9tZ0lMcU5VTVhjcTZ0YjRnQVItN1FtZWJTS29mLWR3andCSEw2Yk1ON0tNblVTMVQ2eVc0Y01IT2g2Vm1GaXhtcW02TmVES0MxejJUakdsMXlQR0pSdEQtZE1uQThzVmVV?oc=5",
+      "publicado_em": "Fri, 18 Dec 2026 09:30:00 GMT",
+      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "7b4897f553a68273",
       "titulo": "Câmara de Celso Ramos - SC abre concurso para controlador interno - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTThqR19yOXJZbHJqV2pjMFhnaHUzWUwzZDhRVFdTWDN4Z0tMUmliMjA4SkhVNXBEbXlBbkdlbktEcThSQ3hXb1I1X2ItZkNXWTI5THJzLU90NzR2dnY3amdSTE1jNVJlRC1qZGFRRm1XNzZjSGtNWHctMWVzbk9PY3ZGOWNERGlvbGIwRDdwUTZsMTYzd0ZSLUhpZDBFaGZsb2NEMUROSQ?oc=5",
@@ -121,7 +160,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "f702c316b8394cc7",
@@ -251,7 +290,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "67c261e360a6256a",
@@ -797,7 +836,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "2b7b7f57f338e235",
