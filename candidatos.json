@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-19T11:26:34+00:00",
+  "atualizado_em": "2026-12-20T11:26:03+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -72,6 +72,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "d95a194d521131f9",
+      "titulo": "CGU abre concurso para Auditor Federal de Finanças e Controle com vagas imediatas e subsídio de R$ 20 mil - atlaspublico.com.br",
+      "url_noticia": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOTlYQWpMaWVKXzQ1X2NIa19Idlk1UjhoQ1FiNGp3SDFhZWVlYzlEZE1GeE5OUm94ZjBIVlA2THFtaFVOZFBmU2JjZXI4b1Y0d0ZkTEpjekp6WEw4cFU3SmhYaU5lVU03cDRNXzhudUtfVkQ0OW9WcTRWY1dXc1NsVWRuU3ZzQ1BSdl9ILXFYLTNhNmVnNFJTMURUWQ?oc=5",
+      "publicado_em": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P3",
+      "pontuacao_preliminar": 48,
+      "novo_na_coleta": true
+    },
+    {
       "id": "d2321886953cfdea",
       "titulo": "ENTREVISTA: Michael Dowglas de Gois Silva - Aprovado em 1° lugar no concurso Caixa Econômica Federal para o cargo de Engenheiro de Segurança do Trabalho - Macropolo: Centro-Oeste - Polo: Goiás - Estratégia Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2lDVHdjNEZEOFEwRmRjT2E5RGxrcEVvazBsOWtHVXFaVnA3UDdNdGR0MkNEb2tFZVZ5MEtPRDZoVFJLdnVVeElFRWQ5Yk1Rd19kLTUtVGVtU2c3cjM5aU50RFZLRXhOeWQ2MjlnR3A2b2tYcUVMbkw4M0JjOE9BQ2ZpUTNaOEk1UzB5VGJ6el9FbFNNVWpBZ2ZuaGZ1dy13QVVxVU1SaGk?oc=5",
@@ -121,7 +134,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 45,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "6c62f29b03905774",
@@ -134,7 +147,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "edd7a737397c4a98",
@@ -147,7 +160,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "7b4897f553a68273",
@@ -1047,19 +1060,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "d96e690c47b4b1a3",
-      "titulo": "IFPA abre concurso público para cargos técnico-administrativos em educação - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX3UwalUtdXYwLVZIOExaSVFNMHI3Nzh6VUtrTlFTZDBWMzV3dXNsbHRlZTJyTlU2ckgtSl9HUDZVQ2o0cWZiUGxwU0NsZDN2TWxJUWgxWmY3ZHVnNzNKSjNKMERUSHZ6WExSUEVHLWFiSHZNbWhyanF1QnI4amVFWG5zOGRocGVxZl9sWF9TTGZVTk5td0hRV1gzXy1udVNKRVpFRlJGRzRQaFpPdy12YkkwTHNOQQ?oc=5",
-      "publicado_em": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
       "id": "c47fb7dc75382157",
       "titulo": "CORECA abre inscrições para Concurso Público com vagas na Casa Abrigo de Jales - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTdUek9LSmpKd1g2VG8zbEdwUF9JSnllakd2cW16VzZzSGR1UG5SUkdrd2RzWnNUUWtrZXU0bVB6UUFXRUFYQThwZE12aFZGbjkxMXhHRE5CeEU4UWxDRm85SldzV2pJM1lidVl3bEp5QTJCS2czSk00WUFWZ0tvSHE0dHd3eFBTZVBCZXNSQWo0NC1jUjdfLXpFczFpSkVnb21LN1Zn?oc=5",
@@ -1084,6 +1084,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 35,
       "novo_na_coleta": false
+    },
+    {
+      "id": "9231ea102a02d020",
+      "titulo": "Comarca de Nova Andradina abre inscrições para processo seletivo de estágio - Midiamax",
+      "url_noticia": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUw3Q2JDVTctaWxwZEY1UFhRMGhvNEtidEVxcG9wblNLSmg2a0VKVkNjbHVEckVvanE4ckNwQ0NfUkJVUXczbllua200UWFjUW9wa1ByQ0lvOVcxUjAtYTkteHZ5TUtHMGw2N1R4MFlPczY4NHhTNmQwUnItMWQ5RTRMaW0tSE8yOUhONzV6Z2MtMW1XMThQTGN3b1lpeks0WEg1TzQ2bXdXX2c4UWdFZkhlVF9sdzhNZkljLXV3?oc=5",
+      "publicado_em": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona inscrições (não verificadas)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 35,
+      "novo_na_coleta": true
     },
     {
       "id": "af740cefdb805491",
@@ -1460,32 +1473,6 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 20,
       "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "f8c545706fef19eb",
-      "titulo": "Concurso Sefaz SP: banca contratada; edital iminente! - Direção Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMzluNHBGYlE1b0REM3g0MDRZUkY1bmtWcGdiaTNuTmtod3Y4Sm5LWEsybnptWTYtMmc4WHVRLUk5ZjVYSkdJSGJCVThjQWxydXBzajJUUjBabHpRMk1lUDlUTlJpSS1oaEFtbmZ3VVhqbDgwWlcxUmhEZDNEdlQwMUpVd2VvVnM?oc=5",
-      "publicado_em": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "487e416929acdc64",
-      "titulo": "Concurso Sefaz SP: banca é contratada e edital fica iminente - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ01FRUkwZVdmVjdHU0ZxNGhaR2NoMkhsUFBRTTVfeEZnek90cmdGSmo1Tlo1UnBmV1o2WmlST0pPQnNRZTB6N0pKcVRuM2g4TUx1RHhiTWh0TjZwa2xTOGRUaVN2N0t0QnpkcUhpX0c0NWpoUE9Qb2R4T09pNmt1dTN4dk1YUQ?oc=5",
-      "publicado_em": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
       "novo_na_coleta": false
     },
     {
@@ -2566,35 +2553,9 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "novo_na_coleta": false
-    },
-    {
-      "id": "5bd0f2847b52de88",
-      "titulo": "Concurso TJDFT: PLOA 2027 prevê novas seleções - Blog Gran Cursos Online",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3bWFFTHlSV2hmTHBYQmdYd1pPZV9QUGhhOVVQNVBDWTVxaDZxakl1d0poSWhaNElOekQ3Wnk3V3BaZUNYZjVtS1BxLWRka0E5ZEswS0w0c2JycTVsaEFibC13?oc=5",
-      "publicado_em": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "7b13910684f288b7",
-      "titulo": "Prefeitura de Curitiba anuncia concurso com 348 vagas de nível médio e superior - Bem Paraná",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdEZOMUl2aEtxTVVBeGo4MUVqdFkyM3JiU0hBcGlEbG9RdEFlUHZ1Tkd0YUNrSVlZTEpfay1yYVdKRDZVR2preFhtbDNaYWM5NkE0QWk3RGFaVGNOSzRnRlVrSGNFN0ZEMzRqaTczVS1LaHJuVDNCY0NFVmh5Y1BXV0VJQUhNeTVCNHBHMVl5Nm1pWkFuQUVPRDNEN1J5cGZoS2gzbFU3c1NIc3dJSERSWGlYbFQ4dHd1ZnFQNl9pWEcwTk3SAcgBQVVfeXFMTnEtdW1iX2FVTkRJY0hFOElKWkc4bHhyUGxwRk9FbTM5c3Q4NTNtYjZlblZUUjFmbnk3SFVZUGo3MkNURVYyRlZmb0c5WXA0QmpHMUl1UDJGaERtVmR6ZXh5bmxoREMzMXNjUDROcnFoLXlKTG01U1N6NHdtT3hQQm5fXzg0cmJ5dHRqYUtIdVROMDRNblhlS2dtQU00T1VoWl9FTGpGeXJPV184WWpKZ3YtV20tUWhBQldTTW1aZkdRRUloekNDd04?oc=5",
-      "publicado_em": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" \"Paraná\" OR \"Mato Grosso do Sul\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 3,
+  "novas_noticias": 2,
   "fontes_com_falha": 0
 }

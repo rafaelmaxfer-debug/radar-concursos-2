@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-19T11:26:48+00:00",
-  "total": 23,
+  "atualizado_em": "2026-12-20T11:26:15+00:00",
+  "total": 21,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -153,25 +153,6 @@
       "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-09T16:54:12+00:00"
-    },
-    {
-      "id": "7be7699d81c5407c23",
-      "titulo": "Finance Manager",
-      "empresa": "Clera",
-      "localidade": "Worldwide",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 71,
-      "prioridade_pontos": 50,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "About the Role Build and run the finance function for a fast-growing AI startup, working closely with the founder. This hands-on individual contributor role spans finance operations, planning, reporting, and processes to support rapid growth. What You'll Do Oversee bookkeeping, month-end close, accounts payable and receivable, invoicing, ",
-      "url": "https://himalayas.app/companies/clera/jobs/finance-manager-1211205038?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-19T02:17:50+00:00"
     },
     {
       "id": "9fb5143b071444044c",
@@ -364,44 +345,6 @@
       "publicado_em": "2026-12-15T07:28:57+00:00"
     },
     {
-      "id": "0ffcdf70675bb5f979",
-      "titulo": "02_Dedicated Senior Controller (AI-Enabled)",
-      "empresa": "Cobalto Talent",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 56,
-      "prioridade_pontos": 44,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
-      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_dedicated-senior-controller-ai-enabled?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:00:39+00:00"
-    },
-    {
-      "id": "2d606cddf0a9232861",
-      "titulo": "02_Senior Financial Controller (AI-Enabled)",
-      "empresa": "Cobalto Talent",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 56,
-      "prioridade_pontos": 44,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
-      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_senior-financial-controller-ai-enabled?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-06T22:19:07+00:00"
-    },
-    {
       "id": "713c88d855aa175f7a",
       "titulo": "Senior Construction Trades Foreman and Estimator",
       "empresa": "micro1",
@@ -438,6 +381,25 @@
       "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-18T21:18:22+00:00"
+    },
+    {
+      "id": "466b9b49ef2389fccf",
+      "titulo": "Project Finance Controller",
+      "empresa": "GE Vernova",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 50,
+      "prioridade_pontos": 40,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Job Description Summary Manage the financial performance of Hydro projects across North and Latin America, ensuring accurate financial reporting, project profitability, risk management, and compliance with accounting and control standards; Job Description Essential Responsibilities: As a Project Finance Manager, you will drive financial m",
+      "url": "https://himalayas.app/companies/ge-vernova/jobs/project-finance-controller-603790244?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-19T16:46:07+00:00"
     }
   ],
   "aviso": "Vagas públicas não verificadas individualmente. Localidade e elegibilidade devem ser confirmadas no anúncio. Pontuação apenas heurística. Aprovar não envia candidatura.",
