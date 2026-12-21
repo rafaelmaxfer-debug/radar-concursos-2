@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T11:26:03+00:00",
+  "atualizado_em": "2026-12-21T11:41:08+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -82,7 +82,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 48,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "d2321886953cfdea",
@@ -1047,19 +1047,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "edf1f530cea4800c",
-      "titulo": "Concurso TCU: novo edital para auditor é previsto no PLOA 2027 - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T2xKWHdsejVTTEtNekY2ZVZ2ME8ta1dyankyTzZJVFQyLUZYTFFQNTRPUlB0S25mOGJkRF8zQlRpbnByRXdKVlJwWjd4U1Y1NmZfVEh1VF9qMWg2ekpBUVNKMFlHa3gxS1gwTzNwZlJZck43SEcweV9SeDlLQQ?oc=5",
-      "publicado_em": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
       "id": "c47fb7dc75382157",
       "titulo": "CORECA abre inscrições para Concurso Público com vagas na Casa Abrigo de Jales - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTdUek9LSmpKd1g2VG8zbEdwUF9JSnllakd2cW16VzZzSGR1UG5SUkdrd2RzWnNUUWtrZXU0bVB6UUFXRUFYQThwZE12aFZGbjkxMXhHRE5CeEU4UWxDRm85SldzV2pJM1lidVl3bEp5QTJCS2czSk00WUFWZ0tvSHE0dHd3eFBTZVBCZXNSQWo0NC1jUjdfLXpFczFpSkVnb21LN1Zn?oc=5",
@@ -1096,7 +1083,7 @@
       "tipo_indicio": "Notícia menciona inscrições (não verificadas)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 35,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "af740cefdb805491",
@@ -2540,22 +2527,11 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "novo_na_coleta": false
-    },
-    {
-      "id": "5da9c9b8881ec1ec",
-      "titulo": "Edital Prefeitura de Curitiba publicado: 348 vagas + CR; até R$ 38 mil - Direção Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNmhIekQzR2t4OGowT2VmNVBuQ3RDOHEwR0lVWnRadGd0ck5GTVlEcnZkME1lNEZvVko2d1BSMmVHb2tVNWFISmh1aVVucnQ5aDZTSEJfRWlsQlhHT3R0WVJrTnBpSjJRSWtCUzZoM1k5c1JsU3FUNF9fb3hkVGNNMkRJRk40NzQtT0E0RQ?oc=5",
-      "publicado_em": "Tue, 22 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [],
-  "novas_noticias": 2,
-  "fontes_com_falha": 0
+  "falhas": [
+    "\"concurso público\" \"gestor público\" edital: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "novas_noticias": 0,
+  "fontes_com_falha": 1
 }
