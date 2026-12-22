@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T11:41:08+00:00",
+  "atualizado_em": "2026-12-22T17:52:27+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -774,6 +774,19 @@
       "novo_na_coleta": false
     },
     {
+      "id": "4e83da4e72738da2",
+      "titulo": "Processo seletivo de Curitiba PR: edital abre 208 vagas para agente administrativo - JC Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzAwTDRYVVpZdjJhWGh4MmVoUk1QZ3FobUx0X1RfakZtX2p4WXM2bVBWVno4UFk1YzdBbkhCOXhoZVhKUjFNR0VSeDczY3J4d3RFZFpwU2dReUNScXFsVndnNXREX1k1SXZiTy0xVkdDUmJ3c0N2TFpGampZbzFGTUR1bzZLejJpaFZCUFhNQ1p5N3p0dWZDZ1AxcUtwaUNmY3gzMS14NXVheFhmNUhDcGR4RkN4a2hDYmFnZWpTNGxlZzRSaG5meHhIc3lxZ9IB0wFBVV95cUxORnNYRDVKczh4ZzJqbUZab1h5Qi05VUVFNFRtZGlKb1l5eTYtVW1aMUhITzlDd1dXWDYyLTQ2WUtSeHI5ekFBUUxBaTI1WXI1aVl0VGdoanFIOW9vdWpyMXp1dzZjWVNpWWVUaWQ4aFZfbXNmNFp6em1FeWdpYTQ4bFJfSll5dGd0YktEcl8xVEZQNUdxUXR3bThZRmYya0ZiWF81VkVKc3pHWEpEc0dWMFJ4Y28zMlZFUDBCLUE2VzYybE0xSjlJNzBJRlcxU0FyV1Bn?oc=5",
+      "publicado_em": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"engenheiro civil\" \"Paraná\" OR \"Mato Grosso do Sul\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona edital (não verificado)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
       "id": "f219465879538e00",
       "titulo": "CGU abre concurso público com vagas para auditores federais de finanças e controle - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1g0ZjZEQnRfZFp1bkhNYzh5ZF96aEg1cU5BX3Uwb0lyaXhHZy1UM2lKS05YZ1NrVFZBUENJbXpzLW1HRzdtTDlCNWQtMTlQQkF1YUlDVTAtR3VGOWtvR1B4U3pEcVBpb3gwaWhadHNUNWdfdnVrTVExalNPZV9lV3ptXzFJckhaQktZYXNwb0doV204UVFHOW82dlRNVmtER19MNEU5b01SSlJmRlY0YjVZNXZDTmZ2X1NMTHJQckY?oc=5",
@@ -1018,32 +1031,6 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "b0810e8c7c0b0bcd",
-      "titulo": "COPIRN abre seleção para Contador e Assistente Administrativo - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHoyd2podHhma3pOQ2VEenBReGdoN2w4SzZUMUV1ZUhMOGRTYkgtZTMzTnBEMW9INV9pTzNQYXFqQWZQM01wMUNfaElER0VuRWFfa216SzRYMnRVUmN1T3VHcUpuRmVSbm1pT3BhVDdxTE9nZDVBSjEzb1V1ZWlOR0FSX1VqWEc1UnpDNzhISHFpZWtlcEZfMXZCb0lSTmJGZTI0TQ?oc=5",
-      "publicado_em": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "a2e11852feeacdf1",
-      "titulo": "Consórcio do RN (COPIRN) abre vagas para Contador e Assistente via seletivo - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdWpPM3ZjNTFSay02TllvVUI4M2p0ejM4bEgwY0NIV3NQd1pxRjgyRkxPZEFlLTBkVFlvTXgwTEI1Uzc3cGd6WTlyVTFlbC0tZ1VMNElYbXRMTFhJeFBhY3pBTG5neVBVMUR0WS1EV0NVdm84bS1wdXhBN2t6blE4NVgtQXFBYjFSMnFDODZ5SU1JVkM0M1hZX3FNZ2lLXzUwWVJ5SjdnU1EzaEpKZlQxeEh6Tkw2TlpQUjUyS2o4czFORUtBX2Z2R0FUNjIwT2ItcC1UZG9PY1ZXdw?oc=5",
-      "publicado_em": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
       "novo_na_coleta": false
     },
     {
@@ -1294,19 +1281,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "2956522891a543fb",
-      "titulo": "UNESP abre concurso para professor substituto no campus de São José do Rio Preto - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHJIR3FCRVVGc2VhS3BBUm9sWnVsUTRiMEVqQVB0bGR2OXpPbFBjLTh3dURSM3VUaUhxel9NWkl1NzFxdE5ZX3NkalJUME5WbHo4YXpUWEFFRVlXLXpoQUx3RzB0X2JNcEtoank0RkdnWDBWeG91aE5JeV9VYlhWQ1VadFVNU09xOXBLcmtwOHozNjAxM3FORHUxN2wyWmpwWmg5T29IdlBpWmRZUFhWZE0wd3VyT2g5VzN3eDh3?oc=5",
-      "publicado_em": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "pontuacao_preliminar": 30,
-      "prioridade_sugerida": "P4",
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
       "id": "9a1c54e0b5e8a40f",
       "titulo": "Concurso SEFAZ SC: convocação para provas é divulgada; veja! - Magistrar",
       "url_noticia": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsTF95YjFudlVtSUx5WmFFOEZRdTNmdF9iVGNua0dWRXR6WWhXV1loSG52Ulg5Y3RVQ3NXT3BxeTdGYUVSRUgyTUtqRUhkNjFSREs2ZVpPUXRHYlY5VGNaY1JRak4?oc=5",
@@ -1447,19 +1421,6 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 20,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "8701e4ccda8111b0",
-      "titulo": "Concurso Sefaz BA 2026: Cesgranrio é a banca! Edital iminente - Blog Gran Cursos Online",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iVVg3QmhNWUNHa0NMRWZLdHJ3RlRjMW4tMGpJQmlfb0FqNEFSVFN5d3A0bWNIWjBUMWVoVnJpanNMdjJVNU51amZ5M2xtQ0NpNVdJZlh3c1lNY3VPYlJQX0RFcHF3UQ?oc=5",
-      "publicado_em": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"SEFAZ\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
       "novo_na_coleta": false
     },
     {
@@ -2501,37 +2462,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "200a577993d8950b",
-      "titulo": "Concurso Curitiba 2026: Veja os editais, vagas e salários - Focus Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFFJc080MU1SQmIxcGxkOERHWjNrUVk5QlJMMU02dE81dHQ0aDVEYmVKOXo3UGx4bFZUdk9QV0ZoTWJDMjd2ZU5OUXY3NDRxX3VqOWxoRUcxNmFDVzJrdm1YWC1QSnY1a3RNRnJfVFpTcjAxdHdCT0M3dFhNZ25WU1VFblJzS2ZNc2JvaG9QTlRleHpxVlhCcDZGM2wxYy1uLXdZZFVleUtJYjdFYVhPS1dac1hicWM5?oc=5",
-      "publicado_em": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "593ba6e5fa5c2196",
-      "titulo": "Consórcio Público Intermunicipal do Rio Grande do Norte abre concurso com 2 vagas - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUE3VWczZm5wczNaYmJHa1ZjSlVXakgxRHVEVTRMcTlwZ1VQOVlnTUFDN2k1YWVxNHg5bmh0ZEg2UDNsTlhJa29tSUVPSzNFdnpUYzRLekZhc2dCQlM0czE5UFI1NXpmX0xzQzN4QkVwUlNHaDZ0VG56QmFPVTVXSkxUSndFZGxaSUtCaHltWDZPckNiZXpJVkw2anNoN0FnYmFPVFg3ZUppdlJrY3p1cXh3?oc=5",
-      "publicado_em": "Wed, 23 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [
-    "\"concurso público\" \"gestor público\" edital: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
-  "novas_noticias": 0,
-  "fontes_com_falha": 1
+  "falhas": [],
+  "novas_noticias": 1,
+  "fontes_com_falha": 0
 }

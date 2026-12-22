@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-21T11:41:18+00:00",
-  "total": 21,
+  "atualizado_em": "2026-12-22T17:52:41+00:00",
+  "total": 18,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -22,25 +22,6 @@
       "publicado_em": "2026-11-19T17:02:23+00:00"
     },
     {
-      "id": "189a709fcadd7ab06f",
-      "titulo": "Senior Operations Manager",
-      "empresa": "Veta Virtual",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "gestao",
-      "regiao": "remoto",
-      "compatibilidade": 77,
-      "prioridade_pontos": 56,
-      "grau_importancia": "Média",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Launch Your Next Successful Chapter with Veta Virtual ! 🚀 🌍 Remote | ⏰ Full-Time | 🧩 Operations | 🤖 AI-Native Team Veta Virtual is hiring a Senior Operations Manager for one of our high-growth clients, an AI-native digital agency. This role makes the business run smoothly. You will work across three business units: People and Finance, Sal",
-      "url": "https://himalayas.app/companies/veta-virtual/jobs/senior-operations-manager?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-09T03:39:29+00:00"
-    },
-    {
       "id": "6b370f999c62d4f9e0",
       "titulo": "Administrativo de Obras | São José do Rio Preto",
       "empresa": "BRN Construtora",
@@ -58,25 +39,6 @@
       "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTI5Nzk2NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "fonte": "Gupy",
       "publicado_em": "2026-12-03T13:12:28.040Z"
-    },
-    {
-      "id": "e234c224d4871cebd3",
-      "titulo": "Assistente administrativo de obras | São José do Rio Preto",
-      "empresa": "BRN Construtora",
-      "localidade": "São José do Rio Preto, SP",
-      "remoto": false,
-      "area": "engenharia",
-      "regiao": "regional",
-      "compatibilidade": 73,
-      "prioridade_pontos": 54,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": "Sao Jose Do Rio Preto",
-      "proximidade_ordem": 12,
-      "salario_mensal_brl": null,
-      "resumo": "A BRN Construtora é a empresa que mais cresce no setor da construção civil no Brasil. Com sede em Araras (SP) e atuação em mais de 47 cidades do interior paulista, temos mais de 15 anos de trajetória, mais de 8 mil lares entregues e um propósito claro: construir sonhos e transformar vidas.Somos certificados como um Great Place to Work (GP",
-      "url": "https://brnpar.gupy.io/job/eyJqb2JJZCI6MTI5Nzk4MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicado_em": "2026-12-03T13:26:56.648Z"
     },
     {
       "id": "b1afe2a72e96b8dbef",
@@ -134,25 +96,6 @@
       "url": "https://himalayas.app/companies/latino-legends/jobs/administrative-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:51:16+00:00"
-    },
-    {
-      "id": "cf36806445049e0d18",
-      "titulo": "Accounting Project Manager",
-      "empresa": "Ryz Labs",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 68,
-      "prioridade_pontos": 51,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "This is a full-time, remote position from LatAm only. About the role Our client's Large Loss Division is seeking a highly organized and detail-oriented National Large Loss Project Accountant to support financial administration, project documentation, billing coordination, and partner franchise management for large commercial restoration p",
-      "url": "https://himalayas.app/companies/ryz-labs/jobs/accounting-project-manager?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-09T16:54:12+00:00"
     },
     {
       "id": "9fb5143b071444044c",
@@ -345,6 +288,25 @@
       "publicado_em": "2026-12-15T07:28:57+00:00"
     },
     {
+      "id": "0ffcdf70675bb5f979",
+      "titulo": "02_Dedicated Senior Controller (AI-Enabled)",
+      "empresa": "Cobalto Talent",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 56,
+      "prioridade_pontos": 44,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
+      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_dedicated-senior-controller-ai-enabled?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-11-19T17:00:39+00:00"
+    },
+    {
       "id": "713c88d855aa175f7a",
       "titulo": "Senior Construction Trades Foreman and Estimator",
       "empresa": "micro1",
@@ -381,25 +343,6 @@
       "url": "https://himalayas.app/companies/inv/jobs/road-inspector-civil-engineer-freelance-ai-trainer-project?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-18T21:18:22+00:00"
-    },
-    {
-      "id": "466b9b49ef2389fccf",
-      "titulo": "Project Finance Controller",
-      "empresa": "GE Vernova",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 50,
-      "prioridade_pontos": 40,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Job Description Summary Manage the financial performance of Hydro projects across North and Latin America, ensuring accurate financial reporting, project profitability, risk management, and compliance with accounting and control standards; Job Description Essential Responsibilities: As a Project Finance Manager, you will drive financial m",
-      "url": "https://himalayas.app/companies/ge-vernova/jobs/project-finance-controller-603790244?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-19T16:46:07+00:00"
     }
   ],
   "aviso": "Vagas públicas não verificadas individualmente. Localidade e elegibilidade devem ser confirmadas no anúncio. Pontuação apenas heurística. Aprovar não envia candidatura.",
