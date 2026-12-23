@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T17:52:27+00:00",
+  "atualizado_em": "2026-12-23T17:46:38+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -135,6 +135,19 @@
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 45,
       "novo_na_coleta": false
+    },
+    {
+      "id": "1a0f8c72d53ba324",
+      "titulo": "Câmara de Alumínio-SP abre concurso para Contador; veja edital - Ache Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUEFZOEVIZG1WejdKZzZIaUVEaWdFcUQtbHhyRFY2QU5TT0dWdy1pUm5hN0gyUFlqVmJ6djdFQjdTWmlWeUVSR1NUOHBad3NhVFMxWVdkT1E3N05hRjQ3MC1XTHd4MmFzOVpmVzkxRE1OY09rZE1oNUhiM2JhU1lQYlZiYVBNXzZsRHlkVlZxV0NEQUNYVFRHNEF1RVppcUVtRDZiUHF3?oc=5",
+      "publicado_em": "Tue, 22 Dec 2026 15:53:39 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona edital (não verificado)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "6c62f29b03905774",
@@ -784,7 +797,7 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "f219465879538e00",
@@ -811,6 +824,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "37c00cbe981f6c70",
+      "titulo": "Conselho Regional de Educação Física da 25ª Região abre concurso com 2 vagas para advogado e contador em Macapá AP - Qconcursos Folha Dirigida",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWGxOeEwtamtTWjZyUHRuX0VCY0c5M2dtY1JNaDh0dkdlZE1ja0VxbEhFWjBXcmxVb293cTQ2MXFkaW51VU41Zzd5ZUlMODVnVFN0RWhFbWlKYlNfcWxfQjBZWFpEQnpiRFNhYVVOdXlmU0YzZlo0YXVNdXRrX1Z4c0FSNl83cnlKXzJObFRCYzRUVUp0bzY0T1YtcHRPbGQyWmpmbFdvcS1wUGNXeFhzT1NvYlpCdG1QS0VPcTZBU2xjZ3F0UDBmdW10MWR1bmxrNTllQi15ME1ZRzJV?oc=5",
+      "publicado_em": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "12a38d02ae5f354f",
@@ -1071,6 +1097,32 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 35,
       "novo_na_coleta": false
+    },
+    {
+      "id": "30bcf084f68ad20a",
+      "titulo": "Nova Andradina está com edital aberto para agentes de educação, merenda e limpeza; são 291 vagas! - Enfoque MS",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMDNJZGJfLU9qTUdzLVd4LWw3cW5uTldxQlF3U3N3ejJVSDlWQkRzdzBHbTNibXR2N3pRNnFyQWVDQ1ZOVlpMYzZGZ0FMUUktTXJ2c1A0UUxKSVdyRHdTc2RxTzhnTzdpRTNkNEE3ODJOZnFFSjZLa2ZtZWg3eGRNRURndTYyRUVkS1JLQjRqeEJSbERVM0I1aHdyLXBXeXZGSUZ3SUFPMHRQWk9xTGpCQXd2TzlldEhWVVpXTk9JZm5QUQ?oc=5",
+      "publicado_em": "Wed, 23 Dec 2026 14:23:37 GMT",
+      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona edital (não verificado)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 30,
+      "novo_na_coleta": true
+    },
+    {
+      "id": "4fe887185a618766",
+      "titulo": "Secretaria Municipal de Educação de Nova Andradina - MS abre 291 vagas de níveis fundamental e médio - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbFozYUJFSFhWa3l2cEZWZFZySDlfSkk0RGxQZklQM0M4VjdiUEo1MlIzeW4wRmcxd0dSR0ZMYXpHZ3l5S19MVDZobGtkSTQ1aWJ4R1lCMXNVQklxOXJaaVZnMmJQeExHUGFoQ241VzhpOWhiMlJmMG50ZXdGTUVaMzZlTzJ6cTJmVVJHZXQ3U3JDaC1EVmwtb0xXampNb2loSXFMMGJrNm5XNFR1bUhXTXVoaTJ0MDlmR0hfZG1XUG5lVGNrSHVZOV9Db3FVQkk3dGJMMHVR?oc=5",
+      "publicado_em": "Tue, 22 Dec 2026 23:36:30 GMT",
+      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 30,
+      "novo_na_coleta": true
     },
     {
       "id": "af740cefdb805491",
@@ -2449,22 +2501,11 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "faa78086c148d09b",
-      "titulo": "Câmara Municipal de Descanso SC abre concurso com 3 vagas para diferentes níveis de escolaridade - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlJ6NUwxMXJKVTBNeVg2dTB3TUo3aVliZzBPSTUwMGNJQnNtcTZEdHFUdFZfOXVWaUgydnNDVlRMUG8wdFlXaWNfaHg4czVUeTRDNDE3YzE2R0ROMTl0dlQ5RFBBcjRLNDJ3b093RkdKUmt2NFFxaERaVFhiNk05Z1Z4TVVnS2cxOXRrUGZ3bU9BS0g4YzRHQ3FmcndKLVl0Uml1TmlSRHhVVW9BVmFVUEFpY2UxT3k2ekdMS3JLUUlSSjQzQnc?oc=5",
-      "publicado_em": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"controlador interno\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [],
-  "novas_noticias": 1,
-  "fontes_com_falha": 0
+  "falhas": [
+    "\"concurso público\" \"engenheiro civil\" \"Paraná\" OR \"Mato Grosso do Sul\": HTTPError: HTTP Error 429: Too Many Requests"
+  ],
+  "novas_noticias": 4,
+  "fontes_com_falha": 1
 }

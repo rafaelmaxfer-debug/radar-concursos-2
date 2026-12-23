@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-22T17:52:41+00:00",
-  "total": 18,
+  "atualizado_em": "2026-12-23T17:46:48+00:00",
+  "total": 17,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -248,25 +248,6 @@
       "url": "https://himalayas.app/companies/mercor/jobs/civil-engineer-fully-remote-upto-110-hr?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-02T16:52:21+00:00"
-    },
-    {
-      "id": "0e177348a55460c8ca",
-      "titulo": "Civil Engineer Estimator",
-      "empresa": "HireBoost",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "engenharia",
-      "regiao": "remoto",
-      "compatibilidade": 58,
-      "prioridade_pontos": 45,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "This is a remote position. About the Company The client is an established, growth-oriented construction contractor specializing in earthwork, site infrastructure, and underground utility systems. The company serves a diverse client base across residential, commercial, and heavy civil construction projects. As the company continues to scal",
-      "url": "https://himalayas.app/companies/hireboost/jobs/civil-engineer-estimator?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T16:52:52+00:00"
     },
     {
       "id": "3f9389766895aff6ba",
