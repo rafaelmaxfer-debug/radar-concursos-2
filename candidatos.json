@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T17:46:38+00:00",
+  "atualizado_em": "2026-12-24T17:35:30+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -147,7 +147,7 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "6c62f29b03905774",
@@ -213,6 +213,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "ae82bc32b2cad90d",
+      "titulo": "Concurso TJ PR Contador: veja classificados para a discursiva! - Magistrar",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GSTU4MHRhNC1kVFVKck1FdnFENVFuMlBmc0lWb1ZSbENmb2dMckFZbFFnbkZHWEhSZV9jWm1sZHVGT3lXQkJ1TUhPZ0tOQl9QcTF6ZXBwU0szaWZzbXNxVQ?oc=5",
+      "publicado_em": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "902ebb4351928be7",
@@ -836,7 +849,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "12a38d02ae5f354f",
@@ -1021,45 +1034,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "b337c6ef400fbb55",
-      "titulo": "Câmara Municipal de Cerro Corá RN abre concurso com 1 vaga para controlador interno - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHhEOWVPV3k4emV6MS1rMlZFekNhM3hQTmVKV2pNQzRGdmRnOE1UNjNFSEtCT0E5MXdiTTN2Qm5Lbk0wV29IVjBqLUhJZkFHenoxQVRXOThfekVyUHRoMXRFUV9vNHYzS3Z0SWdqU1dQYlFTcFZPSldQNkpBRFh5NWRMZmx6N2tvY3dMZnlkdHl2SEtoY1p1Z214N1NvaUZ2TlVxZmZOS3cxWmhhb3ZBa19uNXM?oc=5",
-      "publicado_em": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"controlador interno\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "4671b8bec407a802",
-      "titulo": "Câmara de Clementina - SP abre concurso para o cargo de Controlador Interno - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeU5FbG9qdXF4aGE4dTc1a21UcVZKbnAtM0l2b29IMVhIbnU4cUgxcFduN2t1RlV1b1JZNkNZazJHb0JkVTBUZlZlT2VLdnJLVWVZWG1hd0hlUlFDV1FzWDNucEdnaThoV0plb3FqQk1ZNUxFbGxwRWlhMi1vRUF0Rm1lNnNvbE9yNWk2Mk8zeExuQ3JGWXU2TFF6bkpJNjlnS20yNnVCb0hIWXVGc2l4UVYxNUE?oc=5",
-      "publicado_em": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"controlador interno\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "b9c7909d651509c1",
-      "titulo": "Câmara Municipal de Clementina SP abre concurso para controlador interno com 1 vaga - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHNudnU5SHMyNUdCSWxSejZwYnhobEpNUWp6a3J4UUdxVnRDUldIcnBUc1FLN3h1eTJpSG5mSHJaeFBwMzJwem15QVZpLUlJNVJ4dHNqRkZ1c0toQmJkZkRvQWU1WFNJQ2poTHR0blpJX09jOHBLZmhpWmRLY0gwNjNYSHZFRXowdEVDa2piX0VHYTVmaHdETG1RYllxTDJYQkFBMy1YdTAzWjJSRXVEVFF6OE0?oc=5",
-      "publicado_em": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"controlador interno\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
       "id": "c47fb7dc75382157",
       "titulo": "CORECA abre inscrições para Concurso Público com vagas na Casa Abrigo de Jales - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTdUek9LSmpKd1g2VG8zbEdwUF9JSnllakd2cW16VzZzSGR1UG5SUkdrd2RzWnNUUWtrZXU0bVB6UUFXRUFYQThwZE12aFZGbjkxMXhHRE5CeEU4UWxDRm85SldzV2pJM1lidVl3bEp5QTJCS2czSk00WUFWZ0tvSHE0dHd3eFBTZVBCZXNSQWo0NC1jUjdfLXpFczFpSkVnb21LN1Zn?oc=5",
@@ -1109,7 +1083,7 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "4fe887185a618766",
@@ -1122,7 +1096,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "af740cefdb805491",
@@ -2503,9 +2477,7 @@
       "novo_na_coleta": false
     }
   ],
-  "falhas": [
-    "\"concurso público\" \"engenheiro civil\" \"Paraná\" OR \"Mato Grosso do Sul\": HTTPError: HTTP Error 429: Too Many Requests"
-  ],
-  "novas_noticias": 4,
-  "fontes_com_falha": 1
+  "falhas": [],
+  "novas_noticias": 1,
+  "fontes_com_falha": 0
 }

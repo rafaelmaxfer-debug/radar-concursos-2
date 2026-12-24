@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-23T17:46:45+00:00",
-  "total": 192,
+  "atualizado_em": "2026-12-24T17:35:37+00:00",
+  "total": 190,
   "fila": [
     {
       "id": "046fd306f3871012",
@@ -293,6 +293,16 @@
       "edital_verificado": false
     },
     {
+      "id": "ae82bc32b2cad90d",
+      "titulo": "Concurso TJ PR Contador: veja classificados para a discursiva! - Magistrar",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GSTU4MHRhNC1kVFVKck1FdnFENVFuMlBmc0lWb1ZSbENmb2dMckFZbFFnbkZHWEhSZV9jWm1sZHVGT3lXQkJ1TUhPZ0tOQl9QcTF6ZXBwU0szaWZzbXNxVQ?oc=5",
+      "publicado_em": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
       "id": "851e8914aa62c176",
       "titulo": "Concurso TJ PR Engenheiro segue com banca em definição; veja! - Blog Gran Cursos Online",
       "url_noticia": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DcmFHZElJLXhaRlRIRkQ2Q3NMQ094WEhqZVdQSDl1OXJWWHBPcUF3WTFncXlPY1REOXFGa2ZBYzhaRVFzUWZFMi1sMFUtYW1qYmk0bktaSWVvMVpOVk5VZUhR?oc=5",
@@ -347,26 +357,6 @@
       "titulo": "Câmara Municipal abre concurso público para Controlador Interno em Natividade da Serra - AgoraVale",
       "url_noticia": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaHpGNFlJR3dVQzJIaEExT0YwamVIMExvV01nUm5RYS1tcThWRHhFc1QtNDZTT2N3VjJ2MkxJeVVncFJaZEE2dTdWSVFFbElFZHJqQXp3TGFCOGtNYTZQMjhaNnIxbE9TMXVtV3h0d0FEbDRSUDV5enVlZUZEUHd6Yk9UTVFLWEJXRHhuamRGMWxsUEpnYzFGRi1Yd2pGMGZiTUtEa3NzMVlPN19tdDFFNTFLS3BnNjR1VTk5Zk9IRERSeFlONHZQTW5HRUQ4LXY2M3RoUg?oc=5",
       "publicado_em": "Wed, 16 Dec 2026 13:28:53 GMT",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "b337c6ef400fbb55",
-      "titulo": "Câmara Municipal de Cerro Corá RN abre concurso com 1 vaga para controlador interno - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHhEOWVPV3k4emV6MS1rMlZFekNhM3hQTmVKV2pNQzRGdmRnOE1UNjNFSEtCT0E5MXdiTTN2Qm5Lbk0wV29IVjBqLUhJZkFHenoxQVRXOThfekVyUHRoMXRFUV9vNHYzS3Z0SWdqU1dQYlFTcFZPSldQNkpBRFh5NWRMZmx6N2tvY3dMZnlkdHl2SEtoY1p1Z214N1NvaUZ2TlVxZmZOS3cxWmhhb3ZBa19uNXM?oc=5",
-      "publicado_em": "Fri, 25 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "b9c7909d651509c1",
-      "titulo": "Câmara Municipal de Clementina SP abre concurso para controlador interno com 1 vaga - Qconcursos Folha Dirigida",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHNudnU5SHMyNUdCSWxSejZwYnhobEpNUWp6a3J4UUdxVnRDUldIcnBUc1FLN3h1eTJpSG5mSHJaeFBwMzJwem15QVZpLUlJNVJ4dHNqRkZ1c0toQmJkZkRvQWU1WFNJQ2poTHR0blpJX09jOHBLZmhpWmRLY0gwNjNYSHZFRXowdEVDa2piX0VHYTVmaHdETG1RYllxTDJYQkFBMy1YdTAzWjJSRXVEVFF6OE0?oc=5",
-      "publicado_em": "Fri, 25 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -507,16 +497,6 @@
       "titulo": "Câmara de Cerro Corá-RN abre concurso para Controlador Interno - Ache Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2Z4WUg1QVVUREI4b1g5Sm1vV3FuSmk4ekd3WnplakV4Sk9WbWIybU13Y09ieWNZOUczOENxdVdWRFhRSnpTdlNRU2tEcEpZV0tRSEd2QXluSE8zWFNjZERyQTRaWks1Ykk3M1B2VHFyRWNwNUlBa282b040emxONDFvTnZXYVZuQzRKd2NHSEhySnBkbHpXMmExdU94TzhJbTdOSWQtQmpSdjZLdmNPcTZGTjBfY1poQ3lfRXdCQ3BDNlBkYkZZZHNsQQ?oc=5",
       "publicado_em": "Sat, 26 Sep 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "4671b8bec407a802",
-      "titulo": "Câmara de Clementina - SP abre concurso para o cargo de Controlador Interno - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeU5FbG9qdXF4aGE4dTc1a21UcVZKbnAtM0l2b29IMVhIbnU4cUgxcFduN2t1RlV1b1JZNkNZazJHb0JkVTBUZlZlT2VLdnJLVWVZWG1hd0hlUlFDV1FzWDNucEdnaThoV0plb3FqQk1ZNUxFbGxwRWlhMi1vRUF0Rm1lNnNvbE9yNWk2Mk8zeExuQ3JGWXU2TFF6bkpJNjlnS20yNnVCb0hIWXVGc2l4UVYxNUE?oc=5",
-      "publicado_em": "Fri, 25 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",
