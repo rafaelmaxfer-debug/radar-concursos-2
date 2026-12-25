@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-24T17:35:42+00:00",
-  "total": 15,
+  "atualizado_em": "2026-12-25T17:31:20+00:00",
+  "total": 17,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -20,6 +20,44 @@
       "url": "https://himalayas.app/companies/hyre/jobs/project-manager-construction?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T17:02:23+00:00"
+    },
+    {
+      "id": "87db3716708fe0294f",
+      "titulo": "Engenheiro Civil - Recursos Hídricos",
+      "empresa": "Head5 Engenharia Ltda",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "engenharia",
+      "regiao": "remoto",
+      "compatibilidade": 76,
+      "prioridade_pontos": 56,
+      "grau_importancia": "Média",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "ATRIBUIÇÕES: Atuação no setor de geração de energia e infraestrutura, com participação ativa nos estudos hidrológicos e hidráulicos necessários ao desenvolvimento de projetos de usinas hidrelétricas, empreendimentos solares fotovoltaicos, parques eólicos, entre outros; Executar as etapas de desenvolvimento dos projetos relacionados aos re",
+      "url": "https://himalayas.app/companies/head5-engenharia-ltda/jobs/engenheiro-civil-recursos-hidricos?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-25T00:43:58+00:00"
+    },
+    {
+      "id": "1a1399db626948c660",
+      "titulo": "1226 - 251MUL - Claims Operations Manager",
+      "empresa": "TalentCross",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "gestao",
+      "regiao": "remoto",
+      "compatibilidade": 74,
+      "prioridade_pontos": 54,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Claims Operations Manager Salary: $2,700 to $3,200 USD/month Location: 100% Remote | LATAM-based candidates only Job Type: Full-Time Experience Level: Senior | 5+ Years of Experience Schedule: Monday to Friday, 9 AM to 6 PM ET About TalentCross TalentCross connects talented professionals across Latin America with remote career opportuniti",
+      "url": "https://himalayas.app/companies/talentcross/jobs/1226-251mul-claims-operations-manager?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-25T00:12:35+00:00"
     },
     {
       "id": "6b370f999c62d4f9e0",
@@ -155,25 +193,6 @@
       "publicado_em": "2026-11-19T18:11:10+00:00"
     },
     {
-      "id": "374a17e0f0ef7a61da",
-      "titulo": "Technical Specialist Construction",
-      "empresa": "Autodesk",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "engenharia",
-      "regiao": "remoto",
-      "compatibilidade": 61,
-      "prioridade_pontos": 47,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Job Requisition ID # 26WD100783 Position Overview As a Territory Technical Specialist (TS), you play a critical role in driving revenue growth and technical sales success within Autodesk Construction. You will partner closely with LATAM Sales Executives to influence deal strategy, drive technical closure, and demonstrate how Autodesk solu",
-      "url": "https://himalayas.app/companies/autodesk/jobs/technical-specialist-construction?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:03:04+00:00"
-    },
-    {
       "id": "cc533c8268516ba954",
       "titulo": "Civil Engineer",
       "empresa": "SME Careers",
@@ -267,6 +286,25 @@
       "url": "https://himalayas.app/companies/micro1/jobs/senior-construction-trades-foreman-and-estimator?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-02T12:37:33+00:00"
+    },
+    {
+      "id": "df0147b6820df04fdf",
+      "titulo": "Financial Business Partner",
+      "empresa": "SEARADAR",
+      "localidade": "Worldwide",
+      "remoto": true,
+      "area": "financas",
+      "regiao": "remoto",
+      "compatibilidade": 59,
+      "prioridade_pontos": 42,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "SEARADAR is a concierge service for skippers and captains. For six years, we have been coming up with new, out-of-the-box solutions on the market to give our customers the best service. We have ambitious plans and cosmic speeds, and achieving them is impossible without this position. That's why we're opening a position as a Financial Busi",
+      "url": "https://himalayas.app/companies/searadar/jobs/financial-business-partner?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-25T11:49:47+00:00"
     },
     {
       "id": "3a0e2315dd95743886",
