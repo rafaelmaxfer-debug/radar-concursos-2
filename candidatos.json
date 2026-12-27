@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T17:31:07+00:00",
+  "atualizado_em": "2026-12-27T17:17:52+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -238,7 +238,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "902ebb4351928be7",
@@ -1000,19 +1000,6 @@
       "url_noticia": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tRGQzR01DdmQ2MjVHQklIWVBhdGJYckI3b0pmN3RBMDBLX09sWHFhR2szUlBtLUZMYkdBVi1zei03OVlnZXVLX3VsUmNqZEwyV2c?oc=5",
       "publicado_em": "Wed, 30 Sep 2026 07:00:00 GMT",
       "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "95e3342488bb6385",
-      "titulo": "Câmara de Acari - RN abre concurso público para Assessor Jurídico e Auditor de Controle Interno - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSHVtT24zMkk5RlROem1Da1JfUTlCV1k1OTFvWld5cE5NOXN1TEUtcUFTTktDNVJoVnJVOGdUM2p1c1J6ZjBDeS02MXBRX0RLdDg1R2ZFNWJNekhpZF9ZMTNMWW5GMVJ1MmxXa0NlTU56b3lVZXBTQm5fc1FIc3lWOVMtM1JPb1Zoa2Z2MVJMQWJYWllKVFFpVmVOWlQ0OXU5WUpCeHBOcUJkVVhxalFqOGtBaTFleWtReUx5N3RPVTVmUnNnZGtpcDU0eEFPQmc?oc=5",
-      "publicado_em": "Mon, 28 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
       "situacao": "Aguardando conferência do edital oficial",
       "verificado": false,
       "tipo_indicio": "Notícia em análise",
@@ -2436,30 +2423,9 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "novo_na_coleta": false
-    },
-    {
-      "id": "6edf97828ea903b1",
-      "titulo": "Saiba mais detalhes do concurso público unificado da Prefeitura de Curitiba - Prefeitura de Curitiba",
-      "url_noticia": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSXQ2a093bzh1bmNXQ1lheXc5V3djcmp4Tmd5UjhRRU5rQWpfbGRoQlpsN3Q4TWMzVnFINGVlelFPVGpFeTZXdl9OZXFyUEc5bFNNdUVpUVdlN29yMDVTUFdqTFdWLUZTaXJIUHNsOGVjVGdlNm5HbEt6WDBuQjV3eFZaSHRBWWJRZFpnVzNOMHJyaUxIOGlqWllXMjdESjBVR2xFMU4yWEFneXBoRXVsckdsU0Y1UzdndElqUGNn?oc=5",
-      "publicado_em": "Mon, 28 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [
-    "\"concurso público\" \"engenheiro civil\" edital: HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"engenheiro civil\" \"Votuporanga\": HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"gestor público\" edital: HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"controlador interno\" edital: HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"engenharia civil\" \"prefeitura\" edital: HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"Fernandópolis\" OR \"Jales\" OR \"Votuporanga\": HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"engenharia\" \"Sul\" OR \"Sudeste\": HTTPError: HTTP Error 429: Too Many Requests"
-  ],
-  "novas_noticias": 1,
-  "fontes_com_falha": 7
+  "falhas": [],
+  "novas_noticias": 0,
+  "fontes_com_falha": 0
 }

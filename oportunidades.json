@@ -1,13 +1,29 @@
 {
-  "atualizado_em": "2026-12-25T17:31:20+00:00",
-  "total": 29,
+  "atualizado_em": "2026-12-27T17:18:03+00:00",
+  "total": 27,
   "oportunidades": [
+    {
+      "id": "ccbd1896e5197206ce",
+      "titulo": "Governo romeno age tarde: projeto bilionário tenta salvar energia nacional - pravdapt.com",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BWEhWdWRXMWQzRURGOVNxdUlKX2lySWhiVGozQlVid1pZdk1XZWJPcmFFak94VUE2VXhsMmZobUxMQ1JULVlFY0RYY0hOQVZOZDdQYVdoaG84c1RQajFSMDlsY0x4MUk?oc=5",
+      "publicado_em": "2026-12-26T19:43:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
     {
       "id": "124064d8c15d1bd5f8",
       "titulo": "São Bernardo aprova projeto que facilita incorporação de imóveis abandonados - O Tempo",
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObTEzYkZPTVNvbklWdjJmTjhxMFIyTENJeFJrejhMU2JqS0I5NDZCWlNiUHZlMjh3LTdSSUZSNTJtN1FHREtpTjNSdkYtbVZsNzdpSTRMODBCbDZRaEw0ZTBTSUNRUWhSVTNPcm9nV2pHMFRCNnlVZ3FSZXVpWkZpQW1iUTlsYTBia2kxY2trQTBNMHQxV2ppMzdJZ3VlQUk0YkNfYWZQV2hHMlBwWDk5M3JMSENfTWRvMmx5Q3drM2U?oc=5",
       "publicado_em": "2026-12-24T00:58:27+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "1cbba565e3665e4d8a",
+      "titulo": "Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil - Blog Gran Cursos Online",
+      "categoria": "Gestão e controladoria",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42VndsaXFJNks3NlQ1VHd6R2ZYeUREeVgyNHlDcTJMTUhRTlE2RVpiT3hNRlZpT0RpR2owNmQ3U0N3c1RFSDNBeGpQRzRHVGYxU3BkVm9XOFFXdkxSbW1n?oc=5",
+      "publicado_em": "2026-12-23T20:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -40,14 +56,6 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRTFaRDdHX2hUeTNaVlJEUHU1OTRwMDJ2Q3VKS2FLV0lEaGZpY0U5RWFHSGdyd1Zqblotc2xJdElaR1lNYnYtblQtYWNLcHdhdzE5ajQtbUEyWVRMTWo2NVpzd2RNcnM0NGI1TGJvSExkVWdHQzBpYWtUWmFtc1FMZ1c5TU9iOVZFcFRTVm9sbHItNkI3LWRIaGlydWlQSmI1bDl0QkZ1VlpQbmxuVlJfZGJtUFZOX0xDckFieUhoeU1Qcjd2RWFpVG1wenNtZHA1TG1kblo5bEJYMEhzM3lhSXFSc1N1Z1pSMzFDLTN2OVA?oc=5",
       "publicado_em": "2026-12-21T14:41:25+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "1cbba565e3665e4d8a",
-      "titulo": "Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil - Blog Gran Cursos Online",
-      "categoria": "Gestão e controladoria",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42VndsaXFJNks3NlQ1VHd6R2ZYeUREeVgyNHlDcTJMTUhRTlE2RVpiT3hNRlZpT0RpR2owNmQ3U0N3c1RFSDNBeGpQRzRHVGYxU3BkVm9XOFFXdkxSbW1n?oc=5",
-      "publicado_em": "2026-12-18T19:33:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -208,30 +216,6 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFItMVBIUGFzWkhTLTBCRmotTTRJOGs1ZU5MVnpfaW80bmxuUzNFLUM3WDZDYWRCZ19RM0tPYlNuWTJJalFmcXNkUFBYQUk4bVlQT29CZWRMUm1faTNBd3dsNDJXdkxqdkNzTVBvRzlpZGNSb2k2VElybkI3ZEotMzJVRTd4Mlk2TlNub1FyLVRrOElZNGZ2TF9NSThxVi1EOG04c28yMnlQVjZIaTB1cy1fei03XzJYMi1kTERLUGQ1czI2TkE?oc=5",
       "publicado_em": "2026-11-28T09:53:59+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "e3814671e9619c847b",
-      "titulo": "CPTM contrata sondagens para projetos de passarelas ferroviárias nas estações Brás, em São Paulo, e Guapituba, em Mauá, no ABC Paulista - Diário do Transporte",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYndsMlVnTXVhMm00ZEEydU50MU85bWtjUWJIczU3ZXV0Wjl5eXlLMGZMRGZJNm5ad3VjbnVJVjVDR2VzSHVGWDhsMHJHNmVHUjlvR3NMWEVqel9QNG5YOGFFcVFYY0R5WmRlOFFMRzBDQXlxdDFBak4wVExPeWU5RzZXcEdUNmVuQjJyRzgzREZNei1uSkh2ZWZ6RFMtUmV1ZDBsU05VTldxNHhPZVZROUJEYlFTcjU5dkZHYmQ3WS1kdmRBWW5LSHJTZGpWUkhnTFdNaUw2Y05mUkl5V1N5QXlCV0hnS0l3eXRXSlNUWVdZMzBWcGdxSlJ0Sk03WVdVODZ6VWVWc0I5VlZ2SlHSAY4CQVVfeXFMUGJ3bDJVZ011YTJtNGRBMnVOdDFPOW1rY1FiSHM1N2V1dFo5eXl5SzBmTERmSTZuWnd1Y251SVY1Q0dlc0h1Rlg4bDByRzZlR1I5b0dzTFhFanpfUDRuWDhhRXFRWGNEeVpkZThRTEcwQ0F5cXQxQWpOMFRMT3llOUc2V3BHVDZlbkIyckc4M0RGTXotbkpIdmVmekRTLVJldWQwbFNOVU5XcTR4T2VWUTlCRGJRU3I1OXZGR2JkN1ktZHZkQVluS0hyU2RqVlJIZ0xXTWlMNmNOZlJJeVdTeUF5QldIZ0tJd3l0V0pTVFlXWTMwVnBncUpSdEpNN1lXVTg2elVlVnNCOVZWdkpR?oc=5",
-      "publicado_em": "2026-11-26T16:00:27+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "c35e6dcb9bd3748e6d",
-      "titulo": "CPTM contrata sondagens para projetos de passarelas ferroviárias nas estações Brás, em São Paulo, e Guapituba, em Mauá, no ABC Paulista - Diário do Transporte",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPNEdMT1JqbW9xakZQUWlCNE5IVU5ha1EwcDZtUVFrYXhhVUhGQ2s4eUM0ZnVOLUJqUlpBSzFIWXZfTU1pZ09Za28zeC03dDJPRVM3TmZzTDh5VjM5ZEZoVEVIWDFMX3h5UzFfNEsyNENZaDRaRi0ybzZQdDM0UlVNdnNER0FXeTh0dW1MckhVa0VsZ0hsTTNoeHZsX0RjY1VZRXEtRFMtYlRzcEpYM2N3RTNVMkR3dExRZWxnS1NfMmhNdzlEUVd1Z29MREdkMmNQRFlLNFFJV3UtYm9faU85YWhmNWdfOHc1YU53TjhtUVhuaGpON3pLaWJ6WTlocVEtMzVuX09ZclrSAY4CQVVfeXFMUGJ3bDJVZ011YTJtNGRBMnVOdDFPOW1rY1FiSHM1N2V1dFo5eXl5SzBmTERmSTZuWnd1Y251SVY1Q0dlc0h1Rlg4bDByRzZlR1I5b0dzTFhFanpfUDRuWDhhRXFRWGNEeVpkZThRTEcwQ0F5cXQxQWpOMFRMT3llOUc2V3BHVDZlbkIyckc4M0RGTXotbkpIdmVmekRTLVJldWQwbFNOVU5XcTR4T2VWUTlCRGJRU3I1OXZGR2JkN1ktZHZkQVluS0hyU2RqVlJIZ0xXTWlMNmNOZlJJeVdTeUF5QldIZ0tJd3l0V0pTVFlXWTMwVnBncUpSdEpNN1lXVTg2elVlVnNCOVZWdkpR?oc=5",
-      "publicado_em": "2026-11-26T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "9aad5a2fbb1d8cc128",
-      "titulo": "SEEC abre seleção de professores temporários com salário de R$ 5,3 mil e oportunidades em todo o RN - Portal N10",
-      "categoria": "Gestão e controladoria",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOXdsVlEwWXBEdnEtcjlDcDlBMUZmRmhHZ0k1eGIwM2ZoTGprdmJYLW12WU9FX3VsZ1pkY01EYkdwRG9oQ09wbmVmSl9BclpWakFadUlhSFltR3FFMVR1MGt4b0dYZGVPYmFqaDVZVExxMU82d3J3NFN4aEFhQmtHYXY1LVZqQk81M2lnMlRpUnBwRUlPbUlIVVNmTGtSc1Z3QUxGNHJBZ2lUMFpUN2dYWHlzaDdPeEYwTjkzemdpeTk5eS1HVXJraFRoYS0yeGNHaEktWjVwanhpalM4ZzhWLURpTHoweXF5eE13UUNoUQ?oc=5",
-      "publicado_em": "2026-11-25T21:28:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     }
   ],
