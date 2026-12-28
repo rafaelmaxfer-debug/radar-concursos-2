@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27T17:17:52+00:00",
+  "atualizado_em": "2026-12-28T21:24:18+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -135,6 +135,45 @@
       "prioridade_sugerida": "P3",
       "pontuacao_preliminar": 45,
       "novo_na_coleta": false
+    },
+    {
+      "id": "77bcf5cba5c7db6c",
+      "titulo": "“A importância do planejamento é trazer os profissionais dos quais temos carência”, afirma secretário de Administração de Juazeiro do Norte sobre concurso municipal. - Portal M1",
+      "url_noticia": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xRnpBbkZ6dzEyQXNDa1pHMnhVQTY3Vi1kX2hrLTBPM2R3UTdLbTMwMU5xQ2ZldkJyTmw1WVhYTnlDbkdKampVN1E5YjVtd1Zobm52QnBtbXByY3ZORDhnWlhBaS1uOUg5WXN0TlY5YzlZaXl0bG4wQmFlUmNLZw?oc=5",
+      "publicado_em": "Mon, 28 Dec 2026 20:14:47 GMT",
+      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
+      "id": "b6f388678c06b9fd",
+      "titulo": "Vídeo: Banca Examinadora do concurso de Juazeiro do Norte deve ser contratada até 29 de janeiro de 2027, diz Secretário da Administração - News Cariri",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSHRfV2ljbkFlRlo2a1pfZjM5QVhQa0ZaWmZZeWZ3dVZCZEhBODV4c19wRGNJVWJ2elRMWHhCdzR5dFNZLUZQTWdyTjZYMENqeDZFY0hZYnJMZUhYNnlwWWstbW5fVXV2UVEtamZuSnNYNjhFdGRMRUo1MVl3TWZmQUZpZHZ4MzQ2dDJSV3pqZGp2a003a1RvRGdUNk1HdDNiUjRGWC1kTEJzR014T3JYQk91Qml6OFJiMlJKUGN1bDlweG1Fb3JVZld5TG9ScTVOcHpfNVpvZGRZeTBtSDd2Zy1LUFZONk5LWEtRZG5aUmRmMTNKUWI1U3FoMjhYcktBZ1E?oc=5",
+      "publicado_em": "Mon, 28 Dec 2026 19:54:03 GMT",
+      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
+    },
+    {
+      "id": "af8889f9b017aca4",
+      "titulo": "FURB - SC retifica processo seletivo para o cargo de Contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWF9TcnZuUGo1MGVKXzZBTm12ZE9KeEt6azNhYk5MWU1PNmdWeFRtTnhxY2s0dmFlUnJxLUZ0dVJwS3diZWJzUXNKcFNIOElGTE9nTDdrRGRwSlZvbmNBaXFIWmdIV0FDYmEwTDBjNnJ2R2dZNTRpRVJHMjZkMzdDeGZlTTQxTkFjenp5Q3hzT0wwQmZCa3FXbkEtN2lNemZVeVE?oc=5",
+      "publicado_em": "Sat, 26 Dec 2026 16:32:23 GMT",
+      "consulta": "\"concurso público\" \"contador\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "1a0f8c72d53ba324",
@@ -2410,22 +2449,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "119417d9ba9745aa",
-      "titulo": "Ufba abre concurso com 139 vagas de níveis médio e superior e salários de até R$ 5,2 mil - Jornal Correio",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkl1bUF2OGVhMFlyeUE0Nk4tQVFuTHNYaWpkbTdJbkJ5eVA3eHNBWjBBUUZPQ3JMc2VDUTJWNXJqMHBuN0twS1RpOGc4el9WWENqSXc4T05KbjRNNWZnclpSZ0RPUWtGQkZsLUxNQlIyTHNYNVpucWlTbnZwMllEY2JHaFkwUGszRG5ZcjI5YWI2dHlZWlM5QXRma3o3NHlfcTdad1hySUhHT09aSThfak85Y0NDVGpoVWsxaWVsbno0ZERZcG1zVWxxUDRqeDNHZlA0?oc=5",
-      "publicado_em": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" \"universidade federal\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
     }
   ],
   "falhas": [],
-  "novas_noticias": 0,
+  "novas_noticias": 3,
   "fontes_com_falha": 0
 }

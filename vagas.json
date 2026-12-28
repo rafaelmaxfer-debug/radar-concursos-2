@@ -1,7 +1,26 @@
 {
-  "atualizado_em": "2026-12-27T17:18:03+00:00",
-  "total": 18,
+  "atualizado_em": "2026-12-28T21:24:29+00:00",
+  "total": 17,
   "vagas": [
+    {
+      "id": "0ddc165d12b28b9d84",
+      "titulo": "Project Manager (Construction)",
+      "empresa": "Hyre",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "engenharia",
+      "regiao": "remoto",
+      "compatibilidade": 79,
+      "prioridade_pontos": 57,
+      "grau_importancia": "Média",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Remote Project Coordinator Work Type: Full-time. Schedule: Monday through Friday, US Business Hours (Central Time). Location: 100% Remote. Role Overview We are seeking a highly organized Remote Project Coordinator to support our domestic Project Management team by overseeing the administrative, documentation, and scheduling lifecycle of a",
+      "url": "https://himalayas.app/companies/hyre/jobs/project-manager-construction?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-27T19:31:14+00:00"
+    },
     {
       "id": "87db3716708fe0294f",
       "titulo": "Engenheiro Civil - Recursos Hídricos",
@@ -115,25 +134,6 @@
       "url": "https://himalayas.app/companies/latino-legends/jobs/administrative-manager?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-11-19T16:51:16+00:00"
-    },
-    {
-      "id": "2b231723ba826a596e",
-      "titulo": "Accounting Manager",
-      "empresa": "Customer.io",
-      "localidade": "LATAM, Canada, USA",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 71,
-      "prioridade_pontos": 50,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "About Customer.io Over 9,000 companies — from scrappy startups to global brands — use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using real-time behaviora",
-      "url": "https://jobicy.com/jobs/172106-accounting-manager-3",
-      "fonte": "Jobicy",
-      "publicado_em": "2026-12-27T07:32:02+00:00"
     },
     {
       "id": "9fb5143b071444044c",
@@ -267,25 +267,6 @@
       "url": "https://himalayas.app/companies/aurengrowth/jobs/especialista-em-gestao-financeira-e-controladoria?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-15T07:28:57+00:00"
-    },
-    {
-      "id": "0ffcdf70675bb5f979",
-      "titulo": "02_Dedicated Senior Controller (AI-Enabled)",
-      "empresa": "Cobalto Talent",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 56,
-      "prioridade_pontos": 44,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
-      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_dedicated-senior-controller-ai-enabled?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:00:39+00:00"
     },
     {
       "id": "713c88d855aa175f7a",

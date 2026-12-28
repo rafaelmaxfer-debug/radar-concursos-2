@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-27T17:17:58+00:00",
-  "total": 186,
+  "atualizado_em": "2026-12-28T21:24:25+00:00",
+  "total": 188,
   "fila": [
     {
       "id": "046fd306f3871012",
@@ -623,6 +623,16 @@
       "edital_verificado": false
     },
     {
+      "id": "af8889f9b017aca4",
+      "titulo": "FURB - SC retifica processo seletivo para o cargo de Contador - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWF9TcnZuUGo1MGVKXzZBTm12ZE9KeEt6azNhYk5MWU1PNmdWeFRtTnhxY2s0dmFlUnJxLUZ0dVJwS3diZWJzUXNKcFNIOElGTE9nTDdrRGRwSlZvbmNBaXFIWmdIV0FDYmEwTDBjNnJ2R2dZNTRpRVJHMjZkMzdDeGZlTTQxTkFjenp5Q3hzT0wwQmZCa3FXbkEtN2lNemZVeVE?oc=5",
+      "publicado_em": "Sat, 26 Dec 2026 16:32:23 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
       "id": "3dcd9a613617b986",
       "titulo": "Fundação Catarinense de Cultura - SC abre processo seletivo para Analista Contador - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYnVWekN0VEI3MEVYWVJwOC10WEZMMVVWVUlONHZMTUdMbDhGNTZQdWhzdDRsaWVnTlJPb3NZVlJWRVN2RmpHMHlOYWZPSVFEanJTcWRyVUxGYnllUHdFNXdfX0tNd3FZR2NTRUxILTlBMDAwa3pSSEhSYnQwYS13RWpka2s2UmtlQmRyeDl4dnR0S24wYXpBd01wVWRPdmlTYnB1bG1LcWJNOW14YWRJYzNKZ3dIVlZBTnhCM3Zn?oc=5",
@@ -767,6 +777,26 @@
       "titulo": "USP abre concursos para professores na Faculdade de Economia, Administração e Contabilidade de Ribeirão Preto - SP - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMGlpSkxzT2F1TVNpLW9jcTNTUzFTV1FqdVp1MmdnWmdUSjR2ckI3azVBblRIa0N4SUhYZWttYzR2YlpQR2hZT0VXZV9EVDZxNUJJcVA0LXBfMHlONGZ0UXpTZy1BOF9DQjhPV2xsUENvclRTWkdTTVVqWEI1REtadFYzdTlGRnRxaTMzYWJVQTRKYkdtZGtaRTJ3cU93bTE4a2p0aTVGeWRYZXRrUktvTHpUZlFwM3Qza3dzNEFtYnc2dmdXRXZrSTFvMXpGTUlVa3N6ZFduelBFTUhBeVBPM0NKajFzdGc?oc=5",
       "publicado_em": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "b6f388678c06b9fd",
+      "titulo": "Vídeo: Banca Examinadora do concurso de Juazeiro do Norte deve ser contratada até 29 de janeiro de 2027, diz Secretário da Administração - News Cariri",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSHRfV2ljbkFlRlo2a1pfZjM5QVhQa0ZaWmZZeWZ3dVZCZEhBODV4c19wRGNJVWJ2elRMWHhCdzR5dFNZLUZQTWdyTjZYMENqeDZFY0hZYnJMZUhYNnlwWWstbW5fVXV2UVEtamZuSnNYNjhFdGRMRUo1MVl3TWZmQUZpZHZ4MzQ2dDJSV3pqZGp2a003a1RvRGdUNk1HdDNiUjRGWC1kTEJzR014T3JYQk91Qml6OFJiMlJKUGN1bDlweG1Fb3JVZld5TG9ScTVOcHpfNVpvZGRZeTBtSDd2Zy1LUFZONk5LWEtRZG5aUmRmMTNKUWI1U3FoMjhYcktBZ1E?oc=5",
+      "publicado_em": "Mon, 28 Dec 2026 19:54:03 GMT",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "situacao": "Aguardando conferência de edital em fonte oficial",
+      "edital_verificado": false
+    },
+    {
+      "id": "77bcf5cba5c7db6c",
+      "titulo": "“A importância do planejamento é trazer os profissionais dos quais temos carência”, afirma secretário de Administração de Juazeiro do Norte sobre concurso municipal. - Portal M1",
+      "url_noticia": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xRnpBbkZ6dzEyQXNDa1pHMnhVQTY3Vi1kX2hrLTBPM2R3UTdLbTMwMU5xQ2ZldkJyTmw1WVhYTnlDbkdKampVN1E5YjVtd1Zobm52QnBtbXByY3ZORDhnWlhBaS1uOUg5WXN0TlY5YzlZaXl0bG4wQmFlUmNLZw?oc=5",
+      "publicado_em": "Mon, 28 Dec 2026 20:14:47 GMT",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "situacao": "Aguardando conferência de edital em fonte oficial",
@@ -1827,16 +1857,6 @@
       "titulo": "Provas de concurso público para analista da Fazenda de SP são remarcadas para 20 de dezembro - agenciasp.sp.gov.br",
       "url_noticia": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNmFuYTc0OHU5ZTJGUFJIWHdMZUhieHJnNzhJQjhmMTBDS3JZdU11MXNYdnpFNHR5Q0ZtMWJnejcyZGUxcmN0cENBNjFHdVVuMzAtTDdSblhoazBvU0JicDFfM2VhdDYydnRVSFdnNkk0M0RaeG82bmg0V0dRcWRRODlHLVFCeEg1YlNkYmFKcFhmSlBKNWJxMjN4LVVwRFphMUxNaUV1Z0piOEpjT2lMY1FBdlFRUHFydlJvOXgxX2RCdDJ0NUFOblBuU2FDeTdrUUhVYjdDRnk?oc=5",
       "publicado_em": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "situacao": "Aguardando conferência de edital em fonte oficial",
-      "edital_verificado": false
-    },
-    {
-      "id": "119417d9ba9745aa",
-      "titulo": "Ufba abre concurso com 139 vagas de níveis médio e superior e salários de até R$ 5,2 mil - Jornal Correio",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkl1bUF2OGVhMFlyeUE0Nk4tQVFuTHNYaWpkbTdJbkJ5eVA3eHNBWjBBUUZPQ3JMc2VDUTJWNXJqMHBuN0twS1RpOGc4el9WWENqSXc4T05KbjRNNWZnclpSZ0RPUWtGQkZsLUxNQlIyTHNYNVpucWlTbnZwMllEY2JHaFkwUGszRG5ZcjI5YWI2dHlZWlM5QXRma3o3NHlfcTdad1hySUhHT09aSThfak85Y0NDVGpoVWsxaWVsbno0ZERZcG1zVWxxUDRqeDNHZlA0?oc=5",
-      "publicado_em": "Tue, 29 Sep 2026 07:00:00 GMT",
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "situacao": "Aguardando conferência de edital em fonte oficial",
