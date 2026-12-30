@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T18:38:32+00:00",
+  "atualizado_em": "2026-12-30T23:01:57+00:00",
   "total": 27,
   "oportunidades": [
     {
@@ -220,6 +220,10 @@
     }
   ],
   "aviso": "Notícias e indícios, NÃO vagas nem contratos confirmados. Verifique fonte original, prazo e requisitos. Sem candidatura automática.",
-  "consultas_respondidas": 10,
-  "falhas": []
+  "consultas_respondidas": 7,
+  "falhas": [
+    "Empregos regionais: HTTPError: HTTP Error 429: Too Many Requests",
+    "Gestão e controladoria: HTTPError: HTTP Error 429: Too Many Requests",
+    "VALORE e serviços técnicos: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }

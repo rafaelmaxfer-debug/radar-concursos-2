@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T18:38:20+00:00",
+  "atualizado_em": "2026-12-30T23:01:44+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -85,19 +85,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "d2321886953cfdea",
-      "titulo": "ENTREVISTA: Michael Dowglas de Gois Silva - Aprovado em 1° lugar no concurso Caixa Econômica Federal para o cargo de Engenheiro de Segurança do Trabalho - Macropolo: Centro-Oeste - Polo: Goiás - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2lDVHdjNEZEOFEwRmRjT2E5RGxrcEVvazBsOWtHVXFaVnA3UDdNdGR0MkNEb2tFZVZ5MEtPRDZoVFJLdnVVeElFRWQ5Yk1Rd19kLTUtVGVtU2c3cjM5aU50RFZLRXhOeWQ2MjlnR3A2b2tYcUVMbkw4M0JjOE9BQ2ZpUTNaOEk1UzB5VGJ6el9FbFNNVWpBZ2ZuaGZ1dy13QVVxVU1SaGk?oc=5",
-      "publicado_em": "Thu, 01 Oct 2026 13:16:49 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" \"Minas Gerais\" OR \"Goiás\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 48,
-      "novo_na_coleta": false
-    },
-    {
       "id": "9613505a6de0df27",
       "titulo": "Prefeitura de Rio das Antas - SC abre processo seletivo para Engenheiro Civil - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnJ6Y3d1VzRoWko5WUlwVk9ibVlzTkJuUWptQnkyUEluTHhVU25LOW00d3ZBM19rYjE1LU1OTDc3TmttWnExT05FNXRtWFAwaThUMFBrTTZna3l3WWN4YXFTb1Z3ZUNNSkVqOU1PSXEydGRwNnZ0a2pQRzUtcm9xU25DcDMxRE43dU95V1RxUWNjV1VSd0Q3alF5eU1VLWtWdTdGNndSSXZRd1NrVE1iX280dXkxeGs?oc=5",
@@ -124,19 +111,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "55133a0702dc4195",
-      "titulo": "Concurso para engenheiro civil: onde trabalhar e como se preparar - Quero Bolsa",
-      "url_noticia": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tTXpUSW5NTE5QZTAzMkx2a1Q1a2FmS1FMSl9QakVvNExpbmRvRTBDalhCT3Z0dWNHWTV3TlY0b1BpYmEwMy1uSXJyYmJnVHZud2Y1YWFialhPdUNWRG5CclhMSjNHY2R5akxkbzlBZkVUZw?oc=5",
-      "publicado_em": "Wed, 30 Sep 2026 23:09:26 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P3",
-      "pontuacao_preliminar": 45,
-      "novo_na_coleta": false
-    },
-    {
       "id": "d53f3874a855a2f5",
       "titulo": "Câmara de Pequi - MG abre processo seletivo para o cargo de controlador interno - PCI Concursos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQenB5ZENaQ3BtdHpOSWpOQy1pZjdHck5wNGVQWGRpbjZ0bTZlT0o5R3JEdGhDbVVXTnN5bnZmX3E0SXd6YTI4QWJOejI3WmZWWUVTbFFTRVFacV9fVXMtWTJ0TXp4X3NQQ1RBblRhN1hNb1dyNVRjRDdNeUxNeGFDOGhMWE13bDAtaFRQZUlHanM4OWdlR2xEUWM5THA1STBDOUhiSkNxQjBHbjVGNDZJUmltUk5sY29BTlE?oc=5",
@@ -147,7 +121,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "77bcf5cba5c7db6c",
@@ -200,6 +174,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
       "novo_na_coleta": false
+    },
+    {
+      "id": "0a70e904f3084569",
+      "titulo": "Concurso CGE MA 2027: edital publicado com 20 vagas para Auditor e salário de R$ 14,9 mil; veja como estudar - Próximos Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN2lwWHRwc0pkZ2FCQnlMOFpyMzgxeHozT1dJeFhVZjNLdlhGNzgyS0VzaGJzNVFCRzF3bnBwWjVWU3JqbEVWQldnSjNhN2xNaW9xVExHaXBNdVJhb184MGhpbFc3U1N3cTVfMGpEalpIRnRHc01Kanp5TDVPWnhwWGlQQWV1cXdjTjd3NEdOSEQ3TjVzdDdzNEl4VE4zVDYwUHZyR3h4aXVBQ0FubWFtZjlFREVPcDVoSE9WLTZna1N4YWZEVlNtQmx5Q1k3MEtxd2xpeXZ3?oc=5",
+      "publicado_em": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "consulta": "\"concurso público\" \"auditor\" \"controle\" edital",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia menciona edital (não verificado)",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 38,
+      "novo_na_coleta": true
     },
     {
       "id": "6c62f29b03905774",
@@ -316,7 +303,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "5995ca85481bdae8",
@@ -1008,32 +995,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "e830fecf7ea5c4e0",
-      "titulo": "Edital Gestão Governamental AP publicado; até R$ 8,3 mil - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2I3eUd5UFlSWnlFNjRadjU2VkdXZWprVVNJX2lXQkNsMkIyRHJFRHQ0RWVEZWVoSWJCdEpUMGFyMnRidXNkbXF5RHVGSTR1ZVNkckphcm1iWWx2b2oxalpzMldEZ1RqZ09Fa1BjUkxmU0JPZ2VVMVFianhLM3pWeUp0SFFfeWFWN04xZEJ3aVFpT2x10gGaAUFVX3lxTE9wZDUxMWJwckE4cTJFRTk0b1U3UE51VmNDcnZMQnJUcUJNS0ZJZmZ6RlhndkhjRWhzRVYwYlM2NWMtaEdxNXdyR1RTRGVETDdDWW5qRWlzZ2loUHlqQWctTnR6UHAyWWQxYTdBb3JwY0QzLWRsRlZhamUwR0xvdHdmUGh4TDNxT000dWRldGtDMjhkU1JBQzZYU1E?oc=5",
-      "publicado_em": "Thu, 01 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "fbc9eef4ba19a4d3",
-      "titulo": "Câmara de Lajinha-MG abre concurso público para Controlador Interno - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREQ4N3lMcWhPa2h0c0k2YlZKX0pReXk3eTBSSkVCU2RMcnJrV2dDYUwySDkyaE5Oc2diR290QXltNnVsaEZwYXZLcGg3R0hXbjVLZVo1TnU1ZEJnU1h3U2hjSmtGblAxNjdpU1N1cENHMUlja1NoVHpTbGVMWjRrUWI4cE1aSXFwX1lBVjVGcnE5aV9BRThhWWl0c3RuSXhTN0N5SUlrWnZNZkkyRzZud3RvY1kyNU5acnlkN010NThqZw?oc=5",
-      "publicado_em": "Thu, 01 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"controlador interno\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
       "id": "c47fb7dc75382157",
       "titulo": "CORECA abre inscrições para Concurso Público com vagas na Casa Abrigo de Jales - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTdUek9LSmpKd1g2VG8zbEdwUF9JSnllakd2cW16VzZzSGR1UG5SUkdrd2RzWnNUUWtrZXU0bVB6UUFXRUFYQThwZE12aFZGbjkxMXhHRE5CeEU4UWxDRm85SldzV2pJM1lidVl3bEp5QTJCS2czSk00WUFWZ0tvSHE0dHd3eFBTZVBCZXNSQWo0NC1jUjdfLXpFczFpSkVnb21LN1Zn?oc=5",
@@ -1071,6 +1032,19 @@
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 35,
       "novo_na_coleta": false
+    },
+    {
+      "id": "8c952e42711c433f",
+      "titulo": "IFMS - MS abre seleção para professor de Sociologia em Nova Andradina - PCI Concursos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3lYam4zVGF0T1Z1TTBkZG5oMTNvX1ZsRUdHczhzX1N2UTRJN1BjbGNCeXU2NGdXNDRQQU5TV3hreDRIMGdOWDVtdmQ3RTN1aHctak8tUThhMHoxR2lLYnJIYVpJTnNEU1VZalI2eW14MjJiWUFaLWt4U010RFFSa1VlYnZHOHNUT3dMaFhycXlBYndKdzZNWFJwOHlYSlBjYnVRemJMNElfT09Z?oc=5",
+      "publicado_em": "Tue, 29 Dec 2026 23:00:21 GMT",
+      "consulta": "\"concurso público\" \"São José do Rio Preto\" OR \"Santa Fé do Sul\" OR \"Andradina\"",
+      "situacao": "Aguardando conferência do edital oficial",
+      "verificado": false,
+      "tipo_indicio": "Notícia em análise",
+      "prioridade_sugerida": "P4",
+      "pontuacao_preliminar": 30,
+      "novo_na_coleta": true
     },
     {
       "id": "30bcf084f68ad20a",
@@ -2412,7 +2386,9 @@
       "novo_na_coleta": false
     }
   ],
-  "falhas": [],
+  "falhas": [
+    "\"concurso público\" \"engenheiro civil\" \"Jales\": HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "novas_noticias": 2,
-  "fontes_com_falha": 0
+  "fontes_com_falha": 1
 }

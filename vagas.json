@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T18:38:32+00:00",
+  "atualizado_em": "2026-12-30T23:01:57+00:00",
   "total": 17,
   "vagas": [
     {
@@ -136,6 +136,25 @@
       "publicado_em": "2026-11-19T16:51:16+00:00"
     },
     {
+      "id": "6f87cc18a313e00a3d",
+      "titulo": "Operations Project Manager",
+      "empresa": "GNO Partners",
+      "localidade": "Remoto - elegivel Brasil",
+      "remoto": true,
+      "area": "gestao",
+      "regiao": "remoto",
+      "compatibilidade": 71,
+      "prioridade_pontos": 53,
+      "grau_importancia": "Baixa",
+      "cidade_identificada": null,
+      "proximidade_ordem": null,
+      "salario_mensal_brl": null,
+      "resumo": "Operations Project Manager (Remote, Full-Time) About GNO Partners We are an Amazon consulting agency working with about 600 brands. Our founders built and sold their own Amazon brands, and our team of 8-figure operators helps sellers find the one thing holding their business back and fix it. The role You will run our special projects from",
+      "url": "https://himalayas.app/companies/gno-partners/jobs/operations-project-manager?utm_source=api",
+      "fonte": "Himalayas",
+      "publicado_em": "2026-12-30T11:08:14+00:00"
+    },
+    {
       "id": "9fb5143b071444044c",
       "titulo": "Civil Engineering Expert",
       "empresa": "Anyone AI",
@@ -193,25 +212,6 @@
       "publicado_em": "2026-11-19T18:11:10+00:00"
     },
     {
-      "id": "374a17e0f0ef7a61da",
-      "titulo": "Technical Specialist Construction",
-      "empresa": "Autodesk",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "engenharia",
-      "regiao": "remoto",
-      "compatibilidade": 61,
-      "prioridade_pontos": 47,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Job Requisition ID # 26WD100783 Position Overview As a Territory Technical Specialist (TS), you play a critical role in driving revenue growth and technical sales success within Autodesk Construction. You will partner closely with LATAM Sales Executives to influence deal strategy, drive technical closure, and demonstrate how Autodesk solu",
-      "url": "https://himalayas.app/companies/autodesk/jobs/technical-specialist-construction?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-12-25T19:31:07+00:00"
-    },
-    {
       "id": "cc533c8268516ba954",
       "titulo": "Civil Engineer",
       "empresa": "SME Careers",
@@ -250,23 +250,23 @@
       "publicado_em": "2026-12-02T16:52:21+00:00"
     },
     {
-      "id": "3f9389766895aff6ba",
-      "titulo": "Especialista em Gestão Financeira e Controladoria",
-      "empresa": "Aurengrowth",
+      "id": "0ffcdf70675bb5f979",
+      "titulo": "02_Dedicated Senior Controller (AI-Enabled)",
+      "empresa": "Cobalto Talent",
       "localidade": "Remoto - elegivel Brasil",
       "remoto": true,
       "area": "financas",
       "regiao": "remoto",
-      "compatibilidade": 59,
-      "prioridade_pontos": 45,
+      "compatibilidade": 56,
+      "prioridade_pontos": 44,
       "grau_importancia": "Baixa",
       "cidade_identificada": null,
       "proximidade_ordem": null,
       "salario_mensal_brl": null,
-      "resumo": "Sobre a Empresa Somos a Auren Growth , consultoria executiva boutique de estratégia, marketing e crescimento de negócios, que atua como business partner de organizações que buscam ampliar sua competitividade, potencializar investimentos e construir resultados sustentáveis. Conectamos estratégia de negócios, marketing, gestão de investimen",
-      "url": "https://himalayas.app/companies/aurengrowth/jobs/especialista-em-gestao-financeira-e-controladoria?utm_source=api",
+      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
+      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_dedicated-senior-controller-ai-enabled?utm_source=api",
       "fonte": "Himalayas",
-      "publicado_em": "2026-12-15T07:28:57+00:00"
+      "publicado_em": "2026-11-19T17:00:39+00:00"
     },
     {
       "id": "713c88d855aa175f7a",
