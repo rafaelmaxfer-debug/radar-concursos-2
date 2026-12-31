@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-30T23:01:57+00:00",
-  "total": 17,
+  "atualizado_em": "2026-12-31T18:30:29+00:00",
+  "total": 16,
   "vagas": [
     {
       "id": "0ddc165d12b28b9d84",
@@ -248,25 +248,6 @@
       "url": "https://himalayas.app/companies/mercor/jobs/civil-engineer-fully-remote-upto-110-hr?utm_source=api",
       "fonte": "Himalayas",
       "publicado_em": "2026-12-02T16:52:21+00:00"
-    },
-    {
-      "id": "0ffcdf70675bb5f979",
-      "titulo": "02_Dedicated Senior Controller (AI-Enabled)",
-      "empresa": "Cobalto Talent",
-      "localidade": "Remoto - elegivel Brasil",
-      "remoto": true,
-      "area": "financas",
-      "regiao": "remoto",
-      "compatibilidade": 56,
-      "prioridade_pontos": 44,
-      "grau_importancia": "Baixa",
-      "cidade_identificada": null,
-      "proximidade_ordem": null,
-      "salario_mensal_brl": null,
-      "resumo": "Description 02_Dedicated Senior Controller (AI-Enabled) Work Model: 100% Remote (LATAM) About the Role We are seeking a highly analytical and forward-thinking Dedicated Senior Controller to oversee the financial health of growing US-based SMEs. In this role, you will go beyond traditional bookkeeping by leveraging modern Artificial Intell",
-      "url": "https://himalayas.app/companies/cobalto-talent/jobs/02_dedicated-senior-controller-ai-enabled?utm_source=api",
-      "fonte": "Himalayas",
-      "publicado_em": "2026-11-19T17:00:39+00:00"
     },
     {
       "id": "713c88d855aa175f7a",

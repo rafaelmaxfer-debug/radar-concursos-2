@@ -1,7 +1,23 @@
 {
-  "atualizado_em": "2026-12-30T23:01:57+00:00",
-  "total": 27,
+  "atualizado_em": "2026-12-31T18:30:29+00:00",
+  "total": 30,
   "oportunidades": [
+    {
+      "id": "db3bc3bfa5f6a69e9b",
+      "titulo": "Trabalhador consegue emprego após escrever pedido nas paredes do centro de Fernandópolis - Região Noroeste",
+      "categoria": "Empregos regionais",
+      "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0dSMU50X1NjbWVJQ1JKSE40VVpFcjRod0t2SnZRc1ZJcmZGY0VmdzJRWjFERmNWOG55Y2ZrYkx1ZGdYdWVhdHZqTkNwRVN0S1dkUWxnSWtWSVI3T2lJbEtPUmN3RzFaeXFzeF9XUHFnU2t5cUNvWXJ0Ymc4Y21Qb3VaaTJpcEpERVM2VzJlSEwwMzFfeFVNOXgyVlE3UjFySGtfQXBrNzlBME5nRjk4SG1jQmp3QXc?oc=5",
+      "publicado_em": "2026-12-30T09:03:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "f645812d2fda56af32",
+      "titulo": "Retrospectiva: Tarcísio aponta Grande ABC como traçado provável para trem entre São Paulo e Santos - Diário do Grande ABC",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT0FGdkctdDA0Q0Y2azUxRlRaYXNVcEdOWGw1anhyYjhKY181MWhXaTY3U2RwUUJLTHBsNmxqS3psaVVCQlk1ZDhiTUZJcXR6aEtBemIyRk1OSzBpYUJTMlM1YktKVmJ2NmpJcklyTGNkOEx6SDJKQ2JoUlRMVnp0X1ZvaHdOWWlid2EyT2RoTE9yeW0ycWpsVk9RMHFXY1JaSV9fNzZsa0ZhbTExVmI2Y1FhdjFxbU1ydGdxaEZtS2VlUk1NRWFxQnVKaDA2TTZtcko5YQ?oc=5",
+      "publicado_em": "2026-12-29T19:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
     {
       "id": "746875c3b4b27476e6",
       "titulo": "Câmara de São Sebastião encerra atividades legislativas de 2026 com deliberações destinada à apreciação de três proposições relacionadas à administração pública, à fiscalização de obras munic - REDE BRASIL DE TELEVISÃO",
@@ -67,6 +83,14 @@
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
+      "id": "dcafe1d63889c63e29",
+      "titulo": "Investigação da PF contra Dr. Furlan revela saques suspeitos em agências - CNN Brasil",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkwyX05DTjVHdTEtdzJjMGxUbTlheWVnbmRVV3ltYUpyS3g5YjFDQUlqVk1MZXFTdFJ5OHVZQUR5bXBEcF9reFNuOW9nSlF2bkNPd09xYnRmYXZ0RHNwMURZak5tMm9vME9HWndqVFZodkc3RTVJTzdGbGdHZ19na3NQbUZ4Tzh1dlhhT3hmSWs2VnplTEJrb2NWelFia0p4Uy1iV183TG9NdWltdDZv?oc=5",
+      "publicado_em": "2026-12-18T08:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
       "id": "870eab5db836e1630b",
       "titulo": "Meio Ambiente destaca trabalho de fiscalização e reforça diálogo com Sabesp em audiência pública - Portal News",
       "categoria": "VALORE e serviços técnicos",
@@ -79,7 +103,7 @@
       "titulo": "TAV Brasil vai investir R$ 150 milhões no EIA/RIMA do Trem-Bala - Diário do Vale",
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXFfTElLRS1PM2UxQVI3TFM4R25vcmJsWDdoV3hIZzNWeS1Udjdka1BJOWMxTEI1VjBYLUllWTROcmxqYnFIdlFmbWZQd29uTFV0Q21zNXNsMXZyWk40azFoQVN1Yjl1Qzlhc2JuaXZGR1MyYWxkUXlHRFUyQzVIaHFSR25CSV9DMTN4NnV2dkwwdllGajhDS0pjOGRreVBnRUE?oc=5",
-      "publicado_em": "2026-12-15T19:55:29+00:00",
+      "publicado_em": "2026-12-15T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -203,27 +227,23 @@
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
+      "id": "1d880414760fa05573",
+      "titulo": "Motiva avança na duplicação da BR-376 entre Ortigueira e Imbaú - aRede - aRede",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSTRlYTJZbWtPV1ZWVXpsWTlLZG9fUDdCRkxJc3VHaFJWT0JpM0JINEdtV0tER09ta29zM0pySFIzb0t1R3RRdDBPeldZZ2RuOE5VZVl3T0RYajZSd3lkVXd0eFY5N08xQVotM0FILXg5QUk5Zlg3WUlYRWhQQVFFOHQxMXg5ZEwyQWlFakNXNUdXOUFnWkl3T1hSaGNTZUNXbDZlSdIBrAFBVV95cUxOenZxTXNqSHlTMXNVVTBBb3VOc2xQUElhNDh4MUxuend1dmltZ20tdjEtRG1QLUZ3MmptWTZoM2VqQUtUeUVUMUZOaDFrRFlZMEloQmh0QVpjejBiMmdOQ3FRWWJ1SVZBVEFqdVBKUkZuWG1iREdvejczRmVfSDYyU041bVdoQkFBTzhGV1pCTTktNE5XZndvcFYyUlhPMXlYRXNwaXBXdHNQc0JE?oc=5",
+      "publicado_em": "2026-12-07T08:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
       "id": "f98261d47638325813",
       "titulo": "Danilo Balas cobra explicações sobre obra de R$ 11 milhões paralisada em escola de Araras - Partido Liberal | PL 22",
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODNvYUtsNnJ5X28teTVLTmQxdG5leGNFSnpFZW9NTWVpd0YyMHcyTnlXSUVJZFpMeENTejlLdjlNVkZ0OWs4aFJwa1YzbjQ4RTdxTDFoMHVyYXpGQ3JveFVzTko4dWpnQlJTQ3B4b3I2WkpjMy02OURSb0xmZkhPZDMzeGsxSVE2NE0yZUhCb3l3VVliUzIyRnBwWURqd0YxbGp1QjgzQ1pjZTQ1X0dVNU5YUVJwQzFiaXFn?oc=5",
       "publicado_em": "2026-12-03T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "3e08230178233f5a74",
-      "titulo": "Ferrovia no México: 68 km, túnel, 20 viadutos e 4 pontes em só 32 meses - Engenharia é",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0hVeVhlM0MyVUZCQmJCUWNzUTB5YkZSTDFJdFA0ajVvQ3NmbjRNTlFKWFdNcFZPMWd1aHhyTXpQNHE2bmhIVHlSX1dIYzNkakdVb2xqbWRRZGNwZUM2eDE1cXJuc3R6cUwzMGRuYVBoNmFKTUxmM0tKLTA4Y25JUzh2SmZ6d0p2LXJPVXN3TzJianFRQzNpZHlEMkE?oc=5",
-      "publicado_em": "2026-12-01T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
     }
   ],
   "aviso": "Notícias e indícios, NÃO vagas nem contratos confirmados. Verifique fonte original, prazo e requisitos. Sem candidatura automática.",
-  "consultas_respondidas": 7,
-  "falhas": [
-    "Empregos regionais: HTTPError: HTTP Error 429: Too Many Requests",
-    "Gestão e controladoria: HTTPError: HTTP Error 429: Too Many Requests",
-    "VALORE e serviços técnicos: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "consultas_respondidas": 10,
+  "falhas": []
 }

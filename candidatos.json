@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T23:01:44+00:00",
+  "atualizado_em": "2026-12-31T18:30:15+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -186,7 +186,7 @@
       "tipo_indicio": "Notícia menciona edital (não verificado)",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "6c62f29b03905774",
@@ -969,32 +969,6 @@
       "novo_na_coleta": false
     },
     {
-      "id": "2b7b7f57f338e235",
-      "titulo": "SEAD - AP abre concursos para assistentes administrativos e analistas - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGNpSlBmb3hocHk4YU1HZnRJR0IxN0xqWGhXUThDa2NKOGRyRWtxNUFUcVZSVlZSVWZVb0tCVjNsOC1RTEduQTBaWWh2ZFVkaUV4RzBYVHowNDZNVmZZRlVBc1Y0dTJmdDNjQ1RJYlBzeUJDWTlmVHg5dm5rdjlNR3l1WW9zSmtfWmxKMmY2bkVycmpRX2tMMFZGTS03OXAwaFBSS3lYRzMxREhT?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "bd93b1049da568b3",
-      "titulo": "Câmara de Caratinga - MG abre concurso público para o cargo de Contador - PCI Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa19fT1JBVi1KcEthUFR3eHc5NDlfUGIyazRSVTZLSDdVWGVRdlR2YmpjSWdXZGtBZE9zanlHU29OZ09KYjJlN19SblBuQk0yUUdlY3doWjJMZERaZkRIeTFweVNwRzllSkdIT3ZwRVdYeDBrOHA1Ym5pWDRtbmtDd3Zadl94UmtPUnpjcU5GMG9aMmYyUEJoU2Nrd2Qwdk1uMUU0Yl9samNrQVJGZjRV?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"contador\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P4",
-      "pontuacao_preliminar": 38,
-      "novo_na_coleta": false
-    },
-    {
       "id": "c47fb7dc75382157",
       "titulo": "CORECA abre inscrições para Concurso Público com vagas na Casa Abrigo de Jales - O Extra.net",
       "url_noticia": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTdUek9LSmpKd1g2VG8zbEdwUF9JSnllakd2cW16VzZzSGR1UG5SUkdrd2RzWnNUUWtrZXU0bVB6UUFXRUFYQThwZE12aFZGbjkxMXhHRE5CeEU4UWxDRm85SldzV2pJM1lidVl3bEp5QTJCS2czSk00WUFWZ0tvSHE0dHd3eFBTZVBCZXNSQWo0NC1jUjdfLXpFczFpSkVnb21LN1Zn?oc=5",
@@ -1044,7 +1018,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 30,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "30bcf084f68ad20a",
@@ -1356,58 +1330,6 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 20,
       "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "d43095f620823779",
-      "titulo": "Edital concurso Sefaz SP publicado: 60 vagas para APO; R$ 11,3 mil! - Direção Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaDE3YUZMZ19mMnh4cEl0Zi1mWXlMb0hrdEJPQkpNb2JWQlZKc0IzS1lUNzljM3ZyQ1pBT0tnSUxMejBJaDVrLWdlaWhmNDA4VjZVOU9IR1lJZXJySXVXMlloY1B2d0tfTTNKMDdJeFdmdmtBaWM4dTlzZkEzZEN5bWU5bFhDUQ?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "5aa38f3e1f0e44f7",
-      "titulo": "Concurso SEFAZ-SP 2026: Inscrição é prorrogada para 60 vagas - Ache Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzhhQ3dGeExMdkxENEMzQzNDRmxDd1FkdE0tdWI5eUNUMmotdG9IaEJBZGhmZFlXQWJfWmQ4WUlIaG1qQ1BkQnZ6NGdoc3VrWnN5cEtTUFhYbkVka1JGaFNuMjdCZHppZHkzd0c0aDlHVFNvTHlfalZpSkhIemdhU2xNQ3pfdTFNWkE3OE5EUTNsLUphaE1jVUNsR2wtWjg?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "b5c0e00ab745ba32",
-      "titulo": "Sefaz-SP abre concurso com 60 vagas para analista e salário de até R$ 11,3 mil - Rádio Itatiaia",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVXhrNVo0Nk1mVGJrb0dLZ1FhQWZlcmpZY05QaFNsckFYNVFGUnpBM1pxTXFxdzlVSEZDUG9TZm1mM0ZLM3o2Nk8tVnV1RFRnemJMZ0owSXpZMnpCRXBwSkNJdkp3QnQwbE9aSURxMW1UXzl2WkhqUGxzd1I2ZVFKUEs1UmNLTGtFYjNHMWR0VjlvVUZQTEdsVEN1THJGcEE3djhOTV9CWWJpdV9vUFpic09vT2lSYktKcURxV2MyeC1nMzA?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "16a8b1590f5e9f48",
-      "titulo": "Concurso SEFAZ SP oferta 60 vagas com salários de até R$ 11,3 mil - Concursos no Brasil",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT2FuVWZwQm9YaWloc3VzUUVITmxHcWxYQ012bUZmTWhsOHdBYk9SRGdxanZ6VGxhZFFtSzJNVnFud0ZreXUxSjhVWEJVQVBJNTVyeldIR3BHLVF5dDBUdDNrT1R5Y1ZfMWFyQzlRSmt5TE9KMk9RN29FSWlDQVJCNEZWakZvV1dXOTBDZDRZM1RXYy1od2xxV0s1QWtZM2dpQnpfOHN3bTZhVHNJN0EyZl9GRXVidHA5ckE?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"orçamento\" \"finanças\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 20,
       "novo_na_coleta": false
     },
     {
@@ -2332,63 +2254,9 @@
       "pontuacao_preliminar": 10,
       "tipo_indicio": "Notícia em análise",
       "novo_na_coleta": false
-    },
-    {
-      "id": "91c03b233e7ff02e",
-      "titulo": "Concurso TJMG: mais de 3 mil cargos vagos; confira! - Blog Gran Cursos Online",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rb0N2TlFIYmQtY09wdzhKY0VxbXFyVWlxVWt6blgzVmE5d0dGcE84blZINUpOVHhKbC1fQkdPdFVXSTV6ODBhdFRST1ZQOVUtd2RNUnUwR1FlQm9kSHdjNw?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" \"Minas Gerais\" OR \"Goiás\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "01dddc820d3ebd12",
-      "titulo": "Concurso TJMG: novo edital em breve? Entenda! - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUEFpU2J2Z044UjVKbzJWRFNEVWtEcXBJTEd3cnM1LUtNTUJvM1l4WEZFbDIyUVBVcFkwS2dkanRvWWhUN2k2VkhmdjVaYkdiSUxsczF6Q3Q2d2xJeHA4NVVqbjbSAWpBVV95cUxOUWYtMjdKWGpSdlV0MU52UURkT09HajVIcnJnMVZvbTdVSG4tVUpCaXY0REJIeDJCY1FSb2dndlZRYkdGbjN3QXVuZjJpTFUyOUxfTUtXQ05jQkxObFp0QkRiRlV1alBRbEZB?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" \"Minas Gerais\" OR \"Goiás\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "c389705cb6cdaff5",
-      "titulo": "Concursos Amapá: ATUALIZADO! Vagas para 2026 - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfcUsyLVFjTzZQZmRIbmhCb1pPcXA5TnlKeXRlTV9aVFpWc2ZXLVgybWszcnRELXBtN0kwajVHRXhsUjlqbTZmR0NHUXRoRURuLXJMTlBiWk9lY2x6OU0wbU8xc9IBaEFVX3lxTE14SWFUNk1uZGM0R0RRNllGakpFbnczQ1lLYm43c3AycGZ0RjYwM3MwS21fZWhFcng5cUxqNHhvdWhkX2NWd3licVFfS0ZjYXR5NHRQY0xIaHNSWkJHVWt6UmlrU2dUcnct?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"administração\" \"Nordeste\" OR \"Norte\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
-    },
-    {
-      "id": "ccc47eb910513974",
-      "titulo": "Edital concurso SEAD AP publicado: 358 vagas em CR e até R$ 8,3 mil - Direção Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORHc2d3U1RHFxNUdFREJwUjRZbE1yWkJMLXdJZUlzNXVvYmMwY0dncmhIYzh6QS1MdF9iUC1vZl81SFdXVHdQZXJMaGx5d09fUVh6bmNuTkZ5RUY4V0t0VDNUUHNJQ1E0a05nMGhURmFfWm9UWlRaU0hZQm5CTFp2bWNTaEM?oc=5",
-      "publicado_em": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia menciona edital (não verificado)",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [
-    "\"concurso público\" \"engenheiro civil\" \"Jales\": HTTPError: HTTP Error 429: Too Many Requests"
-  ],
-  "novas_noticias": 2,
-  "fontes_com_falha": 1
+  "falhas": [],
+  "novas_noticias": 0,
+  "fontes_com_falha": 0
 }
