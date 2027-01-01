@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-31T18:30:29+00:00",
-  "total": 30,
+  "atualizado_em": "2027-01-01T18:46:07+00:00",
+  "total": 31,
   "oportunidades": [
     {
       "id": "db3bc3bfa5f6a69e9b",
@@ -43,19 +43,19 @@
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
-      "id": "1cbba565e3665e4d8a",
-      "titulo": "Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil - Blog Gran Cursos Online",
-      "categoria": "Gestão e controladoria",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42VndsaXFJNks3NlQ1VHd6R2ZYeUREeVgyNHlDcTJMTUhRTlE2RVpiT3hNRlZpT0RpR2owNmQ3U0N3c1RFSDNBeGpQRzRHVGYxU3BkVm9XOFFXdkxSbW1n?oc=5",
-      "publicado_em": "2026-12-23T20:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
       "id": "5ad7275e3ba3be9f74",
       "titulo": "As inscrições para 13 concursos e processos seletivos encerram hoje. Veja quais - atlaspublico.com.br",
       "categoria": "Empregos regionais",
       "url_noticia": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVTZQcXg1R21EQXJWVE90bXB6TjN2aVNqTlAxb1VWUFZjUzlMaFF2MVZOYVdFNzRRVXRFTHJ3NzFISXoyUWxUdkljRlU3RzZrVF9yU3hkTmoxUTc0N2hzQnhCLThScHNCVVlZNnd1VWJjbDliZzJqWFRpbVBsOElYaXUzSlhoM0ZhTXJTS3R2bFN2LXdieWJrZnd3S0c5UQ?oc=5",
       "publicado_em": "2026-12-23T10:00:19+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "1cbba565e3665e4d8a",
+      "titulo": "Concurso AGU 403 vagas solicitadas! Inicial de R$ 8,7 mil - Blog Gran Cursos Online",
+      "categoria": "Gestão e controladoria",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42VndsaXFJNks3NlQ1VHd6R2ZYeUREeVgyNHlDcTJMTUhRTlE2RVpiT3hNRlZpT0RpR2owNmQ3U0N3c1RFSDNBeGpQRzRHVGYxU3BkVm9XOFFXdkxSbW1n?oc=5",
+      "publicado_em": "2026-12-23T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -80,6 +80,14 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRTFaRDdHX2hUeTNaVlJEUHU1OTRwMDJ2Q3VKS2FLV0lEaGZpY0U5RWFHSGdyd1Zqblotc2xJdElaR1lNYnYtblQtYWNLcHdhdzE5ajQtbUEyWVRMTWo2NVpzd2RNcnM0NGI1TGJvSExkVWdHQzBpYWtUWmFtc1FMZ1c5TU9iOVZFcFRTVm9sbHItNkI3LWRIaGlydWlQSmI1bDl0QkZ1VlpQbmxuVlJfZGJtUFZOX0xDckFieUhoeU1Qcjd2RWFpVG1wenNtZHA1TG1kblo5bEJYMEhzM3lhSXFSc1N1Z1pSMzFDLTN2OVA?oc=5",
       "publicado_em": "2026-12-21T14:41:25+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "e5faea9de842ce534a",
+      "titulo": "Agesul licita obra para estrada pantaneira por R$ 53,9 milhões - Campo Grande News",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1BVaktMVk9pT01Mcm94ZjFjX0QxcFdub0NHaUxjTk4xa09ZVkR1ZTdQbGtpVGFmYXFCV3psamNRRFBrdVNEZV9KT0hzLWRLQW5qMVpZc1doSkZzTUhLRm1iaDVleFNXU2luS2RJbXdWbkRnTFlKZUplQkJHaGlDYVdldHZpeHB0b19pbzlVSzFyTjk0ZXEzaC1sTHZVc0hlbGRKX25mQnctSTl5QTV2TTBCOA?oc=5",
+      "publicado_em": "2026-12-21T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -199,7 +207,7 @@
       "titulo": "Santa Casa de Fernandópolis abre processo seletivo com vagas para diferentes áreas e níveis de escolaridade - Região Noroeste",
       "categoria": "Empregos regionais",
       "url_noticia": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNk1ZdVhQUU0tbWFNTFc0ZkM3RDRPaDM2ZFJVVDZyLVlQeXpYM2RoSnloWmhFeE9NMG92S0pzZnBpSXpNeWNlRkhwajJDR1ZmSVRha1RLci1jTi1zZmZoSFRoUHFhMDhnY3hKSVB4MDBST0oxc2NkNzhvUUFGdUxScEdpMmphRUF6M3lwRG54azhiM01YdU84LXgxdUgtbVpJVlFvM0QzS2JJdk1oZWotV2NtVUFYbjRlMTZsTjBWLWtFOW5Mb2ZIUWUxclNMN3Za?oc=5",
-      "publicado_em": "2026-12-08T14:30:00+00:00",
+      "publicado_em": "2026-12-08T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -244,6 +252,8 @@
     }
   ],
   "aviso": "Notícias e indícios, NÃO vagas nem contratos confirmados. Verifique fonte original, prazo e requisitos. Sem candidatura automática.",
-  "consultas_respondidas": 10,
-  "falhas": []
+  "consultas_respondidas": 9,
+  "falhas": [
+    "Empregos regionais: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
