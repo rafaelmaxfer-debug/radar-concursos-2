@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T18:45:55+00:00",
+  "atualizado_em": "2027-01-02T17:16:46+00:00",
   "referencia": "Fernandópolis, SP",
   "raio_km_configurado": 150,
   "abrangencia": "Brasil",
@@ -121,7 +121,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "334a4b74350b3054",
@@ -134,7 +134,7 @@
       "tipo_indicio": "Notícia em análise",
       "prioridade_sugerida": "P4",
       "pontuacao_preliminar": 38,
-      "novo_na_coleta": true
+      "novo_na_coleta": false
     },
     {
       "id": "d53f3874a855a2f5",
@@ -2228,38 +2228,9 @@
       "prioridade_sugerida": "P5",
       "pontuacao_preliminar": 10,
       "novo_na_coleta": false
-    },
-    {
-      "id": "10355d5e09f0fc5a",
-      "titulo": "Aprovado em 1° lugar no concurso UFRR: Rafael Sullyvan - Estratégia Concursos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnh1MUYzR2RSOWRMaUx1dFVKcmFveU1ndkU3SUlCemQtaFJjZVdVTE14aHlPZml6VDh1T2lTTkotbzRtejI0c3BpLWZJS0dhLW9vTGh0b1ZEVS1kOHFNYl9zYUFNTFJ2N3RHR3VvUks0UHZVQmV1Njdmc1duSEcwbjJCUmhPOVNDUmx0OFFLb1ljNHYzS3BLMTZTQnBEUlFTdWpKbVRhVQ?oc=5",
-      "publicado_em": "Sun, 04 Oct 2026 11:30:09 GMT",
-      "consulta": "\"concurso público\" \"engenheiro civil\" \"universidade federal\"",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "tipo_indicio": "Notícia em análise",
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "novo_na_coleta": false
-    },
-    {
-      "id": "67a6125542bd5e9e",
-      "titulo": "A poucos dias do início das inscrições, tire dúvidas sobre o concurso da Prefeitura de Curitiba - Prefeitura de Curitiba",
-      "url_noticia": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdEw5MHNET2xkNFpwclFxWXBPdmJ4UTlyOWRxaVVRTU40RzZVNkxuSldCSVRKZC1pdVVqMHlTanlGVV9XQ1MzVTkxY1Rtb25WMlNyZVFGaGJJVjFVYTdKWjhmV3hFZDFIZnQ3SXdnNFV3YWNXbHgyV3gzTnNYN1E3RTBHOTl6TndPZWI1TFJoOGFnbEZKN1BKZEFTSEpqelNqZHp0S2NsUXJpN2RUeHRPcVdKTDVFWm4tZWt6cFRwbG5PdTRLTjBxRnF3T2FnMFhndFZma2cycw?oc=5",
-      "publicado_em": "Sun, 04 Oct 2026 07:00:00 GMT",
-      "consulta": "\"concurso público\" \"analista administrativo\" edital",
-      "situacao": "Aguardando conferência do edital oficial",
-      "verificado": false,
-      "prioridade_sugerida": "P5",
-      "pontuacao_preliminar": 10,
-      "tipo_indicio": "Notícia em análise",
-      "novo_na_coleta": false
     }
   ],
-  "falhas": [
-    "\"concurso público\" \"engenheiro civil\" \"universidade federal\": HTTPError: HTTP Error 429: Too Many Requests",
-    "\"concurso público\" \"analista\" \"tribunal\" edital: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
-  "novas_noticias": 2,
-  "fontes_com_falha": 2
+  "falhas": [],
+  "novas_noticias": 0,
+  "fontes_com_falha": 0
 }

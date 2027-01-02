@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T18:46:07+00:00",
+  "atualizado_em": "2027-01-02T17:16:57+00:00",
   "total": 31,
   "oportunidades": [
     {
@@ -88,6 +88,14 @@
       "categoria": "VALORE e serviços técnicos",
       "url_noticia": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU1BVaktMVk9pT01Mcm94ZjFjX0QxcFdub0NHaUxjTk4xa09ZVkR1ZTdQbGtpVGFmYXFCV3psamNRRFBrdVNEZV9KT0hzLWRLQW5qMVpZc1doSkZzTUhLRm1iaDVleFNXU2luS2RJbXdWbkRnTFlKZUplQkJHaGlDYVdldHZpeHB0b19pbzlVSzFyTjk0ZXEzaC1sTHZVc0hlbGRKX25mQnctSTl5QTV2TTBCOA?oc=5",
       "publicado_em": "2026-12-21T08:00:00+00:00",
+      "status": "Indício não verificado — confirmar anúncio e requisitos"
+    },
+    {
+      "id": "40bc311b8176e87fe3",
+      "titulo": "Transpetro investe US$ 427 milhões em quatro navios-tanque construídos em Rio Grande (RS) - Engenharia é",
+      "categoria": "VALORE e serviços técnicos",
+      "url_noticia": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGFtcHhya0phWkNyRWt4TWNzaFpEQXZEVVZPRzZ1cHFVLWxJLXFueWF4VW1ONzlwQkZHek9Ta3o5Ny1fNEFKVzZOcG04M0RZOHhXSGkwa092Z0VMQ2dYYndGS2VRWTdBRmdFNjZUcGhXZkwydVo3VS1mdDJod1RZNVBFTUVCTE53OHkycEZXTmxhSW5henRsaVM0eUM1WlFDUFlIRVQwMA?oc=5",
+      "publicado_em": "2026-12-19T13:25:43+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
     },
     {
@@ -241,19 +249,11 @@
       "url_noticia": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSTRlYTJZbWtPV1ZWVXpsWTlLZG9fUDdCRkxJc3VHaFJWT0JpM0JINEdtV0tER09ta29zM0pySFIzb0t1R3RRdDBPeldZZ2RuOE5VZVl3T0RYajZSd3lkVXd0eFY5N08xQVotM0FILXg5QUk5Zlg3WUlYRWhQQVFFOHQxMXg5ZEwyQWlFakNXNUdXOUFnWkl3T1hSaGNTZUNXbDZlSdIBrAFBVV95cUxOenZxTXNqSHlTMXNVVTBBb3VOc2xQUElhNDh4MUxuend1dmltZ20tdjEtRG1QLUZ3MmptWTZoM2VqQUtUeUVUMUZOaDFrRFlZMEloQmh0QVpjejBiMmdOQ3FRWWJ1SVZBVEFqdVBKUkZuWG1iREdvejczRmVfSDYyU041bVdoQkFBTzhGV1pCTTktNE5XZndvcFYyUlhPMXlYRXNwaXBXdHNQc0JE?oc=5",
       "publicado_em": "2026-12-07T08:00:00+00:00",
       "status": "Indício não verificado — confirmar anúncio e requisitos"
-    },
-    {
-      "id": "f98261d47638325813",
-      "titulo": "Danilo Balas cobra explicações sobre obra de R$ 11 milhões paralisada em escola de Araras - Partido Liberal | PL 22",
-      "categoria": "VALORE e serviços técnicos",
-      "url_noticia": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODNvYUtsNnJ5X28teTVLTmQxdG5leGNFSnpFZW9NTWVpd0YyMHcyTnlXSUVJZFpMeENTejlLdjlNVkZ0OWs4aFJwa1YzbjQ4RTdxTDFoMHVyYXpGQ3JveFVzTko4dWpnQlJTQ3B4b3I2WkpjMy02OURSb0xmZkhPZDMzeGsxSVE2NE0yZUhCb3l3VVliUzIyRnBwWURqd0YxbGp1QjgzQ1pjZTQ1X0dVNU5YUVJwQzFiaXFn?oc=5",
-      "publicado_em": "2026-12-03T08:00:00+00:00",
-      "status": "Indício não verificado — confirmar anúncio e requisitos"
     }
   ],
   "aviso": "Notícias e indícios, NÃO vagas nem contratos confirmados. Verifique fonte original, prazo e requisitos. Sem candidatura automática.",
   "consultas_respondidas": 9,
   "falhas": [
-    "Empregos regionais: HTTPError: HTTP Error 429: Too Many Requests"
+    "Gestão e controladoria: HTTPError: HTTP Error 429: Too Many Requests"
   ]
 }
